@@ -1,0 +1,45 @@
+/*
+ * ADD YOUR CUSTOM STYLES HERE
+ */
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;700&display=swap');
+
+.publication .h5 {
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.publication {
+    margin-bottom: 1.5rem;
+}
+
+code {
+  color: #0028AC;
+}
+
+.news-item {
+  display: grid;
+  grid-template-columns: 150px 1fr; /* Date column fixed, text column takes remaining space */
+  gap: 0px; /* Space between date and text */
+  margin-bottom: 5px;
+}
+
+.news-date {
+  font-weight: bold;
+}
+
+.news-text {
+  /* No specific flex properties needed here as grid handles layout */
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+  .news-item {
+    grid-template-columns: 1fr; /* Stack items on small screens */
+  }
+
+  .news-date {
+    margin-bottom: 5px; /* Add bottom margin for stacking */
+  }
+}

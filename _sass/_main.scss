@@ -1,0 +1,9 @@
+@import "bootstrap/bootstrap"; // Bootstrap 임포트
+@import "custom"; // custom.scss 임포트
+
+// Main container
+
+body > main {
+  min-height: calc(100vh - 54px); // Viewport height minus medium screen navbar height, to push footer to bottom
+  padding-bottom: $grid-gutter-width; // Don't stick to footer
+}

@@ -1,0 +1,29 @@
+// Team members
+
+.team-member {
+  margin-bottom: $grid-gutter-width;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  // Image container
+  .flex-shrink-0 {
+    width: 200px; /* Increased width */
+    height: 257px; /* Maintained 7:9 aspect ratio (200 * 180 / 140) */
+    overflow: hidden; /* 혹시 모를 넘침 방지 */
+
+    img {
+      width: 100%; /* 컨테이너 너비에 맞춤 */
+      height: 100%; /* 컨테이너 높이에 맞춤 */
+      object-fit: fill; /* 원본 이미지 비율 유지 없이 프레임을 채움 (이미지 왜곡 발생 가능) */
+      border: 3px solid $gray-200;
+      border-radius: 20px;
+    }
+  }
+
+  .orcid {
+    height: 16px;
+    width: 16px;
+    margin-top: -3px;
+  }
+}

@@ -1,0 +1,45 @@
+- title: "Accelerating Sequential Pattern Mining on Spark: A SPADE-Based Approach (to appear)"
+  author: "<b>Yeonsu Park</b><sup>†</sup> and Seonghyeon Lee<sup>†</sup>"
+  venue: IEICE Transactions on Information and Systems
+  abbrev: TIS
+  year: 2026
+- title: "QaaD (Query-as-a-Data): Scalable Execution of Massive Number of Small Queries in Spark"
+  author: "<b>Yeonsu Park</b> and Byungchul Tak<sup>†</sup> and Wook-Shin Han<sup>†</sup>"
+  venue: ACM International Conference on Management of Data
+  abbrev: "<b>SIGMOD</b>"
+  year: 2023
+  file: https://doi.org/10.1145/3589279
+  slides: "2023-sigmod-park-qaad-slides"
+  code: https://github.com/postechdblab/qaad
+- title: "A Study on the Construction of a Database for On-site Safety Accidents in Hazardous Chemical Workplaces"
+  author: "Jaehyun Ha and Sangoh Lee and Taesung Lee and <b>Yeonsu Park</b> and Wook-Shin Han<sup>†</sup>"
+  venue: KIISE Korean DataBase Conference
+  abbrev: KDBC
+  year: 2023
+  file: 2023-kdbc-ha-db-for-safety-accidents-paper
+- title: "G-CARE: A Framework for Performance Benchmarking of Cardinality Estimation Techniques for Subgraph Matching"
+  author: "<b>Yeonsu Park</b> and Seongyun Ko and Sourav S. Bhowmick and Kyoungmin Kim and Kijae Hong and Wook-Shin Han<sup>†</sup>"
+  venue: ACM International Conference on Management of Data
+  abbrev: <b>SIGMOD</b>
+  year: 2020
+  file: https://doi.org/10.1145/3318464.3389702
+  slides: 2020-sigmod-park-gcare-slides
+  code: https://github.com/yspark-dblab/gcare
+- title: "A Survey on Worst-case Optimal Join Algorithms"
+  author: "<b>Yeonsu Park</b> and Taesung Lee and Seung-Min Lee and Junseung Hwang and Wook-Shin Han<sup>†</sup>"
+  venue: KIISE Korea Computer Congress
+  abbrev: KCC
+  year: 2018
+  file: https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE07502950
+- title: "A Survey of Methods for Dynamic Graph Updates on the State-of-the-art Graph Processing Systems"
+  author: "Seung-Min Lee and Jeong-Hwan Kim and Byeonghoon So and <b>Yeonsu Park</b> and Wook-Shin Han<sup>†</sup>"
+  venue: KIISE Korea Computer Congress
+  abbrev: KCC
+  year: 2018
+  file: https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE07502942
+- title: "Performance Evaluation of RocksDB Depending on Sync Option"
+  author: "<b>Yeonsu Park</b> and Gihwan Oh and Jong-baek Lee and Woon-Hak Kang and Sang-Won Lee<sup>†</sup>"
+  venue: KIISE Korea Computer Congress
+  abbrev: KCC
+  year: 2014
+  file: https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE02444517

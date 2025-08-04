@@ -1,0 +1,26 @@
+Faculty:
+- name: Yeonsu Park
+  role: Assistant Professor
+  image: assets/people/yeonsu.jpg
+  site: https://park-yeonsu.github.io
+
+# Ph.D. Students:
+# - name: Example Ph.D. Student
+#   role: Ph.D. Student
+#   since: Fall 2023
+
+# Master's Students:
+# - name: Example Master's Student
+#   role: Master's Student
+#   since: Spring 2024
+
+Undergraduate Students:
+- name: Gyeongmuk Park
+  role: Undergrad. Researcher
+  since: Spring 2025
+  image: assets/people/gyeongmuk.jpeg
+
+- name: Jeongmin Kim
+  role: Undergrad. Researcher
+  since: Spring 2025
+  image: assets/people/jeongmin.jpg

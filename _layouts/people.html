@@ -1,0 +1,48 @@
+---
+layout: default
+description: Template for team page.
+---
+
+{% if page.team and site.data[page.people] %}
+{% assign people = site.data[page.people] %}
+{% elsif site.data.people %}
+{% assign people = site.data.people %}
+{% endif %}
+
+{{ content }}
+
+<div class="row mb-5">
+  {% for category in people %}
+
+  
+
+  {% if category[0] == "Alumni" %}
+  <hr>
+  {% endif %}
+  <h2 class="fw-bold mt-2">{{ category[0] }}</h2>
+
+  <div class="d-flex flex-wrap">
+    {% for member in category[1] %}
+    <a href="{{ member.site | relative_url }}" class="text-dark">
+      <div class="team-member">
+        <div class="flex-shrink-0">
+          {% if member.image %}
+          <img src="{{ member.image | relative_url }}" alt="{{ member.name }}">
+          {% endif %}
+        </div>
+        <p id="{{ member.name | strip | url_encode }}" class="text-center fw-bold mb-0 mt-0">
+        {{ member.name }}
+        </p>
+        <p class="text-muted text-center mb-0 mt-0">{{ member.role }}</p>
+        {% if member.since %}
+        <p class="fw-light small text-center mb-0 mt-0">{{ member.since }}</p>
+        {% endif %}
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+
+  
+
+  {% endfor %}
+</div>

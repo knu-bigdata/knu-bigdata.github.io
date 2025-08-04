@@ -1,0 +1,43 @@
+---
+layout: default
+title: Big Data Laboratory at Kangwon National University
+browser_title: Home
+banner_image: /assets/images/knu.jpg
+permalink: /
+---
+
+{:.alert .alert-warning}
+We are seeking prospective Master's and Ph.D. students interested in **Big Data**/**AI** research. If you are interested, please contact Yeonsu at [&#121;&#101;&#111;&#110;&#115;&#117;&#46;&#112;&#97;&#114;&#107;&#64;&#107;&#97;&#110;&#103;&#119;&#111;&#110;&#46;&#97;&#99;&#46;&#107;&#114;](mailto:&#121;&#101;&#111;&#110;&#115;&#117;&#46;&#112;&#97;&#114;&#107;&#64;&#107;&#97;&#110;&#103;&#119;&#111;&#110;&#46;&#97;&#99;&#46;&#107;&#114;) with your curriculum vitae and official academic transcript.
+
+## **Welcome to the Big Data Laboratory at Kangwon National University!**
+
+> "We design core algorithms for the next generation of data systems."
+
+Our laboratory is dedicated to pioneering the ```core algorithms``` that power modern ```data systems```.
+We design algorithms to make these systems fundamentally ```faster```, ```more efficient```, and ```more scalable```, while simultaneously enabling them to understand and act on the semantic meaning of data.
+
+The exponential growth of data is rapidly outstripping the capabilities of current data systems. Without a paradigm shift in how we process this information, the quality of the AI-driven services we rely on, from the generative AI that reshapes our daily interactions to the scientific discovery that defines our future, is not just at risk of stagnation, but of inevitable degradation.
+Our research philosophy is centered on the conviction that the foundational algorithms governing these systems represent both the critical bottleneck and the greatest lever for innovation.
+We believe that true advancement comes not from incremental improvements, but from rethinking these core principles to unlock new frontiers in performance and intelligence.
+
+Our research agenda is driven by two primary, interconnected thrusts. Our work in these areas includes, but is not limited to, the following:
+
+1) **Algorithms for Scalable and Efficient Data Systems**: This thrust is dedicated to designing the foundational algorithms that enable data systems to operate at extreme scales with maximum performance. We address core architectural bottlenecks and develop novel methods, ensuring sustained efficiency and scalability in real-world environments.
+
+2) **Algorithms for Data Intelligence**: This thrust focuses on embedding deep intelligence into the core of data systems. We design algorithms that enable systems to comprehend and reason about the meaning of data, while also tackling the computational challenges of deploying sophisticated AI and machine learning models at scale. Our goal is to make advanced data intelligence both powerful and practical.
+
+## **News**
+
+- <div class="news-item"><span class="news-date">Jul. 30, 2025</span> <span class="news-text">One paper is accepted to TIS.</span></div>
+- <div class="news-item"><span class="news-date">Mar. 20, 2025</span> <span class="news-text">Gyeongmuk joined our laboratory. Welcome!</span></div>
+- <div class="news-item"><span class="news-date">Mar. 4, 2025</span> <span class="news-text">Jeongmin joined our laboratory. Welcome!</span></div>
+- <div class="news-item"><span class="news-date">Sep. 1, 2024</span> <span class="news-text">Big Data Laboratory at Kangwon National University is established.</span></div>
+- <div class="news-item"><span class="news-date">Sep. 1, 2024</span> <span class="news-text">Yeonsu joined the Kangwon National University as an assistant professor.</span></div>
+- <div class="news-item"><span class="news-date">Aug. 8, 2024</span> <span class="news-text">Yeonsu was invited to serve as a reviewer for SIGMOD Record.</span></div>
+- <div class="news-item"><span class="news-date">Jun. 23, 2023</span> <span class="news-text">Yeonsu won the Google Conference Scholarship.</span></div>
+- <div class="news-item"><span class="news-date">Feb. 23, 2023</span> <span class="news-text">One paper is accepted to SIGMOD 2023.</span></div>
+- <div class="news-item"><span class="news-date">Apr. 6, 2020</span> <span class="news-text">One paper is accepted to SIGMOD 2020.</span></div>
+
+<!-- - [Installation]({{ '/docs/installation/' | relative_url }}) -->
+<!-- - [Configuration]({{ '/docs/configuration/' | relative_url }}) -->
+<!-- - [Markdown]({{ '/docs/markdown/' | relative_url }}) -->

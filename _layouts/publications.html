@@ -1,0 +1,74 @@
+---
+layout: default
+description: Template for team page.
+---
+
+{% if page.team and site.data[page.people] %}
+  {% assign people = site.data[page.people] %}
+{% elsif site.data.people %}
+  {% assign people = site.data.people %}
+{% endif %}
+
+{{ content }}
+
+<h2><strong>Peer-Reviewed Research Articles</strong></h2>
+
+<div class="publication-legend my-3">
+  <p class="small mb-0"><sup>*</sup>: These authors contributed equally.<br><sup>†</sup>: Corresponding authors.</p>
+</div>
+
+{% assign pubs = site.data.publications | group_by: "year" | uniq %}
+{% for year_group in pubs %}
+<!-- <h3 class="fw-bold">{{ year_group.name }}</h3> -->
+  {% for paper in year_group.items %}
+  <div class="publication lh-sm">
+    <p class="h5 my-1">
+      {{ paper.title }}
+    </p>
+    <p class="my-1">{{ paper.author | replace: " and ", ", " | safe }}</p>
+    {% if paper.abbrev %}
+      <p class="my-1 text-conf">{% if paper.venue %}{{ paper.venue }}{% endif %} {% if paper.abbrev %}({{ paper.abbrev | safe }}){% endif %}, {% if paper.year %}{{ paper.year }}{% endif %}</p>
+    {% else %}
+      <p class="my-1 text-conf">{{ paper.venue }}</p>
+    {% endif %}
+    <p class="my-1">
+      {% if paper.file %}
+        {% assign paper_url = "" %}
+        {% if paper.file contains "http://" or paper.file contains "https://" %}
+          {% assign paper_url = paper.file %}
+        {% else %}
+          {% assign paper_url = "assets/publications/" | append: paper.file | append: ".pdf" | relative_url %}
+        {% endif %}
+        <a href="{{ paper_url }}"><i class="fa-regular fa-file-lines"></i> paper</a>
+        &nbsp;&nbsp;
+      {% endif %}
+      {% if paper.slides %}
+        {% assign slides_url = "assets/publications/" | append: paper.slides | append: ".pdf" | relative_url %}
+        <a href="{{ slides_url }}"><i class="fa-regular fa-file-powerpoint"></i> slides</a>
+        &nbsp;&nbsp;
+      {% endif %}
+      {% if paper.code %}
+      <a href="{{ paper.code }}"><i class="fa-regular fa-file-code"></i> code</a>
+      {% endif %}
+    </p>
+  </div>
+  {% endfor %}
+
+{% endfor %}
+
+<h2><strong>Patents</strong></h2>
+
+{% assign patents = site.data.patents | group_by: "year" | uniq %}
+{% for year_group in patents %}
+<!-- <h3 class="fw-bold">{{ year_group.name }}</h3> -->
+  {% for patent in year_group.items %}
+  <div class="publication lh-sm">
+    <p class="h5 my-1">
+      {{ patent.title }}
+    </p>
+    <p class="my-1">{{ patent.author | replace: " and ", ", " | safe }}</p>
+    <p class="my-1 text-conf">{% if patent.type %}{{ patent.type }}{% endif %}, Application No. {{ patent.application_no }}, ({{ patent.status }}: {{ patent.filed_date }}){% if patent.grant_date %}, (Granted: {{ patent.grant_date }}){% endif %}</p>
+  </div>
+  {% endfor %}
+
+{% endfor %}
