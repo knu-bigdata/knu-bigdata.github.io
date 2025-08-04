@@ -23,7 +23,7 @@ description: Template for team page.
   {% for paper in year_group.items %}
   <div class="publication lh-sm">
     <p class="h5 my-1">
-      {% if paper.file %}<a href="{{ paper.file }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}
+      {{ paper.title }}
     </p>
     <p class="my-1">{{ paper.author | replace: " and ", ", " | safe }}</p>
     {% if paper.abbrev %}
@@ -64,7 +64,7 @@ description: Template for team page.
   {% for patent in year_group.items %}
   <div class="publication lh-sm">
     <p class="h5 my-1">
-      {% if patent.file %}<a href="{{ patent.file }}">{{ patent.title }}</a>{% else %}{{ patent.title }}{% endif %}
+      {{ patent.title }}
     </p>
     <p class="my-1">{{ patent.author | replace: " and ", ", " | safe }}</p>
     <p class="my-1 text-conf">{% if patent.type %}{{ patent.type }}{% endif %}, Application No. {{ patent.application_no }}, ({{ patent.status }}: {{ patent.filed_date }}){% if patent.grant_date %}, (Granted: {{ patent.grant_date }}){% endif %}</p>
