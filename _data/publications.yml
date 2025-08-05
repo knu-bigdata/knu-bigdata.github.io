@@ -11,7 +11,7 @@
   file: https://doi.org/10.1145/3589279
   slides: "2023-sigmod-park-qaad-slides"
   code: https://github.com/postechdblab/qaad
-- title: "A Study on the Construction of a Database for On-site Safety Accidents in Hazardous Chemical Workplaces"
+- title: "A Study on the Construction of a Database for On-Site Safety Accidents in Hazardous Chemical Workplaces"
   author: "Jaehyun Ha and Sangoh Lee and Taesung Lee and <b>Yeonsu Park</b> and Wook-Shin Han<sup>†</sup>"
   venue: KIISE Korean DataBase Conference
   abbrev: KDBC
@@ -25,7 +25,7 @@
   file: https://doi.org/10.1145/3318464.3389702
   slides: 2020-sigmod-park-gcare-slides
   code: https://github.com/yspark-dblab/gcare
-- title: "A Survey on Worst-case Optimal Join Algorithms"
+- title: "A Survey on Worst-Case Optimal Join Algorithms"
   author: "<b>Yeonsu Park</b> and Taesung Lee and Seung-Min Lee and Junseung Hwang and Wook-Shin Han<sup>†</sup>"
   venue: KIISE Korea Computer Congress
   abbrev: KCC
