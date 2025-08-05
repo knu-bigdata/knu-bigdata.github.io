@@ -2,14 +2,15 @@
 
 .team-member {
   margin-bottom: $grid-gutter-width;
+  margin-right: 20px; // Added for horizontal spacing
   display: flex;
   flex-direction: column;
   align-items: center;
 
   // Image container
   .flex-shrink-0 {
-    width: 200px; /* Increased width */
-    height: 257px; /* Maintained 7:9 aspect ratio (200 * 180 / 140) */
+    width: 190px; /* Increased width */
+    height: 244px; /* Maintained 7:9 aspect ratio (200 * 180 / 140) */
     overflow: hidden; /* 혹시 모를 넘침 방지 */
 
     img {
