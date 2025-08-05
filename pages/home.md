@@ -28,15 +28,15 @@ Our research agenda is driven by two primary, interconnected thrusts. Our work i
 
 ## **News**
 
-- <div class="news-item"><span class="news-date">Jul. 30, 2025</span> <span class="news-text">One paper is accepted to TIS.</span></div>
-- <div class="news-item"><span class="news-date">Mar. 20, 2025</span> <span class="news-text">Gyeongmuk joined our laboratory. Welcome!</span></div>
-- <div class="news-item"><span class="news-date">Mar. 4, 2025</span> <span class="news-text">Jeongmin joined our laboratory. Welcome!</span></div>
-- <div class="news-item"><span class="news-date">Sep. 1, 2024</span> <span class="news-text">Big Data Laboratory at Kangwon National University is established.</span></div>
-- <div class="news-item"><span class="news-date">Sep. 1, 2024</span> <span class="news-text">Yeonsu joined the Kangwon National University as an assistant professor.</span></div>
-- <div class="news-item"><span class="news-date">Aug. 8, 2024</span> <span class="news-text">Yeonsu was invited to serve as a reviewer for SIGMOD Record.</span></div>
-- <div class="news-item"><span class="news-date">Jun. 23, 2023</span> <span class="news-text">Yeonsu won the Google Conference Scholarship.</span></div>
-- <div class="news-item"><span class="news-date">Feb. 23, 2023</span> <span class="news-text">One paper is accepted to SIGMOD 2023.</span></div>
-- <div class="news-item"><span class="news-date">Apr. 6, 2020</span> <span class="news-text">One paper is accepted to SIGMOD 2020.</span></div>
+<div class="news-item"><span class="news-date">🎉 Jul. 30, 2025</span> <span class="news-text">One paper is accepted to TIS.</span></div>
+<div class="news-item"><span class="news-date">👋 Mar. 20, 2025</span> <span class="news-text">Gyeongmuk joined our laboratory. Welcome!</span></div>
+<div class="news-item"><span class="news-date">👋 Mar. 4, 2025</span> <span class="news-text">Jeongmin joined our laboratory. Welcome!</span></div>
+<div class="news-item"><span class="news-date">🔬 Sep. 1, 2024</span> <span class="news-text">Big Data Laboratory at Kangwon National University is established.</span></div>
+<div class="news-item"><span class="news-date">🎉 Sep. 1, 2024</span> <span class="news-text">Yeonsu joined the Kangwon National University as an assistant professor.</span></div>
+<div class="news-item"><span class="news-date">🔍 Aug. 8, 2024</span> <span class="news-text">Yeonsu was invited to serve as a reviewer for SIGMOD Record.</span></div>
+<div class="news-item"><span class="news-date">🏆 Jun. 23, 2023</span> <span class="news-text">Yeonsu won the Google Conference Scholarship.</span></div>
+<div class="news-item"><span class="news-date">🎉 Feb. 23, 2023</span> <span class="news-text">One paper is accepted to SIGMOD 2023.</span></div>
+<div class="news-item"><span class="news-date">🎉 Apr. 6, 2020</span> <span class="news-text">One paper is accepted to SIGMOD 2020.</span></div>
 
 <!-- - [Installation]({{ '/docs/installation/' | relative_url }}) -->
 <!-- - [Configuration]({{ '/docs/configuration/' | relative_url }}) -->
