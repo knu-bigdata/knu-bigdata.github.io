@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+  {% include head.html %}
+
+  <body>
+
+    <main>
+      <div class="container">
+        <h1 class="page-title">{{ page.title }}</h1>
+      </div>
+      <div class="container content">
+          
+        {{ content
+          | replace: '<table', '<div class="table-responsive"><table'
+          | replace: '</table>', '</table></div>'
+          | replace: '<table>', '<table class="table">'
+        }}
+
+      </div>
+    </main>
+
+    
+
+  <script src="{{ '/assets/theme/js/anchor.min.js' | relative_url }}"></script>
+<script>
+  // Show anchors when hovering over headings, using anchor.js
+  (function () {
+    const headings = ".content h2[id], .content h3[id], .content h4[id], .content h5[id], .content h6[id]";
+    anchors.options = { placement: "right" };
+    anchors.add(headings);
+  })();
+</script>
+
+  </body>
+</html>
