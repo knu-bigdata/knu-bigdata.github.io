@@ -2,7 +2,7 @@ Faculty:
 - name: Yeonsu Park
   role: Assistant Professor
   image: assets/people/yeonsu.jpg
-  site: https://park-yeonsu.github.io
+  site: /people/yeonsupark/
 
 # Ph.D. Students:
 # - name: Example Ph.D. Student
