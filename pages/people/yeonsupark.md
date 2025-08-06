@@ -4,7 +4,7 @@ permalink: /people/yeonsupark/
 title: Yeonsu Park
 ---
 
-<h2 style="font-size: 2.25rem; border-bottom: none; margin-bottom: 1rem; font-weight: bold;">Yeonsu Park</h2>
+<h2 style="font-size: 2.25rem; border-bottom: none; margin-top: 1rem; margin-bottom: 1rem; font-weight: bold;">Yeonsu Park</h2>
 
 <p style="line-height: 1.4; margin-bottom: 1.5rem; font-size: 0.8rem;">
 Assistant Professor, Big Data Lab., Department of Computer Science and Engineering, Kangwon National University<br>
