@@ -27,6 +27,18 @@ I am an assistant professor in the [Department of Computer Science and Engineeri
   * Took leave of absence for two years (for mandatory military service)
 
 
+<h2 style="font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Employment</h2>
+
+*   **Assistant Professor**, Kangwon National University, Republic of Korea <span style="float: right;">Sep. 2024 -- Present</span>
+*   **Postdoctoral Research Scientist**, POSTECH, Republic of Korea <span style="float: right;">Feb. 2024 -- Aug. 2024</span>
+*   **Researcher**, POSTECH, Republic of Korea <span style="float: right;">Oct. 2017 -- Feb. 2018</span>
+*   **Software Engineer Intern**, NCSOFT, Republic of Korea <span style="float: right;">Jan. 2012 -- Feb. 2012</span>
+
+<h2 style="font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Research Interests</h2>
+
+Big Data Processing, Database Query Processing and Optimization, Algorithms
+
+
 <h2 style="font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Publications</h2>
 
 <h3 style="font-size: 1.2rem; margin-top: 1.5rem; margin-bottom: -0.25rem; font-weight: bold;">Peer-Reviewed Articles</h3>
