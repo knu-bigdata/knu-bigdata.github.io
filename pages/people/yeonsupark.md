@@ -19,6 +19,7 @@ I am an assistant professor in the [Department of Computer Science and Engineeri
 <h2 style="font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Education</h2>
 
 * **Ph.D. in Computer Science and Engineering**, POSTECH <span style="float: right;">Feb. 2018 -- Feb. 2024</span>
+  * Dissertation: Scalable Execution of Massive Number of Small Queries in Spark
   * Advisor: Prof. Wook-Shin Han
 
 * **B.S. in Software Engineering**, Sungkyunkwan University <span style="float: right;">Mar. 2011 -- Feb. 2017</span>
