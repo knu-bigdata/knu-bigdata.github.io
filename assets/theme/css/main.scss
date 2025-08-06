@@ -15,9 +15,9 @@ $default_footer_color: #6c757d;
 // Custom colors are optional, meaning they can be undefined in _config.yml
 // Since an empty "$custom_links: ;" would result in a scss compilation error,
 // we combine them with a default color as a space-separated list
-$custom_link_color: {{ site.colors.links | default: '$default_link_color' }};
-$custom_banner_color: {{ site.colors.banner | default: '$default_banner_color' }};
-$custom_footer_color: {{ site.colors.footer | default: '$default_footer_color' }};
+$custom_link_color: {{ site.colors.links | default: '#007bff' }};
+$custom_banner_color: {{ site.colors.banner | default: '#007bff' }};
+$custom_footer_color: {{ site.colors.footer | default: '#6c757d' }};
 
 // Set to default color if custom color is an invalid color value
 @if type-of($custom_link_color) != color { $custom_link_color: $default_link_color; }
