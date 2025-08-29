@@ -9,17 +9,13 @@ Faculty:
 #   role: Ph.D. Student
 #   since: Fall 2023
 
-# Master's Students:
-# - name: Example Master's Student
-#   role: Master's Student
-#   since: Spring 2024
-
-Undergraduate Researchers:
+Master's Students:
 - name: Gyeongmuk Park
-  role: Undergrad. Researcher
-  since: Spring 2025
+  role: Master's Student
+  since: Fall 2025
   image: assets/people/gyeongmuk.jpeg
 
+Undergraduate Researchers:
 - name: Jeongmin Kim
   role: Undergrad. Researcher
   since: Spring 2025
