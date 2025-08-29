@@ -14,14 +14,14 @@ Our laboratory offers a comprehensive curriculum designed to equip students with
 This course introduces the principles of database management systems, focusing on relational databases. Topics include data modeling (ER diagrams), relational algebra, SQL, database design (normalization), and transaction management, providing a solid foundation for data storage and retrieval.
 
 *   Audience: Senior-level undergraduate students
-*   Semester: Fall 2024 - 2025
+*   Semester: Fall 2024 – 2025
 
 ### **Algorithms (4471016)**
 
 This course covers the design and analysis of efficient algorithms. Key topics include algorithm complexity analysis (Big O notation), common algorithmic paradigms such as divide and conquer, dynamic programming, greedy algorithms, and graph algorithms, along with their applications.
 
 *   Audience: Junior-level undergraduate students
-*   Semester: Fall 2024 - 2025
+*   Semester: Fall 2024 – 2025
 
 ### **Database Programming (4471039)**
 
