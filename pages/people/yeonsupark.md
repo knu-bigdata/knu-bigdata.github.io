@@ -137,14 +137,12 @@ Big Data Processing, Database Query Processing and Optimization, Algorithms
 
 <h2 style="font-size: 1.5rem; margin-top: 2rem; margin-bottom: 1rem; font-weight: bold;">Academic Talks</h2>
 
-*   **QaaD (Query-as-a-Data): Scalable Execution of Massive Number of Small Queries in Spark**
-    *   School of Computer Science and Engineering, Kyungpook National University, Online <span style="float: right;">Jun. 2025</span>
-    *   Graduate School of Data Science, Kangwon National University, Chuncheon, Republic of Korea <span style="float: right;">Mar. 2025</span>
-    *   ACM SIGMOD 2023, Seattle, WA, USA <span style="float: right;">Jun. 2023</span>
-*   **G-CARE: A Framework for Performance Benchmarking of Cardinality Estimation Techniques for Subgraph Matching**
-    *   Top Conference Session, Korea Computer Congress 2020 (Virtual) <span style="float: right;">Jul. 2020</span>
-    *   ACM SIGMOD 2020, Portland, OR, USA (Virtual) <span style="float: right;">Jun. 2020</span>
-    *   SAP Labs Korea, Seoul, Republic of Korea <span style="float: right;">Nov. 2019</span>
+*   School of Computer Science and Engineering, Kyungpook National University, Online <span style="float: right;">Jun. 2025</span>
+*   Graduate School of Data Science, Kangwon National University, Chuncheon, Republic of Korea <span style="float: right;">Mar. 2025</span>
+*   ACM SIGMOD 2023, Seattle, WA, USA <span style="float: right;">Jun. 2023</span>
+*   Top Conference Session, Korea Computer Congress 2020 (Virtual) <span style="float: right;">Jul. 2020</span>
+*   ACM SIGMOD 2020, Portland, OR, USA (Virtual) <span style="float: right;">Jun. 2020</span>
+*   SAP Labs Korea, Seoul, Republic of Korea <span style="float: right;">Nov. 2019</span>
 
 <h2 style="font-size: 1.5rem; margin-top: 2rem; margin-bottom: 1rem; font-weight: bold;">Academic Service</h2>
 
