@@ -14,7 +14,7 @@ Assistant Professor, Big Data Lab., Department of Computer Science and Engineeri
 <a href="https://scholar.google.com/citations?user=DdYOuJkAAAAJ">Google Scholar</a> | <a href="https://dblp.org/pid/266/5948.html">DBLP</a> | <a href="https://orcid.org/0009-0001-9355-2140">ORCID</a> | <a href="https://www.linkedin.com/in/yeonsu-park">LinkedIn</a> | <a href="https://github.com/park-yeonsu">GitHub</a> | <a href="/assets/cv/cv-yeonsupark.pdf">CV</a>
 </p>
 
-I am an assistant professor in the [Department of Computer Science and Engineering](https://cse.kangwon.ac.kr/cse/) at [Kangwon National University](https://wwwk.kangwon.ac.kr/english/index.do), where I lead the [Big Data Lab](https://bigdata.kangwon.ac.kr). Previously, I was a postdoctoral research scientist at [POSTECH](https://postech.ac.kr/eng). I received my Ph.D. in Computer Science and Engineering from [POSTECH](https://postech.ac.kr/eng), where I was fortunate to be advised by Professor Wook-Shin Han. Before that, I obtained my B.S. degree in Software Engineering from [Sungkyunkwan University](https://www.skku.edu/eng/). My research interests include big data processing, query processing, and query optimization.
+I am an Assistant Professor in the [Department of Computer Science and Engineering](https://cse.kangwon.ac.kr/cse/) at [Kangwon National University](https://wwwk.kangwon.ac.kr/english/index.do), where I lead the [Big Data Lab](https://bigdata.kangwon.ac.kr). Previously, I was a postdoctoral research scientist at [POSTECH](https://postech.ac.kr/eng). I received my Ph.D. in Computer Science and Engineering from [POSTECH](https://postech.ac.kr/eng), where I was fortunate to be advised by Professor Wook-Shin Han. Before that, I obtained my B.S. degree in Software Engineering from [Sungkyunkwan University](https://www.skku.edu/eng/). My research interests include big data processing, query processing, and query optimization.
 
 <h2 style="font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Education</h2>
 
@@ -148,8 +148,9 @@ Big Data Processing, Database Query Processing and Optimization, Algorithms
 
 <h2 style="font-size: 1.5rem; margin-top: 2rem; margin-bottom: 1rem; font-weight: bold;">Academic Service</h2>
 
-*   **Program Committee Member**, KIISE Korean DataBase Conference (KDBC) <span style="float: right;">2025</span>
+*   **Program Committee Member**, International Conference on Database Systems for Advanced Applications (DASFAA) <span style="float: right;">2026</span>
 *   **Program Committee Member**, AAAI Conference on Artificial Intelligence (AAAI) <span style="float: right;">2026</span>
+*   **Program Committee Member**, KIISE Korean DataBase Conference (KDBC) <span style="float: right;">2025</span>
 *   **Member of the Board of Directors**, KIISE Data Society of Korea <span style="float: right;">2025 -- Present</span>
 *   **Reviewer**, SIGMOD Record <span style="float: right;">2024</span>
 
