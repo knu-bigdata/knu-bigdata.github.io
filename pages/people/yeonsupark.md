@@ -66,7 +66,7 @@ Big Data Processing, Database Query Processing and Optimization, Algorithms
     {% if paper.abbrev %}
       <p class="my-1 text-conf" style="font-size: 0.9rem;">{% if paper.venue %}{{ paper.venue }}{% endif %} {% if paper.abbrev %}({{ paper.abbrev | safe }}){% endif %}, {% if paper.year %}{{ paper.year }}{% endif %}</p>
     {% else %}
-      <p class="my-1 text-conf" style="font-size: 0.9rem;">{{ paper.venue }}</p>
+      <p class="my-1 text-conf" style="font-size: 0.9rem;">{% if paper.venue %}{{ paper.venue }}{% endif %}{% if paper.year %}, {{ paper.year }}{% endif %}</p>
     {% endif %}
     <p class="my-1" style="font-size: 0.9rem;">
       {% if paper.file %}
