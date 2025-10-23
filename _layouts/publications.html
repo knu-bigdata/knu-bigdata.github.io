@@ -29,7 +29,7 @@ description: Template for team page.
     {% if paper.abbrev %}
       <p class="my-1 text-conf">{% if paper.venue %}{{ paper.venue }}{% endif %} {% if paper.abbrev %}({{ paper.abbrev | safe }}){% endif %}, {% if paper.year %}{{ paper.year }}{% endif %}</p>
     {% else %}
-      <p class="my-1 text-conf">{{ paper.venue }}</p>
+      <p class="my-1 text-conf">{% if paper.venue %}{{ paper.venue }}{% endif %}{% if paper.year %}, {{ paper.year }}{% endif %}</p>
     {% endif %}
     <p class="my-1">
       {% if paper.file %}
