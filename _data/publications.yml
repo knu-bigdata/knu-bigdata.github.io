@@ -3,6 +3,10 @@
   venue: IEICE Transactions on Information and Systems
   abbrev: TIS
   year: 2026
+- title: "Large Language Models for Semantic Join: A Comprehensive Survey (to appear)"
+  author: "Kijae Hong and <b>Yeonsu Park</b><sup>†</sup>"
+  venue: IEEE Access
+  year: 2025
 - title: "QaaD (Query-as-a-Data): Scalable Execution of Massive Number of Small Queries in Spark"
   author: "<b>Yeonsu Park</b> and Byungchul Tak<sup>†</sup> and Wook-Shin Han<sup>†</sup>"
   venue: ACM International Conference on Management of Data
