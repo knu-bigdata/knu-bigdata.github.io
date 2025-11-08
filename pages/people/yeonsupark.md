@@ -7,7 +7,7 @@ title: Yeonsu Park
 <h2 style="font-size: 2.25rem; border-bottom: none; margin-top: 1rem; margin-bottom: 1rem; font-weight: bold;">Yeonsu Park</h2>
 
 <p style="line-height: 1.4; margin-bottom: 1.5rem; font-size: 0.8rem;">
-Assistant Professor, <a href="https://bigdata.kangwon.ac.kr>Big Data Lab.</a>, <a href="https://cse.kangwon.ac.kr">Department of Computer Science and Engineering</a>, <a href="https://wwwk.kangwon.ac.kr/english/index.do>Kangwon National University</a><br>
+Assistant Professor, <a href="https://bigdata.kangwon.ac.kr">Big Data Lab.</a>, <a href="https://cse.kangwon.ac.kr">Department of Computer Science and Engineering</a>, <a href="https://wwwk.kangwon.ac.kr/english/index.do">Kangwon National University</a><br>
 📍 Office: 407 Hanbit Hall<br>
 📞 Phone: +82-33-250-8446<br>
 📧 Email: <a href="mailto:yeonsu.park@kangwon.ac.kr">yeonsu.park@kangwon.ac.kr</a><br>
