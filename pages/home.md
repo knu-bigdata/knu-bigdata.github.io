@@ -28,7 +28,7 @@ Our research agenda is driven by two primary, interconnected thrusts. Our work i
 
 ## **News**
 
-<div class="news-item"><span class="news-date">🎉 Nov. 8, 2025</span> <span class="news-text">One paper is accepted to AAAI 2026.</span></div>
+<div class="news-item"><span class="news-date">🎉 Nov. 8, 2025</span> <span class="news-text">One paper is accepted to <b>AAAI 2026, a top-tier conference in artificial intelligence</b>.</span></div>
 <div class="news-item"><span class="news-date">🎉 Oct. 23, 2025</span> <span class="news-text">One paper is accepted to Access.</span></div>
 <div class="news-item"><span class="news-date">🔍 Sep. 25, 2025</span> <span class="news-text">Yeonsu was invited to serve as a Program Committee member for DASFAA 2026.</span></div>
 <div class="news-item"><span class="news-date">👋 Sep. 1, 2025</span> <span class="news-text">Gyeongmuk has started the Integrated B.S./M.S. Program in our lab. Welcome aboard!</span></div>
@@ -40,8 +40,8 @@ Our research agenda is driven by two primary, interconnected thrusts. Our work i
 <div class="news-item"><span class="news-date">🎉 Sep. 1, 2024</span> <span class="news-text">Yeonsu joined the Kangwon National University as an assistant professor.</span></div>
 <div class="news-item"><span class="news-date">🔍 Aug. 8, 2024</span> <span class="news-text">Yeonsu was invited to serve as a reviewer for SIGMOD Record.</span></div>
 <div class="news-item"><span class="news-date">🏆 Jun. 23, 2023</span> <span class="news-text">Yeonsu won the Google Conference Scholarship.</span></div>
-<div class="news-item"><span class="news-date">🎉 Feb. 23, 2023</span> <span class="news-text">One paper is accepted to SIGMOD 2023.</span></div>
-<div class="news-item"><span class="news-date">🎉 Apr. 6, 2020</span> <span class="news-text">One paper is accepted to SIGMOD 2020.</span></div>
+<div class="news-item"><span class="news-date">🎉 Feb. 23, 2023</span> <span class="news-text">One paper is accepted to <b>SIGMOD 2023, a top-tier conference in data management</b>.</span></div>
+<div class="news-item"><span class="news-date">🎉 Apr. 6, 2020</span> <span class="news-text">One paper is accepted to <b>SIGMOD 2020, a top-tier conference in data management</b>.</span></div>
 
 <!-- - [Installation]({{ '/docs/installation/' | relative_url }}) -->
 <!-- - [Configuration]({{ '/docs/configuration/' | relative_url }}) -->
