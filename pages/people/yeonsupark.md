@@ -137,6 +137,7 @@ Big Data Processing, Database Query Processing and Optimization, Algorithms
 
 <h2 style="font-size: 1.5rem; margin-top: 2rem; margin-bottom: 1rem; font-weight: bold;">Academic Talks</h2>
 
+*   Department of Intelligent Semiconductor Engineering, Ajou University, Suwon, Republic of Korea <span style="float: right;">Nov. 2025</span>
 *   School of Computer Science and Engineering, Kyungpook National University, Online <span style="float: right;">Jun. 2025</span>
 *   Graduate School of Data Science, Kangwon National University, Chuncheon, Republic of Korea <span style="float: right;">Mar. 2025</span>
 *   ACM SIGMOD 2023, Seattle, WA, USA <span style="float: right;">Jun. 2023</span>

@@ -28,6 +28,7 @@ Our research agenda is driven by two primary, interconnected thrusts. Our work i
 
 ## **News**
 
+<div class="news-item"><span class="news-date">🎤 Nov. 20, 2025</span> <span class="news-text">Yeonsu gave an invited talk at Ajou University.</span></div>
 <div class="news-item"><span class="news-date">🎉 Nov. 8, 2025</span> <span class="news-text">One paper is accepted to AAAI 2026, a top-tier conference in artificial intelligence.</span></div>
 <div class="news-item"><span class="news-date">🎉 Oct. 23, 2025</span> <span class="news-text">One paper is accepted to Access.</span></div>
 <div class="news-item"><span class="news-date">🔍 Sep. 25, 2025</span> <span class="news-text">Yeonsu was invited to serve as a Program Committee member for DASFAA 2026.</span></div>
