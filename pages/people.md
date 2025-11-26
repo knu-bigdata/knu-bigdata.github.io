@@ -6,5 +6,4 @@ permalink: /people/
 ---
 
 {:.alert .alert-warning}
-📌 We are seeking prospective Master's and Ph.D. students interested in **Big Data**/**AI** research. If you are interested, please contact Yeonsu at [&#121;&#101;&#111;&#110;&#115;&#117;&#46;&#112;&#97;&#114;&#107;&#64;&#107;&#97;&#110;&#103;&#119;&#111;&#110;&#46;&#97;&#99;&#46;&#107;&#114;](mailto:&#121;&#101;&#111;&#110;&#115;&#117;&#46;&#112;&#97;&#114;&#107;&#64;&#107;&#97;&#110;&#103;&#119;&#111;&#110;&#46;&#97;&#99;&#46;&#107;&#114;) with your curriculum vitae and official academic transcript.
-
+📌 We are seeking prospective Master's and Ph.D. students interested in **Big Data**/**AI** research. If you are interested, please submit [this form](https://docs.google.com/forms/d/e/1FAIpQLSd3raB71N9koZ2Rw_CYA2ENnHzmf-_McDKTFQVwfNSWqUJnpQ/viewform?usp=sharing&ouid=100432898421133694581) to apply.
