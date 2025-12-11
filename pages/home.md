@@ -28,6 +28,7 @@ Our research agenda is driven by two primary, interconnected thrusts. Our work i
 
 ## **News**
 
+<div class="news-item"><span class="news-date">👋 Dec. 11, 2025</span> <span class="news-text">Wooseok joined our laboratory as an undergraduate researcher. Welcome!</span></div>
 <div class="news-item"><span class="news-date">👋 Nov. 26, 2025</span> <span class="news-text">Yoonseo joined our laboratory as an undergraduate researcher. Welcome!</span></div>
 <div class="news-item"><span class="news-date">🎤 Nov. 20, 2025</span> <span class="news-text">Yeonsu gave an invited talk at Ajou University.</span></div>
 <div class="news-item"><span class="news-date">🎉 Nov. 8, 2025</span> <span class="news-text">One paper is accepted to AAAI 2026, a top-tier conference in artificial intelligence.</span></div>
