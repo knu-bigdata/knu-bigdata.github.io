@@ -25,7 +25,20 @@ description: Template for team page.
     <p class="h5 my-1">
       {{ paper.title }}
     </p>
-    <p class="my-1">{{ paper.author | replace: " and ", ", " | safe }}</p>
+    {% assign formatted_author = paper.author | replace: " and ", ", " %}
+    {% for member in site.data.people.Faculty %}
+      {% capture bold_name %}<b>{{ member.name }}</b>{% endcapture %}
+      {% assign formatted_author = formatted_author | replace: member.name, bold_name %}
+    {% endfor %}
+    {% for member in site.data.people["Master's Students"] %}
+      {% capture bold_name %}<b>{{ member.name }}</b>{% endcapture %}
+      {% assign formatted_author = formatted_author | replace: member.name, bold_name %}
+    {% endfor %}
+    {% for member in site.data.people["Undergraduate Researchers"] %}
+      {% capture bold_name %}<b>{{ member.name }}</b>{% endcapture %}
+      {% assign formatted_author = formatted_author | replace: member.name, bold_name %}
+    {% endfor %}
+    <p class="my-1">{{ formatted_author }}</p>
     {% if paper.abbrev %}
       <p class="my-1 text-conf">{% if paper.venue %}{{ paper.venue }}{% endif %} {% if paper.abbrev %}({{ paper.abbrev | safe }}){% endif %}, {% if paper.year %}{{ paper.year }}{% endif %}</p>
     {% else %}
