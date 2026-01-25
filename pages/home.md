@@ -33,11 +33,11 @@ Our research agenda is driven by two primary, interconnected thrusts. Our work i
 <div class="news-item"><span class="news-date">👋 Nov. 26, 2025</span> <span class="news-text">Yoonseo joined our laboratory as an undergraduate researcher. Welcome!</span></div>
 <div class="news-item"><span class="news-date">🎤 Nov. 20, 2025</span> <span class="news-text">Yeonsu gave an invited talk at Ajou University.</span></div>
 <div class="news-item"><span class="news-date">🎉 Nov. 8, 2025</span> <span class="news-text">One paper is accepted to AAAI 2026, a top-tier conference in artificial intelligence.</span></div>
-<div class="news-item"><span class="news-date">🎉 Oct. 23, 2025</span> <span class="news-text">One paper is accepted to Access.</span></div>
+<div class="news-item"><span class="news-date">🎉 Oct. 23, 2025</span> <span class="news-text">One paper is accepted to IEEE Access.</span></div>
 <div class="news-item"><span class="news-date">🔍 Sep. 25, 2025</span> <span class="news-text">Yeonsu was invited to serve as a Program Committee member for DASFAA 2026.</span></div>
 <div class="news-item"><span class="news-date">👋 Sep. 1, 2025</span> <span class="news-text">Gyeongmuk has started the Integrated B.S./M.S. Program in our lab. Welcome aboard!</span></div>
 <div class="news-item"><span class="news-date">🔍 Aug. 6, 2025</span> <span class="news-text">Yeonsu was invited to serve as a Program Committee member for AAAI 2026.</span></div>
-<div class="news-item"><span class="news-date">🎉 Jul. 30, 2025</span> <span class="news-text">One paper is accepted to TIS.</span></div>
+<div class="news-item"><span class="news-date">🎉 Jul. 30, 2025</span> <span class="news-text">One paper is accepted to IEICE TIS.</span></div>
 <div class="news-item"><span class="news-date">👋 Mar. 20, 2025</span> <span class="news-text">Gyeongmuk joined our laboratory as an undergraduate researcher. Welcome!</span></div>
 <div class="news-item"><span class="news-date">👋 Mar. 4, 2025</span> <span class="news-text">Jeongmin joined our laboratory as an undergraduate researcher. Welcome!</span></div>
 <div class="news-item"><span class="news-date">🔬 Sep. 1, 2024</span> <span class="news-text">Big Data Laboratory at Kangwon National University is established.</span></div>
