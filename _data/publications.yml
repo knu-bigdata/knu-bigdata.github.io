@@ -1,7 +1,8 @@
-- title: "A Survey of Text Deduplication: From Syntactic Matching to Semantic Understanding (to appear)"
+- title: "A Survey of Text Deduplication: From Syntactic Matching to Semantic Understanding"
   author: "Jeongmin Kim and Yeonsu Park<sup>†</sup>"
   venue: IEEE Access
   year: 2026
+  file: https://doi.org/10.1109/ACCESS.2026.3658439
 - title: "A Paradigm Shift in High-Resolution Depth Estimation Using SPAD-Based LiDAR Histograms: From Signal Filtering to Lightweight Similarity Learning (to appear)"
   author: "Minsung Lee<sup>*</sup> and Seo Hyun Kim<sup>*</sup>, Yeonsu Park<sup>†</sup> and Hyeongseok Seo<sup>†</sup> and Jongmin Lee<sup>†</sup>"
   venue: AAAI Conference on Artificial Intelligence
