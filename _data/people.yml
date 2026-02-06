@@ -16,11 +16,6 @@ Master's Students:
   image: assets/people/gyeongmuk.jpeg
 
 Undergraduate Researchers:
-- name: Jeongmin Kim
-  role: Undergrad. Researcher
-  since: Spring 2025
-  image: assets/people/jeongmin.jpg
-
 - name: Yoonseo Ahn
   role: Undergrad. Researcher
   since: Fall 2025
@@ -30,3 +25,8 @@ Undergraduate Researchers:
   role: Undergrad. Researcher
   since: Fall 2025
   image: assets/people/wooseok.jpeg
+
+- name: Gijun Song
+  role: Undergrad. Researcher
+  since: Fall 2025
+  image: assets/people/gijun.jpg
