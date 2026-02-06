@@ -14,7 +14,9 @@ description: Template for team page.
 <div class="row mb-5">
   {% for category in people %}
 
-  
+  {% if category[0] == "FormerMembers" %}
+    {% continue %}
+  {% endif %}
 
   {% if category[0] == "Alumni" %}
   <hr>

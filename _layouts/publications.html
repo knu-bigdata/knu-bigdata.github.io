@@ -38,6 +38,10 @@ description: Template for team page.
       {% capture bold_name %}<b>{{ member.name }}</b>{% endcapture %}
       {% assign formatted_author = formatted_author | replace: member.name, bold_name %}
     {% endfor %}
+    {% for member in site.data.people["FormerMembers"] %}
+      {% capture bold_name %}<b>{{ member.name }}</b>{% endcapture %}
+      {% assign formatted_author = formatted_author | replace: member.name, bold_name %}
+    {% endfor %}
     <p class="my-1">{{ formatted_author }}</p>
     {% if paper.abbrev %}
       <p class="my-1 text-conf">{% if paper.venue %}{{ paper.venue }}{% endif %} {% if paper.abbrev %}({{ paper.abbrev | safe }}){% endif %}, {% if paper.year %}{{ paper.year }}{% endif %}</p>
