@@ -1,3 +1,8 @@
+- title: "Augmented Code Language Models: A Survey on Advanced Code Intelligence (to appear)"
+  author: "Seonghyeon Lee and Gyeongmuk Park and Jeongmin Kim and Yeonsu Park<sup>†</sup>"
+  venue: IEICE Transactions on Information and Systems
+  abbrev: TIS
+  year: 2026
 - title: "A Survey of Text Deduplication: From Syntactic Matching to Semantic Understanding"
   author: "Jeongmin Kim and Yeonsu Park<sup>†</sup>"
   venue: IEEE Access

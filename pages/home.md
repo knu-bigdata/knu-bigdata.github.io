@@ -28,6 +28,7 @@ Our research agenda is driven by two primary, interconnected thrusts. Our work i
 
 ## **News**
 
+<div class="news-item"><span class="news-date">🎉 Feb. 7, 2026</span> <span class="news-text">One paper is accepted to IEICE TIS.</span></div>
 <div class="news-item"><span class="news-date">👋 Feb. 5, 2026</span> <span class="news-text">Gijun joined our laboratory as an undergraduate researcher. Welcome!</span></div>
 <div class="news-item"><span class="news-date">🎉 Jan. 20, 2026</span> <span class="news-text">One paper is accepted to IEEE Access.</span></div>
 <div class="news-item"><span class="news-date">👋 Dec. 11, 2025</span> <span class="news-text">Wooseok joined our laboratory as an undergraduate researcher. Welcome!</span></div>
