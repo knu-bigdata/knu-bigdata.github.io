@@ -1,3 +1,7 @@
+- title: "Minimizing Response Latency in LLM-Based Agent Systems: A Comprehensive Survey (to appear)"
+  author: "Gyeongmuk Park and Seonghyeon Lee<sup>†</sup> and Yeonsu Park<sup>†</sup>"
+  venue: IEEE Access
+  year: 2026
 - title: "Augmented Code Language Models: A Survey on Advanced Code Intelligence (to appear)"
   author: "Seonghyeon Lee and Gyeongmuk Park and Jeongmin Kim and Yeonsu Park<sup>†</sup>"
   venue: IEICE Transactions on Information and Systems
