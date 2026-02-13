@@ -17,11 +17,12 @@
   venue: AAAI Conference on Artificial Intelligence
   abbrev: AAAI
   year: 2026
-- title: "Accelerating Sequential Pattern Mining on Spark: A SPADE-Based Approach (to appear)"
+- title: "Accelerating Sequential Pattern Mining on Spark: A SPADE-Based Approach"
   author: "Yeonsu Park<sup>†</sup> and Seonghyeon Lee<sup>†</sup>"
   venue: IEICE Transactions on Information and Systems
   abbrev: TIS
   year: 2026
+  file: https://doi.org/10.1587/transinf.2025EDL8010
 - title: "Large Language Models for Semantic Join: A Comprehensive Survey"
   author: "Kijae Hong and Yeonsu Park<sup>†</sup>"
   venue: IEEE Access
