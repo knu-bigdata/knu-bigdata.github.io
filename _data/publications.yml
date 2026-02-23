@@ -1,3 +1,9 @@
+
+- title: "Batcher: Learning to Construct Cost-Efficient Batches of Small Queries in Big Data Processing Platforms (to appear)"
+  author: "Yeonsu Park<sup>*</sup> and Taesung Lee<sup>*</sup> and Byungchul Tak<sup>†</sup> and Wook-Shin Han<sup>†</sup>"
+  venue: IEEE International Conference on Data Engineering
+  abbrev: ICDE
+  year: 2026
 - title: "Minimizing Response Latency in LLM-Based Agent Systems: A Comprehensive Survey"
   author: "Gyeongmuk Park and Seonghyeon Lee<sup>†</sup> and Yeonsu Park<sup>†</sup>"
   venue: IEEE Access
