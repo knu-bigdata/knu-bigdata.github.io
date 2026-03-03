@@ -28,14 +28,14 @@ This course covers the design and analysis of efficient algorithms. Key topics i
 This course is a comprehensive exploration of database programming, encompassing both traditional database concepts and modern big data technologies. Students will gain practical experience in data collection, storage, processing, and analysis using contemporary tools like Apache Spark, alongside mastering foundational principles of relational databases and SQL.
 
 *   Audience: Senior-level undergraduate students
-*   Semester: Spring 2025
+*   Semester: Spring 2025 – 2026
 
 ### **Data Structures (4471010)**
 
 This course provides a foundational understanding of fundamental data structures and algorithms. Topics include arrays, linked lists, trees, graphs, hashing, sorting, and searching, emphasizing their design, implementation, and analysis for efficient problem-solving.
 
 *   Audience: Junior-level undergraduate students
-*   Semester: Spring 2025
+*   Semester: Spring 2025 – 2026
 
 ### **Advanced Data Programming (238048)**
 

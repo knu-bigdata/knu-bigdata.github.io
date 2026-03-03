@@ -160,8 +160,8 @@ Big Data Processing, Database Query Processing and Optimization, Algorithms
 
 *   **Database (4471030)**, Instructor, Kangwon National University <span style="float: right;">Fall 2024 – 2025</span>
 *   **Algorithms (4471016)**, Instructor, Kangwon National University <span style="float: right;">Fall 2024 – 2025</span>
-*   **Database Programming (4471039)**, Instructor, Kangwon National University <span style="float: right;">Spring 2025</span>
-*   **Data Structures (4471010)**, Instructor, Kangwon National University <span style="float: right;">Spring 2025</span>
+*   **Database Programming (4471039)**, Instructor, Kangwon National University <span style="float: right;">Spring 2025 – 2026</span>
+*   **Data Structures (4471010)**, Instructor, Kangwon National University <span style="float: right;">Spring 2025 – 2026</span>
 *   **Advanced Data Programming (238048)**, Instructor, Kangwon National University <span style="float: right;">Spring 2025</span>
 *   **C Programming (1410033)**, Instructor, Kangwon National University <span style="float: right;">Fall 2024</span>
 *   **Database System (CSED421)**, Teaching Assistant, POSTECH <span style="float: right;">Spring 2021</span>
@@ -169,5 +169,5 @@ Big Data Processing, Database Query Processing and Optimization, Algorithms
 *   **Advanced Data Programming**, Teaching Assistant, Samsung <span style="float: right;">2020</span>
 *   **Database System (CSED421)**, Teaching Assistant, POSTECH <span style="float: right;">Fall 2019</span>
 
-<p style="text-align: right; color: #888; font-size: 0.9rem; margin-top: 2rem;">Last Updated: Feb. 2026</p>
+<p style="text-align: right; color: #888; font-size: 0.9rem; margin-top: 2rem;">Last Updated: Mar. 2026</p>
 
