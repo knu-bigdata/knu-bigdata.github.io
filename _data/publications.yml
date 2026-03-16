@@ -8,11 +8,12 @@
   venue: IEEE Access
   year: 2026
   file: https://doi.org/10.1109/ACCESS.2026.3664226
-- title: "Augmented Code Language Models: A Survey on Advanced Code Intelligence (to appear)"
+- title: "Augmented Code Language Models: A Survey on Advanced Code Intelligence"
   author: "Seonghyeon Lee and Gyeongmuk Park and Jeongmin Kim and Yeonsu Park<sup>†</sup>"
   venue: IEICE Transactions on Information and Systems
   abbrev: TIS
   year: 2026
+  file: https://doi.org/10.1587/transinf.2025EDR0002
 - title: "A Survey of Text Deduplication: From Syntactic Matching to Semantic Understanding"
   author: "Jeongmin Kim and Yeonsu Park<sup>†</sup>"
   venue: IEEE Access
