@@ -123,7 +123,7 @@ Big Data Processing, Database Query Processing and Optimization, Algorithms
   * National Research Foundation of Korea (NRF), Young Researcher Program
   * Role: Principal Investigator (PI) <span style="float: right;">KRW 300,000,000</span>
 
-* **Large Language Models for Semantic Join** <span style="float: right;">Apr. 2025 -- Jan. 2026</span>
+* **A Study on Large Language Models for Semantic Join** <span style="float: right;">Apr. 2025 -- Jan. 2026</span>
   * Kangwon National University, New Faculty Start-Up Grant
   * Role: Principal Investigator (PI) <span style="float: right;">KRW 15,000,000</span>
 
