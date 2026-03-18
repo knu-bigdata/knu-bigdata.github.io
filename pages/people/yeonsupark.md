@@ -119,6 +119,10 @@ Big Data Processing, Database Query Processing and Optimization, Algorithms
 
 <h2 style="font-size: 1.5rem; margin-top: 2rem; margin-bottom: 1rem; font-weight: bold;">Research Grants</h2>
 
+* **Integrated Optimization of LLM Inference and Database Storage Architecture via Composite Reuse Scheduling** <span style="float: right;">Apr. 2026 -- Jan. 2027</span>
+  * Kangwon National University, New Faculty Start-Up Grant
+  * Role: Principal Investigator (PI) <span style="float: right;">KRW 15,000,000</span>
+
 * **An Intelligent Query Batch Generation System for Large-Scale Query Processing in Big Data Platforms** <span style="float: right;">Mar. 2026 -- Feb. 2029</span>
   * National Research Foundation of Korea (NRF), Young Researcher Program
   * Role: Principal Investigator (PI) <span style="float: right;">KRW 300,000,000</span>
