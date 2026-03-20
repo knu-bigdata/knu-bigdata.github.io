@@ -19,11 +19,14 @@
   venue: IEEE Access
   year: 2026
   file: https://doi.org/10.1109/ACCESS.2026.3658439
-- title: "A Paradigm Shift in High-Resolution Depth Estimation Using SPAD-Based LiDAR Histograms: From Signal Filtering to Lightweight Similarity Learning (to appear)"
+- title: "A Paradigm Shift in High-Resolution Depth Estimation Using SPAD-Based LiDAR Histograms: From Signal Filtering to Lightweight Similarity Learning"
   author: "Minsung Lee<sup>*</sup> and Seo Hyun Kim<sup>*</sup>, Yeonsu Park<sup>†</sup> and Hyeongseok Seo<sup>†</sup> and Jongmin Lee<sup>†</sup>"
   venue: AAAI Conference on Artificial Intelligence
   abbrev: AAAI
   year: 2026
+  file: https://doi.org/10.1609/aaai.v40i8.37513
+  slides: "2026-aaai-litofnet-slides"
+  code: https://github.com/knu-bigdata/litofnet
 - title: "Accelerating Sequential Pattern Mining on Spark: A SPADE-Based Approach"
   author: "Yeonsu Park<sup>†</sup> and Seonghyeon Lee<sup>†</sup>"
   venue: IEICE Transactions on Information and Systems
