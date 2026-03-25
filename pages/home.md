@@ -28,6 +28,7 @@ Our research agenda is driven by two primary, interconnected thrusts. Our work i
 
 ## **News**
 
+<div class="news-item"><span class="news-date">👋 Mar. 25, 2026</span> <span class="news-text">Hyeonsu joined our laboratory as an undergraduate researcher. Welcome!</span></div>
 <div class="news-item"><span class="news-date">🎉 Mar. 13, 2026</span> <span class="news-text">Yeonsu has been selected for the Outstanding Young Scientist Grant, an NRF grant funded by the Korea government (MSIT) (Total funding: 300 million KRW for 3 years).</span></div>
 <div class="news-item"><span class="news-date">👋 Mar. 1, 2026</span> <span class="news-text">Wooseok has started the M.S. Program in our lab. Welcome aboard!</span></div>
 <div class="news-item"><span class="news-date">🎉 Feb. 24, 2026</span> <span class="news-text">One paper is accepted to ICDE 2026, a top-tier conference in data management.</span></div>
