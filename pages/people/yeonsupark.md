@@ -154,6 +154,7 @@ Big Data Processing, Database Query Processing and Optimization, Algorithms
 
 <h2 style="font-size: 1.5rem; margin-top: 2rem; margin-bottom: 1rem; font-weight: bold;">Academic Talks</h2>
 
+*   Department of Computer Science and Engineering, UNIST, Ulsan, Republic of Korea <span style="float: right;">May 2026</span>
 *   Department of Intelligent Semiconductor Engineering, Ajou University, Suwon, Republic of Korea <span style="float: right;">Nov. 2025</span>
 *   School of Computer Science and Engineering, Kyungpook National University, Online <span style="float: right;">Jun. 2025</span>
 *   Graduate School of Data Science, Kangwon National University, Chuncheon, Republic of Korea <span style="float: right;">Mar. 2025</span>
@@ -183,5 +184,5 @@ Big Data Processing, Database Query Processing and Optimization, Algorithms
 *   **Advanced Data Programming**, Teaching Assistant, Samsung <span style="float: right;">2020</span>
 *   **Database System (CSED421)**, Teaching Assistant, POSTECH <span style="float: right;">Fall 2019</span>
 
-<p style="text-align: right; color: #888; font-size: 0.9rem; margin-top: 2rem;">Last Updated: Mar. 2026</p>
+<p style="text-align: right; color: #888; font-size: 0.9rem; margin-top: 2rem;">Last Updated: May 2026</p>
 
