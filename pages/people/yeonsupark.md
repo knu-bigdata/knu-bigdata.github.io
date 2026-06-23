@@ -166,8 +166,8 @@ Big Data Processing, Database Query Processing and Optimization, Algorithms
 
 <h2 style="font-size: 1.5rem; margin-top: 2rem; margin-bottom: 1rem; font-weight: bold;">Academic Service</h2>
 
+*   **Program Committee Member**, AAAI Conference on Artificial Intelligence (AAAI) <span style="float: right;">2026--2027</span>
 *   **Program Committee Member**, International Conference on Database Systems for Advanced Applications (DASFAA) <span style="float: right;">2026</span>
-*   **Program Committee Member**, AAAI Conference on Artificial Intelligence (AAAI) <span style="float: right;">2026</span>
 *   **Program Committee Member**, KIISE Korean DataBase Conference (KDBC) <span style="float: right;">2025</span>
 *   **Member of the Board of Directors**, KIISE Data Society of Korea <span style="float: right;">2025 -- Present</span>
 *   **Reviewer**, SIGMOD Record <span style="float: right;">2024</span>
@@ -185,5 +185,5 @@ Big Data Processing, Database Query Processing and Optimization, Algorithms
 *   **Advanced Data Programming**, Teaching Assistant, Samsung <span style="float: right;">2020</span>
 *   **Database System (CSED421)**, Teaching Assistant, POSTECH <span style="float: right;">Fall 2019</span>
 
-<p style="text-align: right; color: #888; font-size: 0.9rem; margin-top: 2rem;">Last Updated: May 2026</p>
+<p style="text-align: right; color: #888; font-size: 0.9rem; margin-top: 2rem;">Last Updated: Jun. 2026</p>
 
