@@ -166,7 +166,7 @@ Big Data Processing, Database Query Processing and Optimization, Algorithms
 
 <h2 style="font-size: 1.5rem; margin-top: 2rem; margin-bottom: 1rem; font-weight: bold;">Academic Service</h2>
 
-*   **Program Committee Member**, AAAI Conference on Artificial Intelligence (AAAI) <span style="float: right;">2026--2027</span>
+*   **Program Committee Member**, AAAI Conference on Artificial Intelligence (AAAI) <span style="float: right;">2026 -- 2027</span>
 *   **Program Committee Member**, International Conference on Database Systems for Advanced Applications (DASFAA) <span style="float: right;">2026</span>
 *   **Program Committee Member**, KIISE Korean DataBase Conference (KDBC) <span style="float: right;">2025</span>
 *   **Member of the Board of Directors**, KIISE Data Society of Korea <span style="float: right;">2025 -- Present</span>
