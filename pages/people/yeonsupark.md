@@ -119,6 +119,10 @@ Big Data Processing, Database Query Processing and Optimization, Algorithms
 
 <h2 style="font-size: 1.5rem; margin-top: 2rem; margin-bottom: 1rem; font-weight: bold;">Research Grants</h2>
 
+* **Towards Quality-Certified and Cost-Efficient Semantic-Relational Query Optimization** <span style="float: right;">Jun. 2026 -- Jun. 2027</span>
+  * Google, Google Cloud Research Credits Program
+  * Role: Principal Investigator (PI) <span style="float: right;">USD 5,000 (credits)</span>
+
 * **Integrated Optimization of LLM Inference and Database Storage Architecture via Composite Reuse Scheduling** <span style="float: right;">Apr. 2026 -- Jan. 2027</span>
   * Kangwon National University, New Faculty Start-Up Grant
   * Role: Principal Investigator (PI) <span style="float: right;">KRW 15,000,000</span>

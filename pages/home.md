@@ -28,6 +28,7 @@ Our research agenda is driven by two primary, interconnected thrusts. Our work i
 
 ## **News**
 
+<div class="news-item"><span class="news-date">🎉 Jun. 29, 2026</span> <span class="news-text">Yeonsu has been selected for the Google Cloud Research Credits program.</span></div>
 <div class="news-item"><span class="news-date">🔍 Jun. 23, 2026</span> <span class="news-text">Yeonsu was invited to serve as a program committee member for AAAI 2027.</span></div>
 <div class="news-item"><span class="news-date">👋 Jun. 2, 2026</span> <span class="news-text">Jaewon joined our laboratory as an undergraduate researcher. Welcome!</span></div>
 <div class="news-item"><span class="news-date">👋 May 26, 2026</span> <span class="news-text">Hyukhyun joined our laboratory as an undergraduate researcher. Welcome!</span></div>
