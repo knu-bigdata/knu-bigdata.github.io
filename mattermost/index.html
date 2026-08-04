@@ -24,6 +24,14 @@ sitemap: false
     </style>
 </head>
 <body>
-    <iframe src="https://obligations-meaningful-kind-respected.trycloudflare.com"></iframe>
+    <iframe id="mm-frame" src="https://obligations-meaningful-kind-respected.trycloudflare.com" allow="clipboard-write; storage-access"></iframe>
+    <script type="text/javascript">
+        if (document.requestStorageAccess) {
+            document.requestStorageAccess().then(
+                function() { console.log("Storage access granted"); },
+                function() { console.log("Storage access pending"); }
+            );
+        }
+    </script>
 </body>
 </html>
