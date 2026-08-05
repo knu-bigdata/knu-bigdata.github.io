@@ -11,7 +11,7 @@ Assistant Professor, <a href="https://bigdata.kangwon.ac.kr">Big Data Lab</a>, <
 📍 Office: 407 Hanbit Hall<br>
 📞 Phone: +82-33-250-8446<br>
 📧 Email: <a href="mailto:yeonsu.park@kangwon.ac.kr">yeonsu.park@kangwon.ac.kr</a><br>
-<a href="https://scholar.google.com/citations?user=DdYOuJkAAAAJ">Google Scholar</a> | <a href="https://dblp.org/pid/266/5948.html">DBLP</a> | <a href="https://orcid.org/0009-0001-9355-2140">ORCID</a> | <a href="https://www.linkedin.com/in/yeonsu-park">LinkedIn</a> | <a href="https://github.com/park-yeonsu">GitHub</a> | <a href="/assets/cv/cv-yeonsupark.pdf">CV</a>
+<a href="https://scholar.google.com/citations?user=DdYOuJkAAAAJ">Google Scholar</a> | <a href="https://dblp.org/pid/266/5948-1.html">DBLP</a> | <a href="https://orcid.org/0009-0001-9355-2140">ORCID</a> | <a href="https://www.linkedin.com/in/yeonsu-park">LinkedIn</a> | <a href="https://github.com/park-yeonsu">GitHub</a> | <a href="/assets/cv/cv-yeonsupark.pdf">CV</a>
 </p>
 
 I am an Assistant Professor in the [Department of Computer Science and Engineering](https://cse.kangwon.ac.kr/cse/) at [Kangwon National University](https://wwwk.kangwon.ac.kr/english/index.do), where I lead the [Big Data Lab](https://bigdata.kangwon.ac.kr). Previously, I was a postdoctoral research scientist at [POSTECH](https://postech.ac.kr/eng). I received my Ph.D. in Computer Science and Engineering from [POSTECH](https://postech.ac.kr/eng), where I was fortunate to be advised by Professor Wook-Shin Han. Before that, I obtained my B.S. degree in Software Engineering from [Sungkyunkwan University](https://www.skku.edu/eng/). My research interests include big data processing, query processing, and query optimization.
