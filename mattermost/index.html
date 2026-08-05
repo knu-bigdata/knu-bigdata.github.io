@@ -3,35 +3,16 @@ layout: null
 sitemap: false
 ---
 <!DOCTYPE html>
-<html lang="ko">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KNU BigData Lab - Mattermost</title>
-    <style>
-        html, body {
-            margin: 0;
-            padding: 0;
-            width: 100%;
-            height: 100%;
-            overflow: hidden;
-        }
-        iframe {
-            width: 100%;
-            height: 100%;
-            border: none;
-        }
-    </style>
-</head>
-<body>
-    <iframe id="mm-frame" src="https://outflank-sporty-glamorous.ngrok-free.dev" allow="clipboard-write; storage-access"></iframe>
-    <script type="text/javascript">
-        if (document.requestStorageAccess) {
-            document.requestStorageAccess().then(
-                function() { console.log("Storage access granted"); },
-                function() { console.log("Storage access pending"); }
-            );
-        }
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>KNU Big Data Lab - Mattermost</title>
+    <meta http-equiv="refresh" content="0; url=https://mattermost.bigdata-kangwon.workers.dev/">
+  </head>
+  <body>
+    <p>Mattermost 서버로 이동 중입니다... <a href="https://mattermost.bigdata-kangwon.workers.dev/">이동하지 않는다면 여기를 클릭하세요.</a></p>
+    <script>
+      window.location.replace("https://mattermost.bigdata-kangwon.workers.dev/");
     </script>
-</body>
+  </body>
 </html>
