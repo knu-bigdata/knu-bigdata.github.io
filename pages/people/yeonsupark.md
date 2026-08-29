@@ -178,11 +178,12 @@ Big Data Processing, Database Query Processing and Optimization, Algorithms
 
 <h2 style="font-size: 1.5rem; margin-top: 2rem; margin-bottom: 1rem; font-weight: bold;">Teaching Experience</h2>
 
-*   **Database (4471030)**, Instructor, Kangwon National University <span style="float: right;">Fall 2024 – 2025</span>
-*   **Algorithms (4471016)**, Instructor, Kangwon National University <span style="float: right;">Fall 2024 – 2025</span>
+*   **Database (4471030, 48400038)**, Instructor, Kangwon National University <span style="float: right;">Fall 2024 – 2026</span>
+*   **Algorithms (4471016, 48400015)**, Instructor, Kangwon National University <span style="float: right;">Fall 2024 – 2026</span>
 *   **Database Programming (4471039)**, Instructor, Kangwon National University <span style="float: right;">Spring 2025 – 2026</span>
 *   **Data Structures (4471010)**, Instructor, Kangwon National University <span style="float: right;">Spring 2025 – 2026</span>
 *   **Advanced Data Programming (238048)**, Instructor, Kangwon National University <span style="float: right;">Spring 2025</span>
+*   **Computer Programming 2 (48400006)**, Instructor, Kangwon National University <span style="float: right;">Fall 2026</span>
 *   **C Programming (1410033)**, Instructor, Kangwon National University <span style="float: right;">Fall 2024</span>
 *   **Database System (CSED421)**, Teaching Assistant, POSTECH <span style="float: right;">Spring 2021</span>
 *   **Database System (CSED421)**, Teaching Assistant, POSTECH <span style="float: right;">Fall 2020</span>

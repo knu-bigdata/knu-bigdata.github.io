@@ -9,14 +9,14 @@ permalink: /courses/
 
 Our laboratory offers a comprehensive curriculum designed to equip students with both foundational knowledge and cutting-edge skills in data systems and computer science.
 
-### **Database (4471030)**
+### **Database (4471030, 48400038)**
 
 This course introduces the principles of database management systems, focusing on relational databases. Topics include data modeling (ER diagrams), relational algebra, SQL, database design (normalization), and transaction management, providing a solid foundation for data storage and retrieval.
 
 *   Audience: Senior-level undergraduate students
 *   Semester: Fall 2024 – 2025
 
-### **Algorithms (4471016)**
+### **Algorithms (4471016, 48400015)**
 
 This course covers the design and analysis of efficient algorithms. Key topics include algorithm complexity analysis (Big O notation), common algorithmic paradigms such as divide and conquer, dynamic programming, greedy algorithms, and graph algorithms, along with their applications.
 
@@ -44,7 +44,7 @@ This course delves into advanced programming techniques for data manipulation an
 *   Audience: Graduate students
 *   Semester: Spring 2025
 
-### **C Programming (1410033)**
+### **C Programming (1410033), Computer Programming 2 (48400006)**
 
 This introductory course provides a comprehensive foundation in the C programming language. Students will learn fundamental programming concepts, including data types, control structures, functions, pointers, arrays, and file I/O, through hands-on coding exercises.
 

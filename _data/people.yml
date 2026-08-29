@@ -4,28 +4,24 @@ Faculty:
   image: assets/people/yeonsu.jpg
   site: /people/yeonsupark/
 
-# Ph.D. Students:
-# - name: Example Ph.D. Student
-#   role: Ph.D. Student
-#   since: Fall 2023
+Ph.D. Students:
+- name: Wooseok Jung
+  role: Integrated M.S./Ph.D.
+  since: Fall 2026
+  image: assets/people/wooseok.jpeg
 
 Master's Students:
 - name: Gyeongmuk Park
-  role: Master's Student
+  role: Integrated B.S./M.S.
   since: Fall 2025
   image: assets/people/gyeongmuk.jpeg
 
-- name: Wooseok Jung
-  role: Master's Student
-  since: Spring 2026
-  image: assets/people/wooseok.jpeg
-
-Undergraduate Researchers:
 - name: Yoonseo Ahn
-  role: Undergrad. Researcher
-  since: Fall 2025
+  role: Integrated B.S./M.S.
+  since: Fall 2026
   image: assets/people/yoonseo.jpg
 
+Undergraduate Researchers:
 - name: Hyeonsu Ahn
   role: Undergrad. Researcher
   since: Spring 2026
@@ -45,6 +41,11 @@ Undergraduate Researchers:
   role: Undergrad. Researcher
   since: Spring 2026
   image: assets/people/jaewon.jpg
+
+- name: Kwanhun Lee
+  role: Undergrad. Researcher
+  since: Fall 2026
+  image: assets/people/kwanhun.jpg
 
 FormerMembers:
 - name: Jeongmin Kim

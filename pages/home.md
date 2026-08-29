@@ -28,6 +28,9 @@ Our research agenda is driven by two primary, interconnected thrusts. Our work i
 
 ## **News**
 
+<div class="news-item"><span class="news-date">👋 Sep. 1, 2025</span> <span class="news-text">Wooseok has started the Integrated M.S./Ph.D. Program in our lab. Welcome aboard!</span></div>
+<div class="news-item"><span class="news-date">👋 Sep. 1, 2025</span> <span class="news-text">Yoonseo has started the Integrated B.S./M.S. Program in our lab. Welcome aboard!</span></div>
+<div class="news-item"><span class="news-date">👋 Aug. 31, 2026</span> <span class="news-text">Kwanhun joined our laboratory as an undergraduate researcher. Welcome!</span></div>
 <div class="news-item"><span class="news-date">🔍 Jul. 11, 2026</span> <span class="news-text">Yeonsu was invited to serve as a program committee member for DASFAA 2027.</span></div>
 <div class="news-item"><span class="news-date">🎉 Jun. 29, 2026</span> <span class="news-text">Yeonsu has been selected for the Google Cloud Research Credits program.</span></div>
 <div class="news-item"><span class="news-date">🔍 Jun. 23, 2026</span> <span class="news-text">Yeonsu was invited to serve as a program committee member for AAAI 2027.</span></div>
