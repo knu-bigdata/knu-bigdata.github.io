@@ -28,6 +28,7 @@ Our research agenda is driven by two primary, interconnected thrusts. Our work i
 
 ## **News**
 
+<div class="news-item"><span class="news-date">🔍 Sep. 21, 2026</span> <span class="news-text">Yeonsu was invited to serve as a program committee member for ICLR 2027.</span></div>
 <div class="news-item"><span class="news-date">👋 Sep. 1, 2026</span> <span class="news-text">Wooseok has started the Integrated M.S./Ph.D. Program in our lab. Welcome aboard!</span></div>
 <div class="news-item"><span class="news-date">👋 Sep. 1, 2026</span> <span class="news-text">Yoonseo has started the Integrated B.S./M.S. Program in our lab. Welcome aboard!</span></div>
 <div class="news-item"><span class="news-date">👋 Aug. 31, 2026</span> <span class="news-text">Kwanhun joined our laboratory as an undergraduate researcher. Welcome!</span></div>
