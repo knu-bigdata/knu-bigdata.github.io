@@ -26,21 +26,15 @@ description: Template for team page.
       {{ paper.title }}
     </p>
     {% assign formatted_author = paper.author | replace: " and ", ", " %}
-    {% for member in site.data.people.Faculty %}
-      {% capture bold_name %}<b>{{ member.name }}</b>{% endcapture %}
-      {% assign formatted_author = formatted_author | replace: member.name, bold_name %}
-    {% endfor %}
-    {% for member in site.data.people["Master's Students"] %}
-      {% capture bold_name %}<b>{{ member.name }}</b>{% endcapture %}
-      {% assign formatted_author = formatted_author | replace: member.name, bold_name %}
-    {% endfor %}
-    {% for member in site.data.people["Undergraduate Researchers"] %}
-      {% capture bold_name %}<b>{{ member.name }}</b>{% endcapture %}
-      {% assign formatted_author = formatted_author | replace: member.name, bold_name %}
-    {% endfor %}
-    {% for member in site.data.people["FormerMembers"] %}
-      {% capture bold_name %}<b>{{ member.name }}</b>{% endcapture %}
-      {% assign formatted_author = formatted_author | replace: member.name, bold_name %}
+    {% for category in people %}
+      {% for member in category[1] %}
+        {% if member.name %}
+          {% capture bold_name %}<b>{{ member.name }}</b>{% endcapture %}
+          {% unless formatted_author contains bold_name %}
+            {% assign formatted_author = formatted_author | replace: member.name, bold_name %}
+          {% endunless %}
+        {% endif %}
+      {% endfor %}
     {% endfor %}
     <p class="my-1">{{ formatted_author }}</p>
     {% if paper.abbrev %}
@@ -83,7 +77,18 @@ description: Template for team page.
     <p class="h5 my-1">
       {{ patent.title }}
     </p>
-    <p class="my-1">{{ patent.author | replace: " and ", ", " | safe }}</p>
+    {% assign formatted_author = patent.author | replace: " and ", ", " %}
+    {% for category in people %}
+      {% for member in category[1] %}
+        {% if member.name %}
+          {% capture bold_name %}<b>{{ member.name }}</b>{% endcapture %}
+          {% unless formatted_author contains bold_name %}
+            {% assign formatted_author = formatted_author | replace: member.name, bold_name %}
+          {% endunless %}
+        {% endif %}
+      {% endfor %}
+    {% endfor %}
+    <p class="my-1">{{ formatted_author }}</p>
     <p class="my-1 text-conf">{% if patent.type %}{{ patent.type }}{% endif %}, Application No. {{ patent.application_no }}, ({{ patent.status }}: {{ patent.filed_date }}){% if patent.grant_date %}, (Granted: {{ patent.grant_date }}){% endif %}</p>
   </div>
   {% endfor %}
