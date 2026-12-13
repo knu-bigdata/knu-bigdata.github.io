@@ -1,3 +1,8 @@
+- title: "Trellis: Sharing Physical-Property Enforcement in Multi-Query Optimization for Distributed Query Processing"
+  author: "Yoonseo Ahn<sup>*</sup> and Wooseok Jung<sup>*</sup> and Eunmin Oh<sup>*</sup> and Seonghyeon Lee and Kijae Hong<sup>†</sup> and Yeonsu Park<sup>†</sup>"
+  venue: ACM International Conference on Management of Data
+  abbrev: SIGMOD
+  year: 2027
 - title: "Batcher: Learning to Construct Cost-Efficient Batches of Small Queries in Big Data Processing Platforms"
   author: "Yeonsu Park<sup>*</sup> and Taesung Lee<sup>*</sup> and Byungchul Tak<sup>†</sup> and Wook-Shin Han<sup>†</sup>"
   venue: IEEE International Conference on Data Engineering
