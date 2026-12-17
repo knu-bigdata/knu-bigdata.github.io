@@ -28,6 +28,7 @@ Our research agenda is driven by two primary, interconnected thrusts. Our work i
 
 ## **News**
 
+<div class="news-item"><span class="news-date">🎉 Dec. 17, 2026</span> <span class="news-text">One paper is accepted to ICLR 2027, a top-tier conference in machine learning. Congratulations to Gyeongmuk!</span></div>
 <div class="news-item"><span class="news-date">🎉 Dec. 13, 2026</span> <span class="news-text">One paper is accepted to SIGMOD 2027, a top-tier conference in data management. Congratulations to Yoonseo, Wooseok, and Eunmin!</span></div>
 <div class="news-item"><span class="news-date">🔍 Sep. 21, 2026</span> <span class="news-text">Yeonsu was invited to serve as a program committee member for ICLR 2027.</span></div>
 <div class="news-item"><span class="news-date">👋 Sep. 1, 2026</span> <span class="news-text">Wooseok has started the Integrated M.S./Ph.D. Program in our lab. Welcome aboard!</span></div>

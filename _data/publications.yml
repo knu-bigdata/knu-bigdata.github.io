@@ -1,3 +1,8 @@
+- title: "The Averaging Problem in On-Chip Local Learning for Dense Prediction: Most of the Gap to Backpropagation Is Modulation Granularity"
+  author: "Gyeongmuk Park<sup>*</sup> and Jaehyung Ahn<sup>*</sup> and Hyeongseok Seo<sup>†</sup> and Jongmin Lee<sup>†</sup> and Yeonsu Park<sup>†</sup>"
+  venue: International Conference on Learning Representations
+  abbrev: ICLR
+  year: 2027
 - title: "Trellis: Sharing Physical-Property Enforcement in Multi-Query Optimization for Distributed Query Processing"
   author: "Yoonseo Ahn<sup>*</sup> and Wooseok Jung<sup>*</sup> and Eunmin Oh<sup>*</sup> and Seonghyeon Lee and Kijae Hong<sup>†</sup> and Yeonsu Park<sup>†</sup>"
   venue: ACM International Conference on Management of Data
