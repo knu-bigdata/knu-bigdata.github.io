@@ -10,7 +10,7 @@ title: Yoonseo Ahn
 Integrated B.S./M.S. Student, <a href="https://bigdata.kangwon.ac.kr">Big Data Lab</a>, <a href="https://cse.kangwon.ac.kr">Department of Computer Science and Engineering</a>, <a href="https://wwwk.kangwon.ac.kr/english/index.do">Kangwon National University</a><br>
 📍 Office: 408/413 Hanbit Hall<br>
 📧 Email: <a href="mailto:yoonseo.ahn@kangwon.ac.kr">yoonseo.ahn@kangwon.ac.kr</a><br>
-<!-- <a href="#">Google Scholar</a> | --><a href="https://github.com/yoonseo-ahn">GitHub</a><!-- | <a href="#">LinkedIn</a> | <a href="#">CV</a> -->
+<!-- <a href="#">Google Scholar</a> | --><a href="https://github.com/yoonseo-ahn">GitHub</a><!-- | <a href="#">LinkedIn</a> --> | <a href="/assets/cv/cv-yoonseoahn.pdf">CV</a>
 </p>
 
 I am an Integrated B.S./M.S. student in the [Department of Computer Science and Engineering](https://cse.kangwon.ac.kr/cse/) at [Kangwon National University](https://wwwk.kangwon.ac.kr/english/index.do), where I am a member of the [Big Data Lab](https://bigdata.kangwon.ac.kr) advised by Professor [Yeonsu Park](/people/yeonsupark/). My research interests include multi-query optimization and distributed query processing.
