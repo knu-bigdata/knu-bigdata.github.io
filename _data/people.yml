@@ -9,17 +9,20 @@ Ph.D. Students:
   role: Integrated M.S./Ph.D.
   since: Fall 2026
   image: assets/people/wooseok.jpeg
+  site: /people/wooseokjung/
 
 Master's Students:
 - name: Gyeongmuk Park
   role: Integrated B.S./M.S.
   since: Fall 2025
   image: assets/people/gyeongmuk.jpeg
+  site: /people/gyeongmukpark/
 
 - name: Yoonseo Ahn
   role: Integrated B.S./M.S.
   since: Fall 2026
   image: assets/people/yoonseo.jpg
+  site: /people/yoonseoahn/
 
 Undergraduate Researchers:
 - name: Hyeonsu Ahn
@@ -31,6 +34,7 @@ Undergraduate Researchers:
   role: Undergrad. Researcher
   since: Spring 2026
   image: assets/people/eunmin.jpg
+  site: /people/eunminoh/
 
 - name: Hyukhyun Bang
   role: Undergrad. Researcher
