@@ -10,7 +10,7 @@ title: Wooseok Jung
 Integrated M.S./Ph.D. Student, <a href="https://bigdata.kangwon.ac.kr">Big Data Lab</a>, Department of Data Science, <a href="https://wwwk.kangwon.ac.kr/english/index.do">Kangwon National University</a><br>
 📍 Office: 408/413 Hanbit Hall<br>
 📧 Email: <a href="mailto:wooseok.jung@kangwon.ac.kr">wooseok.jung@kangwon.ac.kr</a><br>
-<a href="https://github.com/jkjjj0603">GitHub</a> | <a href="/assets/cv/cv-wooseokjung.pdf">CV</a>
+<a href="https://www.linkedin.com/in/wooseok-jung">LinkedIn</a> | <a href="https://github.com/jkjjj0603">GitHub</a> | <a href="/assets/cv/cv-wooseokjung.pdf">CV</a>
 </p>
 
 I am an Integrated M.S./Ph.D. student in the Department of Data Science at [Kangwon National University](https://wwwk.kangwon.ac.kr/english/index.do), where I am a member of the [Big Data Lab](https://bigdata.kangwon.ac.kr) advised by Professor [Yeonsu Park](/people/yeonsupark/). I received my B.S. degree in Electronic Engineering from Kangwon National University. My research interests include database systems and artificial intelligence.
