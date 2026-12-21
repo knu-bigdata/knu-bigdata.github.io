@@ -10,7 +10,7 @@ title: Eunmin Oh
 Undergraduate Researcher, <a href="https://bigdata.kangwon.ac.kr">Big Data Lab</a>, <a href="https://cse.kangwon.ac.kr">Department of Computer Science and Engineering</a>, <a href="https://wwwk.kangwon.ac.kr/english/index.do">Kangwon National University</a><br>
 📍 Office: 408/413 Hanbit Hall<br>
 📧 Email: <a href="mailto:eunmin.oh@kangwon.ac.kr">eunmin.oh@kangwon.ac.kr</a><br>
-<a href="/assets/cv/cv-eunminoh.pdf">CV</a>
+<a href="https://github.com/oheunmin08">GitHub</a> | <a href="/assets/cv/cv-eunminoh.pdf">CV</a>
 </p>
 
 I am an undergraduate researcher in the [Department of Computer Science and Engineering](https://cse.kangwon.ac.kr/cse/) at [Kangwon National University](https://wwwk.kangwon.ac.kr/english/index.do), where I am a member of the [Big Data Lab](https://bigdata.kangwon.ac.kr) advised by Professor [Yeonsu Park](/people/yeonsupark/). I am majoring in [Information Statistics](https://statistics.kangwon.ac.kr/statistics/index.do) with a double major in Data Science. My research interests include big data processing and query optimization.
