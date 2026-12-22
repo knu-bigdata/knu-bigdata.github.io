@@ -1,0 +1,781 @@
+---
+layout: base
+description: Template for Research page anchored strictly to the lab's Two Thrusts and published works.
+---
+
+{% assign research = site.data.research %}
+{% assign people = site.data.people %}
+{% assign total_spotlights = 0 %}
+{% for th in research.thrusts %}
+  {% assign s_count = th.spotlights | size %}
+  {% assign total_spotlights = total_spotlights | plus: s_count %}
+{% endfor %}
+
+<div class="research-page">
+
+  <!-- 1. Research Vision & Two-Thrust Overview -->
+  <section class="research-hero" aria-label="Research overview">
+    <div class="research-hero-head">
+      <p class="research-eyebrow">Research Agenda · Two Interconnected Thrusts</p>
+      <p class="research-motto">“{{ research.motto }}”</p>
+      <p class="research-intro">{{ research.intro }}</p>
+    </div>
+
+    <div class="thrust-overview-grid">
+      {% for thrust in research.thrusts %}
+      <a href="#thrust-{{ thrust.id }}" class="thrust-overview-card" data-jump-thrust="{{ thrust.id }}">
+        <div class="thrust-card-top">
+          <span class="thrust-num-badge">Thrust {{ thrust.number }}</span>
+          <span class="thrust-jump-arrow" aria-hidden="true">Explore <i class="fas fa-arrow-down"></i></span>
+        </div>
+        <h2 class="thrust-card-title">{{ thrust.title }}</h2>
+        <p class="thrust-card-desc">{{ thrust.description }}</p>
+        <div class="thrust-focus-list">
+          {% for area in thrust.focus_areas %}
+          <span class="thrust-focus-chip">{{ area }}</span>
+          {% endfor %}
+        </div>
+        <div class="thrust-venue-row">
+          <span class="thrust-venue-label">Selected Venues</span>
+          <div class="thrust-venue-pills">
+            {% for v in thrust.venue_highlights %}
+            <span class="thrust-venue-pill">{{ v }}</span>
+            {% endfor %}
+          </div>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <!-- 2. Interactive Algorithmic Intuition Explorers (Original KNU Published-Paper Workbench) -->
+  <section class="research-workbench" id="algorithmic-explorers" aria-label="Interactive algorithmic explorers">
+    <div class="wb-header">
+      <div>
+        <span class="wb-eyebrow"><i class="fas fa-sliders-h" aria-hidden="true"></i> Interactive Algorithmic Intuition</span>
+        <h2 class="wb-title">Explore the Core Ideas Behind Our Papers</h2>
+        <p class="wb-subtitle">Adjust parameters below to see the exact algorithmic trade-offs proven in our accepted SIGMOD 2027 and ICLR 2027 papers.</p>
+      </div>
+      <div class="wb-tabs" role="tablist" aria-label="Select research thrust explorer">
+        <button type="button" class="wb-tab-btn active" data-wb-tab="trellis" role="tab" aria-selected="true">
+          <span class="wb-tab-kicker">Thrust 01</span>
+          <span>Trellis (SIGMOD '27)</span>
+        </button>
+        <button type="button" class="wb-tab-btn" data-wb-tab="ppm3f" role="tab" aria-selected="false">
+          <span class="wb-tab-kicker">Thrust 02</span>
+          <span>PPM-3F (ICLR '27)</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Explorer 1: Thrust 1 - Trellis (SIGMOD 2027) -->
+    <div class="wb-panel active" id="wb-panel-trellis" role="tabpanel">
+      <div class="wb-grid">
+        <div class="wb-controls">
+          <div class="wb-paper-tag">Thrust 01 · Multi-Query Optimization · SIGMOD 2027</div>
+          <h3 class="wb-panel-title">Why Sharing Interior Physical Layouts Beats Per-Key Re-Clustering</h3>
+          <p class="wb-panel-desc">
+            When <strong>k</strong> queries read a shared intermediate result <em>I</em> with composite keys
+            <code>⟨item, ·⟩</code> and <code>⟨cust, ·⟩</code>, <strong>Trellis</strong> builds only
+            <strong>two shared layouts</strong> (<code>⟨item⟩</code> and <code>⟨cust⟩</code>). Each query then finishes with a cheap local scan and residual sort (<code>r ≈ R/5</code>).
+          </p>
+
+          <div class="wb-control-group">
+            <div class="wb-control-label-row">
+              <label for="trellisK">Divergent consumer queries (<strong>k</strong>)</label>
+              <output id="trellisKOut" class="wb-val-badge">12 queries</output>
+            </div>
+            <input type="range" id="trellisK" class="wb-range" min="4" max="24" step="2" value="12">
+            <div class="wb-range-scale"><span>4</span><span>6 (Fig. 3)</span><span>12</span><span>18</span><span>24 (TPC-DS)</span></div>
+          </div>
+
+          <div class="wb-control-group">
+            <span class="wb-control-label-static">Inspect enforcement plan topology</span>
+            <div class="wb-seg-group" role="group" aria-label="Trellis policy selector">
+              <button type="button" class="wb-seg-btn active" data-trellis-policy="trellis">Trellis (Ours)</button>
+              <button type="button" class="wb-seg-btn" data-trellis-policy="compromise">Compromise</button>
+              <button type="button" class="wb-seg-btn" data-trellis-policy="duplicate">Duplicate</button>
+            </div>
+          </div>
+
+          <div class="wb-kpi-strip" id="trellisKpis" aria-live="polite">
+            <div class="wb-kpi">
+              <span class="wb-kpi-num" id="trellisPasses">2</span>
+              <span class="wb-kpi-lbl">Full Re-Cluster Passes</span>
+            </div>
+            <div class="wb-kpi">
+              <span class="wb-kpi-num" id="trellisCost">4.4R</span>
+              <span class="wb-kpi-lbl">Total Modeled I/O Cost</span>
+            </div>
+            <div class="wb-kpi wb-kpi--accent">
+              <span class="wb-kpi-num" id="trellisGain">3.3×</span>
+              <span class="wb-kpi-lbl">Lower Cost vs. Duplicate</span>
+            </div>
+          </div>
+
+          <p class="wb-footnote">
+            Exact cost model from <em>Trellis</em> (SIGMOD 2027, §3.3 &amp; Fig. 3): full re-cluster exchange cost <code>R</code>, local residual scan+sort <code>r = R/5</code>. At <code>k = 6</code>: Duplicate = <code>7.2R</code>, Compromise = <code>5.2R</code>, Trellis = <code>3.2R</code>.
+          </p>
+        </div>
+
+        <div class="wb-visual">
+          <div class="wb-diagram-box">
+            <div class="wb-diagram-head">
+              <span id="trellisDiagramTitle">Trellis Enforcement Arborescence (Θ(1) Re-Cluster Passes)</span>
+              <span class="wb-diagram-legend">
+                <span class="leg-solid"></span> Full re-cluster (R)
+                <span class="leg-dashed"></span> Residual scan (r ≈ R/5)
+              </span>
+            </div>
+            <svg id="trellisSvg" viewBox="0 0 580 232" class="wb-svg" role="img" aria-label="Dynamic Trellis enforcement arborescence diagram"></svg>
+          </div>
+
+          <div class="wb-bars-box">
+            <div class="wb-bars-title">Normalized Enforcement I/O Cost Comparison (at k = <span id="trellisBarK">12</span>)</div>
+            <div class="wb-bar-row">
+              <div class="wb-bar-meta"><span>Duplicate (per-key copy)</span><strong id="barDupVal">14.4R · 12 passes</strong></div>
+              <div class="wb-bar-track"><div class="wb-bar-fill wb-bar-fill--muted" id="barDupFill"></div></div>
+            </div>
+            <div class="wb-bar-row">
+              <div class="wb-bar-meta"><span>Compromise (single layout)</span><strong id="barCompVal">9.4R · 7 passes</strong></div>
+              <div class="wb-bar-track"><div class="wb-bar-fill wb-bar-fill--slate" id="barCompFill"></div></div>
+            </div>
+            <div class="wb-bar-row">
+              <div class="wb-bar-meta"><span><strong>Trellis (interior meets)</strong></span><strong id="barTrelVal" class="text-knu">4.4R · 2 passes</strong></div>
+              <div class="wb-bar-track"><div class="wb-bar-fill wb-bar-fill--knu" id="barTrelFill"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Explorer 2: Thrust 2 - PPM-3F (ICLR 2027) -->
+    <div class="wb-panel" id="wb-panel-ppm3f" role="tabpanel">
+      <div class="wb-grid">
+        <div class="wb-controls">
+          <div class="wb-paper-tag">Thrust 02 · On-Chip Local Learning · ICLR 2027</div>
+          <h3 class="wb-panel-title">The Averaging Problem: Modulation Granularity in Neuromorphic SNNs</h3>
+          <p class="wb-panel-desc">
+            Existing local rules average pixel errors over the whole image before updating weights. This removes object boundaries around vehicles and pedestrians. Using finer <strong>spatial modulation granularity</strong> recovers <strong>78%</strong> of the gap to off-chip BPTT while running on-chip in <strong>2.52 MB SRAM</strong>.
+          </p>
+
+          <div class="wb-control-group">
+            <span class="wb-control-label-static">Select spatial modulation granularity (Π)</span>
+            <div class="wb-seg-group wb-seg-group--4" role="group" aria-label="Modulation granularity selector">
+              <button type="button" class="wb-seg-btn" data-ppm-gran="uniform">Uniform<small>1×1</small></button>
+              <button type="button" class="wb-seg-btn" data-ppm-gran="b16">16×16<small>64 vecs</small></button>
+              <button type="button" class="wb-seg-btn" data-ppm-gran="b8">8×8<small>256 vecs</small></button>
+              <button type="button" class="wb-seg-btn active" data-ppm-gran="perpixel">Per-Pixel<small>PPM-3F</small></button>
+            </div>
+          </div>
+
+          <div class="wb-kpi-strip" id="ppmKpis" aria-live="polite">
+            <div class="wb-kpi wb-kpi--accent">
+              <span class="wb-kpi-num" id="ppmDdd">40.1%</span>
+              <span class="wb-kpi-lbl">DDD17 mIoU (BPTT: 42.8%)</span>
+            </div>
+            <div class="wb-kpi">
+              <span class="wb-kpi-num" id="ppmDisc">0%</span>
+              <span class="wb-kpi-lbl">Error Energy Discarded</span>
+            </div>
+            <div class="wb-kpi">
+              <span class="wb-kpi-num" id="ppmAsic">0.0231 J</span>
+              <span class="wb-kpi-lbl">28nm ASIC Train / Frame</span>
+            </div>
+          </div>
+
+          <p class="wb-footnote" id="ppmNote">
+            Published measurements from <em>PPM-3F</em> (ICLR 2027, Tables 1, 2 &amp; 17): Per-pixel streaming eliminates block buffering on 28nm ASIC (2.52 MB SRAM, 6.13 W), delivering 57.4× higher training energy efficiency than an NVIDIA RTX PRO 6000 GPU.
+          </p>
+        </div>
+
+        <div class="wb-visual">
+          <div class="wb-diagram-box">
+            <div class="wb-diagram-head">
+              <span id="ppmGridTitle">Real DDD17 Scene (ICLR 2027, Fig. 6): Per-Pixel (PPM-3F)</span>
+              <span class="wb-diagram-legend">
+                <span class="leg-heat-lo"></span> Low
+                <span class="leg-heat-hi"></span> Boundary Error
+              </span>
+            </div>
+            <div class="ppm-canvas-trio">
+              <div class="ppm-canvas-card">
+                <div class="ppm-canvas-lbl">1. Intensity (Camera)</div>
+                <img
+                  src="{{ '/assets/images/research/ppm3f-ddd17-scene.webp' | relative_url }}"
+                  alt="Real DDD17 driving camera intensity frame (ICLR 2027 Fig. 6)"
+                  width="256"
+                  height="256"
+                  decoding="async"
+                >
+                <div class="ppm-field-caption">Real DDD17 road scene with vehicles, poles, and trees.</div>
+              </div>
+              <div class="ppm-canvas-card">
+                <div class="ppm-canvas-lbl">2. Ground Truth</div>
+                <img
+                  id="ppmGtImg"
+                  src="{{ '/assets/images/research/ppm3f-ddd17-gt.webp' | relative_url }}"
+                  alt="Real DDD17 ground truth segmentation (ICLR 2027 Fig. 6)"
+                  width="256"
+                  height="256"
+                  decoding="async"
+                >
+                <div class="ppm-class-legend">
+                  <span><i style="background:#88488a"></i>Road</span>
+                  <span><i style="background:#4886b4"></i>Sky</span>
+                  <span><i style="background:#00008c"></i>Vehicle</span>
+                  <span><i style="background:#f58220"></i>Obj</span>
+                  <span><i style="background:#6a9226"></i>Nature</span>
+                </div>
+              </div>
+              <div class="ppm-canvas-card">
+                <div class="ppm-canvas-lbl" id="ppmFieldLbl">3. Modulation A_Π M</div>
+                <canvas id="ppmFieldCanvas" width="256" height="256" aria-label="Boundary modulation field under selected granularity"></canvas>
+                <div class="ppm-field-caption" id="ppmFieldCap">Sharp error signals preserved on every vehicle and pole.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="wb-bars-box">
+            <div class="wb-bars-title">Benchmark Accuracy vs. Off-Chip BPTT Reference (Dashed Line)</div>
+            <div class="wb-bar-row">
+              <div class="wb-bar-meta"><span>DDD17 Semantic Segmentation</span><strong id="ppmBarDddVal">40.1% / 42.8% BPTT</strong></div>
+              <div class="wb-bar-track wb-bar-track--ref">
+                <div class="wb-bar-fill wb-bar-fill--knu" id="ppmBarDddFill"></div>
+                <span class="wb-ref-line" style="left:85.6%" title="Off-chip BPTT: 42.8%"></span>
+              </div>
+            </div>
+            <div class="wb-bar-row">
+              <div class="wb-bar-meta"><span>DSEC-Semantic (Denser Boundaries)</span><strong id="ppmBarDsecVal">37.9% / 40.3% BPTT</strong></div>
+              <div class="wb-bar-track wb-bar-track--ref">
+                <div class="wb-bar-fill wb-bar-fill--knu" id="ppmBarDsecFill"></div>
+                <span class="wb-ref-line" style="left:80.6%" title="Off-chip BPTT: 40.3%"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Thrust Filter Bar & Legend -->
+  <div class="research-filter-bar">
+    <nav class="research-cate-nav" aria-label="Filter research by thrust">
+      <ul class="research-cate-list" role="tablist">
+        <li>
+          <button type="button" class="research-cate-btn active" data-thrust-filter="all" role="tab" aria-selected="true">
+            <span>All Research</span><span class="research-tab-count">{{ total_spotlights }}</span>
+          </button>
+        </li>
+        {% for thrust in research.thrusts %}
+        <li>
+          <button type="button" class="research-cate-btn" data-thrust-filter="{{ thrust.id }}" role="tab" aria-selected="false">
+            <span>Thrust {{ thrust.number }}: {{ thrust.title }}</span><span class="research-tab-count">{{ thrust.spotlights | size }}</span>
+          </button>
+        </li>
+        {% endfor %}
+      </ul>
+    </nav>
+    <div class="research-legend">
+      <span><sup>*</sup>: These authors contributed equally.</span>
+      <span><sup>†</sup>: Corresponding author.</span>
+    </div>
+  </div>
+
+  <!-- 4. Thrust Sections with Published Paper Spotlights & Surveys -->
+  {% for thrust in research.thrusts %}
+  <section class="thrust-section" id="thrust-{{ thrust.id }}" data-thrust-section="{{ thrust.id }}">
+    <header class="thrust-section-header">
+      <div class="thrust-section-meta">
+        <span class="thrust-num-pill">Thrust {{ thrust.number }}</span>
+        <span class="thrust-section-tagline">{{ thrust.tagline }}</span>
+      </div>
+      <h2 class="thrust-section-title">{{ thrust.title }}</h2>
+      <p class="thrust-section-desc">{{ thrust.description }}</p>
+    </header>
+
+    <div class="spotlight-list">
+      {% for item in thrust.spotlights %}
+      {% assign formatted_author = item.authors %}
+      {% for category in people %}
+        {% for member in category[1] %}
+          {% if member.name %}
+            {% capture bold_name %}<b>{{ member.name }}</b>{% endcapture %}
+            {% unless formatted_author contains bold_name %}
+              {% assign formatted_author = formatted_author | replace: member.name, bold_name %}
+            {% endunless %}
+          {% endif %}
+        {% endfor %}
+      {% endfor %}
+
+      <article class="spotlight-card" id="study-{{ item.id }}">
+        <div class="spotlight-figure-col">
+          <button
+            type="button"
+            class="spotlight-figure-btn"
+            data-fig-src="{{ item.image | relative_url }}"
+            data-fig-title="{{ item.title | escape }}"
+            data-fig-label="{{ item.figure_label | escape }}"
+            data-fig-caption="{{ item.figure_caption | escape }}"
+            data-fig-venue="{{ item.venue_full | escape }}"
+            data-fig-paper="{{ item.links.paper | default: '' }}"
+            data-fig-slides="{% if item.links.slides %}{{ item.links.slides | relative_url }}{% endif %}"
+            data-fig-code="{{ item.links.code | default: '' }}"
+            aria-label="Enlarge figure for {{ item.short_name }}"
+          >
+            <div class="spotlight-figure-frame">
+              <img src="{{ item.image | relative_url }}" alt="{{ item.figure_label }} ({{ item.short_name }})"{% if item.img_w %} width="{{ item.img_w }}" height="{{ item.img_h }}"{% endif %} loading="lazy" decoding="async">
+            </div>
+            <div class="spotlight-figure-bar">
+              <span>{{ item.figure_label }}</span>
+              <span class="spotlight-zoom-hint"><i class="fas fa-search-plus" aria-hidden="true"></i> Enlarge</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="spotlight-body-col">
+          <div class="spotlight-badges">
+            <span class="sp-venue-badge">{{ item.venue_short }}</span>
+            {% if item.badge %}
+            <span class="sp-tier-badge">{{ item.badge }}</span>
+            {% endif %}
+          </div>
+
+          <h3 class="spotlight-title">{{ item.title }}</h3>
+          <p class="spotlight-authors">{{ formatted_author }}</p>
+
+          <dl class="spotlight-qa">
+            <div class="spotlight-qa-row">
+              <dt>Challenge</dt>
+              <dd>{{ item.challenge }}</dd>
+            </div>
+            <div class="spotlight-qa-row">
+              <dt>Key Idea</dt>
+              <dd>{{ item.key_idea }}</dd>
+            </div>
+          </dl>
+
+          <div class="spotlight-metrics">
+            {% for m in item.metrics %}
+            <div class="sp-metric-chip">
+              <span class="sp-metric-val">{{ m.value }}</span>
+              <span class="sp-metric-lbl">{{ m.label }}</span>
+            </div>
+            {% endfor %}
+          </div>
+
+          <div class="spotlight-footer">
+            <div class="spotlight-tags">
+              {% for tag in item.tags %}
+              <span class="sp-tag">{{ tag }}</span>
+              {% endfor %}
+            </div>
+            {% if item.links %}
+            <div class="spotlight-links">
+              {% if item.links.paper %}
+              <a class="sp-link-pill" href="{{ item.links.paper }}" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-lines"></i> Paper</a>
+              {% endif %}
+              {% if item.links.slides %}
+              <a class="sp-link-pill" href="{{ item.links.slides | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-powerpoint"></i> Slides</a>
+              {% endif %}
+              {% if item.links.code %}
+              <a class="sp-link-pill" href="{{ item.links.code }}" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-code"></i> Code</a>
+              {% endif %}
+            </div>
+            {% endif %}
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+
+  <!-- 5. Clean Academic CTA Footer Band -->
+  <section class="research-cta" aria-label="Explore publications and join the lab">
+    <div class="research-cta-copy">
+      <h3>Interested in Our Full Bibliography or Joining the Lab?</h3>
+      <p>Browse our complete list of peer-reviewed articles and patents, or apply as a prospective graduate student or undergraduate intern.</p>
+    </div>
+    <div class="research-cta-actions">
+      <a class="research-btn research-btn--primary" href="{{ '/publications/' | relative_url }}">All Publications <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+      <a class="research-btn research-btn--outline" href="{{ '/contact/' | relative_url }}">Contact &amp; Join Us</a>
+    </div>
+  </section>
+
+</div>
+
+<!-- High-Resolution Figure Lightbox Modal -->
+<div class="modal fade" id="researchFigureModal" tabindex="-1" aria-labelledby="researchFigureModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content research-modal-content">
+      <div class="modal-header research-modal-header">
+        <div>
+          <span class="sp-venue-badge" id="rfmLabel"></span>
+          <h5 class="modal-title mt-1" id="researchFigureModalLabel"></h5>
+          <div class="research-modal-venue" id="rfmVenue"></div>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body research-modal-body">
+        <div class="research-modal-img-wrap">
+          <img id="rfmImg" src="" alt="">
+        </div>
+        <p class="research-modal-caption" id="rfmCaption"></p>
+      </div>
+      <div class="modal-footer research-modal-footer" id="rfmFooter">
+        <div class="research-modal-links" id="rfmLinks"></div>
+        <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  /* ---------------- 1. Thrust Filter Tabs & Overview Jump ---------------- */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.research-cate-btn'));
+  var thrustSections = Array.prototype.slice.call(document.querySelectorAll('[data-thrust-section]'));
+
+  function applyThrustFilter(filter) {
+    filterBtns.forEach(function (b) {
+      var active = b.getAttribute('data-thrust-filter') === filter;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-selected', active ? 'true' : 'false');
+    });
+    thrustSections.forEach(function (sec) {
+      var match = filter === 'all' || sec.getAttribute('data-thrust-section') === filter;
+      sec.style.display = match ? '' : 'none';
+    });
+  }
+
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      applyThrustFilter(btn.getAttribute('data-thrust-filter'));
+    });
+  });
+
+  Array.prototype.slice.call(document.querySelectorAll('[data-jump-thrust]')).forEach(function (card) {
+    card.addEventListener('click', function () {
+      applyThrustFilter('all');
+    });
+  });
+
+  /* ---------------- 2. Workbench Tab Switcher ---------------- */
+  var wbBtns = Array.prototype.slice.call(document.querySelectorAll('.wb-tab-btn'));
+  var wbPanels = {
+    trellis: document.getElementById('wb-panel-trellis'),
+    ppm3f: document.getElementById('wb-panel-ppm3f')
+  };
+
+  wbBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var target = btn.getAttribute('data-wb-tab');
+      wbBtns.forEach(function (b) {
+        var on = b === btn;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      Object.keys(wbPanels).forEach(function (key) {
+        if (wbPanels[key]) {
+          wbPanels[key].classList.toggle('active', key === target);
+        }
+      });
+    });
+  });
+
+  /* ---------------- 3. Explorer 1: Trellis (SIGMOD 2027) ---------------- */
+  var kSlider = document.getElementById('trellisK');
+  var kOut = document.getElementById('trellisKOut');
+  var trellisPolicyBtns = Array.prototype.slice.call(document.querySelectorAll('[data-trellis-policy]'));
+  var activePolicy = 'trellis';
+
+  function renderTrellis() {
+    if (!kSlider) return;
+    var k = parseInt(kSlider.value, 10);
+    var half = k / 2;
+    var r = 0.2; // r ≈ R/5 (Fig. 3, SIGMOD 2027)
+
+    var dupPasses = k;
+    var dupCost = k + k * r;
+
+    var compPasses = 1 + half; // 1 shared ⟨item⟩ meet + half private cust exchanges
+    var compCost = compPasses + k * r;
+
+    var trelPasses = 2; // ⟨item⟩ and ⟨cust⟩ interior meets
+    var trelCost = trelPasses + k * r;
+
+    kOut.textContent = k + ' queries (' + half + ' item + ' + half + ' cust)';
+    document.getElementById('trellisBarK').textContent = k;
+
+    var selPasses = activePolicy === 'trellis' ? trelPasses : (activePolicy === 'compromise' ? compPasses : dupPasses);
+    var selCost = activePolicy === 'trellis' ? trelCost : (activePolicy === 'compromise' ? compCost : dupCost);
+    var gain = dupCost / selCost;
+
+    document.getElementById('trellisPasses').textContent = selPasses;
+    document.getElementById('trellisCost').textContent = selCost.toFixed(1) + 'R';
+    document.getElementById('trellisGain').textContent = gain.toFixed(1) + '×';
+
+    var titles = {
+      trellis: 'Trellis Enforcement Tree: Θ(1) Re-Cluster Passes (2 Interior Meets)',
+      compromise: 'Compromise Policy: 1 Shared Layout + ' + half + ' Private Re-Clusters',
+      duplicate: 'Duplicate Policy: Θ(k) Re-Cluster Passes (' + k + ' Separate Copies)'
+    };
+    document.getElementById('trellisDiagramTitle').textContent = titles[activePolicy];
+
+    document.getElementById('barDupVal').textContent = dupCost.toFixed(1) + 'R · ' + dupPasses + ' passes';
+    document.getElementById('barCompVal').textContent = compCost.toFixed(1) + 'R · ' + compPasses + ' passes';
+    document.getElementById('barTrelVal').textContent = trelCost.toFixed(1) + 'R · ' + trelPasses + ' passes';
+
+    document.getElementById('barDupFill').style.width = '100%';
+    document.getElementById('barCompFill').style.width = ((compCost / dupCost) * 100).toFixed(1) + '%';
+    document.getElementById('barTrelFill').style.width = ((trelCost / dupCost) * 100).toFixed(1) + '%';
+
+    // Dynamic SVG arborescence
+    var svg = document.getElementById('trellisSvg');
+    var shownPerFamily = Math.min(half, 4);
+    var extra = half - shownPerFamily;
+    var parts = [];
+    parts.push('<defs>' +
+      '<marker id="arr-solid" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0f172a"/></marker>' +
+      '<marker id="arr-knu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0028AC"/></marker>' +
+      '<marker id="arr-dash" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 2 L 8 5 L 0 8 z" fill="#64748b"/></marker>' +
+      '</defs>');
+
+    // Root node I (centered in 580px viewBox with generous side margins)
+    parts.push('<rect x="185" y="10" width="210" height="32" rx="8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>');
+    parts.push('<text x="290" y="30" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" font-family="Ubuntu, sans-serif">Shared Intermediate I = S ⋈ D</text>');
+
+    var itemXs = [];
+    var custXs = [];
+    var spanL = 216, startL = 38;
+    var spanR = 216, startR = 326;
+    for (var i = 0; i < shownPerFamily; i++) {
+      var frac = shownPerFamily === 1 ? 0.5 : i / (shownPerFamily - 1);
+      itemXs.push(startL + frac * spanL);
+      custXs.push(startR + frac * spanR);
+    }
+
+    var keys = ['store', 'promo', 'month', 'cat'];
+
+    if (activePolicy === 'trellis') {
+      // Two interior meets: ⟨item⟩ and ⟨cust⟩
+      parts.push('<line x1="245" y1="42" x2="146" y2="86" stroke="#0028AC" stroke-width="2.4" marker-end="url(#arr-knu)"/>');
+      parts.push('<line x1="335" y1="42" x2="434" y2="86" stroke="#0028AC" stroke-width="2.4" marker-end="url(#arr-knu)"/>');
+      parts.push('<text x="179" y="66" font-size="10.5" font-weight="700" fill="#0028AC">R</text>');
+      parts.push('<text x="394" y="66" font-size="10.5" font-weight="700" fill="#0028AC">R</text>');
+
+      parts.push('<rect x="87" y="88" width="118" height="32" rx="8" fill="#0028AC"/>');
+      parts.push('<text x="146" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff" font-family="Ubuntu, sans-serif">Meet ⟨item⟩</text>');
+
+      parts.push('<rect x="375" y="88" width="118" height="32" rx="8" fill="#0028AC"/>');
+      parts.push('<text x="434" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff" font-family="Ubuntu, sans-serif">Meet ⟨cust⟩</text>');
+
+      itemXs.forEach(function (cx, idx) {
+        parts.push('<line x1="146" y1="120" x2="' + cx + '" y2="164" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arr-dash)"/>');
+        var lbl = (idx === shownPerFamily - 1 && extra > 0) ? '+' + (extra + 1) + ' more' : keys[idx];
+        parts.push('<rect x="' + (cx - 28) + '" y="166" width="56" height="38" rx="6" fill="#eef2fa" stroke="#93a8e0" stroke-width="1.1"/>');
+        parts.push('<text x="' + cx + '" y="182" text-anchor="middle" font-size="10" font-weight="700" fill="#1e293b">item</text>');
+        parts.push('<text x="' + cx + '" y="196" text-anchor="middle" font-size="9.5" fill="#475569">' + lbl + '</text>');
+      });
+      custXs.forEach(function (cx, idx) {
+        parts.push('<line x1="434" y1="120" x2="' + cx + '" y2="164" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arr-dash)"/>');
+        var lbl = (idx === shownPerFamily - 1 && extra > 0) ? '+' + (extra + 1) + ' more' : keys[idx];
+        parts.push('<rect x="' + (cx - 28) + '" y="166" width="56" height="38" rx="6" fill="#eef2fa" stroke="#93a8e0" stroke-width="1.1"/>');
+        parts.push('<text x="' + cx + '" y="182" text-anchor="middle" font-size="10" font-weight="700" fill="#1e293b">cust</text>');
+        parts.push('<text x="' + cx + '" y="196" text-anchor="middle" font-size="9.5" fill="#475569">' + lbl + '</text>');
+      });
+    } else if (activePolicy === 'compromise') {
+      // One shared ⟨item⟩ meet, but private re-cluster copies for every cust consumer
+      parts.push('<line x1="245" y1="42" x2="146" y2="86" stroke="#0028AC" stroke-width="2.2" marker-end="url(#arr-knu)"/>');
+      parts.push('<rect x="87" y="88" width="118" height="32" rx="8" fill="#0028AC"/>');
+      parts.push('<text x="146" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff" font-family="Ubuntu, sans-serif">Single ⟨item⟩</text>');
+
+      itemXs.forEach(function (cx, idx) {
+        parts.push('<line x1="146" y1="120" x2="' + cx + '" y2="164" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arr-dash)"/>');
+        var lbl = (idx === shownPerFamily - 1 && extra > 0) ? '+' + (extra + 1) + ' more' : keys[idx];
+        parts.push('<rect x="' + (cx - 28) + '" y="166" width="56" height="38" rx="6" fill="#eef2fa" stroke="#93a8e0" stroke-width="1.1"/>');
+        parts.push('<text x="' + cx + '" y="182" text-anchor="middle" font-size="10" font-weight="700" fill="#1e293b">item</text>');
+        parts.push('<text x="' + cx + '" y="196" text-anchor="middle" font-size="9.5" fill="#475569">' + lbl + '</text>');
+      });
+      custXs.forEach(function (cx, idx) {
+        parts.push('<line x1="330" y1="42" x2="' + cx + '" y2="90" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr-solid)"/>');
+        parts.push('<rect x="' + (cx - 24) + '" y="92" width="48" height="24" rx="5" fill="#e2e8f0" stroke="#64748b" stroke-width="1.1"/>');
+        parts.push('<text x="' + cx + '" y="108" text-anchor="middle" font-size="10" font-weight="600" fill="#334155">priv</text>');
+        parts.push('<line x1="' + cx + '" y1="116" x2="' + cx + '" y2="164" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arr-dash)"/>');
+        var lbl = (idx === shownPerFamily - 1 && extra > 0) ? '+' + (extra + 1) + ' more' : keys[idx];
+        parts.push('<rect x="' + (cx - 28) + '" y="166" width="56" height="38" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1"/>');
+        parts.push('<text x="' + cx + '" y="182" text-anchor="middle" font-size="10" font-weight="700" fill="#334155">cust</text>');
+        parts.push('<text x="' + cx + '" y="196" text-anchor="middle" font-size="9.5" fill="#64748b">' + lbl + '</text>');
+      });
+    } else {
+      // Duplicate: every consumer builds its own copy
+      itemXs.concat(custXs).forEach(function (cx, idx) {
+        var isItem = idx < shownPerFamily;
+        var localIdx = isItem ? idx : idx - shownPerFamily;
+        parts.push('<line x1="290" y1="42" x2="' + cx + '" y2="90" stroke="#0f172a" stroke-width="1.7" marker-end="url(#arr-solid)"/>');
+        parts.push('<rect x="' + (cx - 24) + '" y="92" width="48" height="24" rx="5" fill="#e2e8f0" stroke="#64748b" stroke-width="1.1"/>');
+        parts.push('<text x="' + cx + '" y="108" text-anchor="middle" font-size="10" font-weight="600" fill="#334155">copy</text>');
+        parts.push('<line x1="' + cx + '" y1="116" x2="' + cx + '" y2="164" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arr-dash)"/>');
+        var lbl = (localIdx === shownPerFamily - 1 && extra > 0) ? '+' + (extra + 1) + ' more' : keys[localIdx];
+        parts.push('<rect x="' + (cx - 28) + '" y="166" width="56" height="38" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1"/>');
+        parts.push('<text x="' + cx + '" y="182" text-anchor="middle" font-size="10" font-weight="700" fill="#334155">' + (isItem ? 'item' : 'cust') + '</text>');
+        parts.push('<text x="' + cx + '" y="196" text-anchor="middle" font-size="9.5" fill="#64748b">' + lbl + '</text>');
+      });
+    }
+
+    parts.push('<text x="146" y="222" text-anchor="middle" font-size="10.5" fill="#64748b">' + half + ' item-family consumers</text>');
+    parts.push('<text x="434" y="222" text-anchor="middle" font-size="10.5" fill="#64748b">' + half + ' cust-family consumers</text>');
+
+    svg.innerHTML = parts.join('');
+  }
+
+  if (kSlider) {
+    kSlider.addEventListener('input', renderTrellis);
+    trellisPolicyBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activePolicy = btn.getAttribute('data-trellis-policy');
+        trellisPolicyBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+        renderTrellis();
+      });
+    });
+    renderTrellis();
+  }
+
+  /* ---------------- 4. Explorer 2: PPM-3F (ICLR 2027, Real DDD17 Fig. 6 Scene) ---------------- */
+  var ppmData = {
+    uniform: {
+      title: 'Real DDD17 Scene (Fig. 6): Uniform (1×1 Global Average)',
+      lbl: '3. Modulation (Uniform)',
+      cap: '90% of spatial error energy is lost. Vehicles and poles vanish into one flat mean.',
+      ddd: 30.5, dsec: 22.0, disc: '90%', asic: '0.0310 J*',
+      blockPx: 256
+    },
+    b16: {
+      title: 'Real DDD17 Scene (Fig. 6): 16×16 Blocks (64 Vectors)',
+      lbl: '3. Modulation (16×16)',
+      cap: 'Recovers 67 to 77% of the dense gain, but blurs car and pole outlines.',
+      ddd: 37.0, dsec: 34.2, disc: '49%', asic: '0.0312 J*',
+      blockPx: 32
+    },
+    b8: {
+      title: 'Real DDD17 Scene (Fig. 6): 8×8 Blocks (256 Vectors)',
+      lbl: '3. Modulation (8×8)',
+      cap: 'Closer to per-pixel accuracy, though block buffering still raises ASIC energy.',
+      ddd: 38.2, dsec: 35.7, disc: '33%', asic: '0.0314 J*',
+      blockPx: 16
+    },
+    perpixel: {
+      title: 'Real DDD17 Scene (Fig. 6): Per-Pixel (PPM-3F)',
+      lbl: '3. Modulation (Per-Pixel)',
+      cap: 'Zero averaging loss: sharp error signals remain intact on every vehicle and pole.',
+      ddd: 40.1, dsec: 37.9, disc: '0%', asic: '0.0231 J',
+      blockPx: 1
+    }
+  };
+
+  var ppmCurrentGran = 'perpixel';
+  var ppmSourcePixels = null;
+  var ppmFieldImg = new Image();
+  ppmFieldImg.crossOrigin = 'anonymous';
+  ppmFieldImg.onload = function () {
+    var off = document.createElement('canvas');
+    off.width = 256;
+    off.height = 256;
+    var octx = off.getContext('2d');
+    octx.drawImage(ppmFieldImg, 0, 0, 256, 256);
+    ppmSourcePixels = octx.getImageData(0, 0, 256, 256).data;
+    renderPpm(ppmCurrentGran);
+  };
+  ppmFieldImg.src = '{{ "/assets/images/research/ppm3f-ddd17-field.webp" | relative_url }}';
+
+  function renderPpm(granKey) {
+    var d = ppmData[granKey];
+    if (!d) return;
+    ppmCurrentGran = granKey;
+    document.getElementById('ppmGridTitle').textContent = d.title;
+    document.getElementById('ppmFieldLbl').textContent = d.lbl;
+    document.getElementById('ppmFieldCap').textContent = d.cap;
+    document.getElementById('ppmDdd').textContent = d.ddd.toFixed(1) + '%';
+    document.getElementById('ppmDisc').textContent = d.disc;
+    document.getElementById('ppmAsic').textContent = d.asic;
+
+    document.getElementById('ppmBarDddVal').textContent = d.ddd.toFixed(1) + '% (BPTT: 42.8%)';
+    document.getElementById('ppmBarDsecVal').textContent = d.dsec.toFixed(1) + '% (BPTT: 40.3%)';
+    document.getElementById('ppmBarDddFill').style.width = ((d.ddd / 50) * 100).toFixed(1) + '%';
+    document.getElementById('ppmBarDsecFill').style.width = ((d.dsec / 50) * 100).toFixed(1) + '%';
+
+    var canvas = document.getElementById('ppmFieldCanvas');
+    if (!canvas || !ppmSourcePixels) return;
+    var ctx = canvas.getContext('2d');
+    var S = 256;
+    var bs = d.blockPx;
+
+    if (bs <= 1) {
+      ctx.drawImage(ppmFieldImg, 0, 0, S, S);
+      return;
+    }
+
+    for (var by = 0; by < S; by += bs) {
+      for (var bx = 0; bx < S; bx += bs) {
+        var rSum = 0, gSum = 0, bSum = 0, cnt = 0;
+        for (var y = by; y < by + bs && y < S; y++) {
+          for (var x = bx; x < bx + bs && x < S; x++) {
+            var idx = (y * S + x) * 4;
+            rSum += ppmSourcePixels[idx];
+            gSum += ppmSourcePixels[idx + 1];
+            bSum += ppmSourcePixels[idx + 2];
+            cnt++;
+          }
+        }
+        ctx.fillStyle = 'rgb(' + Math.round(rSum / cnt) + ',' + Math.round(gSum / cnt) + ',' + Math.round(bSum / cnt) + ')';
+        ctx.fillRect(bx, by, bs, bs);
+        if (bs < S) {
+          ctx.strokeStyle = 'rgba(255,255,255,0.12)';
+          ctx.lineWidth = 0.75;
+          ctx.strokeRect(bx + 0.35, by + 0.35, bs - 0.7, bs - 0.7);
+        }
+      }
+    }
+  }
+
+  var ppmBtns = Array.prototype.slice.call(document.querySelectorAll('[data-ppm-gran]'));
+  ppmBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      ppmBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+      renderPpm(btn.getAttribute('data-ppm-gran'));
+    });
+  });
+  renderPpm('perpixel');
+
+  /* ---------------- 5. High-Res Figure Lightbox Modal ---------------- */
+  var modalEl = document.getElementById('researchFigureModal');
+  var figTriggers = Array.prototype.slice.call(document.querySelectorAll('[data-fig-src]'));
+
+  figTriggers.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (!modalEl || typeof bootstrap === 'undefined') return;
+      document.getElementById('rfmLabel').textContent = btn.getAttribute('data-fig-label') || '';
+      document.getElementById('researchFigureModalLabel').textContent = btn.getAttribute('data-fig-title') || '';
+      document.getElementById('rfmVenue').textContent = btn.getAttribute('data-fig-venue') || '';
+      var img = document.getElementById('rfmImg');
+      img.src = btn.getAttribute('data-fig-src') || '';
+      img.alt = btn.getAttribute('data-fig-title') || '';
+      document.getElementById('rfmCaption').textContent = btn.getAttribute('data-fig-caption') || '';
+
+      var linksWrap = document.getElementById('rfmLinks');
+      var linkHtml = [];
+      var p = btn.getAttribute('data-fig-paper');
+      var sl = btn.getAttribute('data-fig-slides');
+      var cd = btn.getAttribute('data-fig-code');
+      if (p) linkHtml.push('<a class="sp-link-pill" href="' + p + '" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-lines"></i> Paper</a>');
+      if (sl) linkHtml.push('<a class="sp-link-pill" href="' + sl + '" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-powerpoint"></i> Slides</a>');
+      if (cd) linkHtml.push('<a class="sp-link-pill" href="' + cd + '" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-code"></i> Code</a>');
+      linksWrap.innerHTML = linkHtml.join('');
+
+      var modal = bootstrap.Modal.getOrCreateInstance(modalEl);
+      modal.show();
+    });
+  });
+})();
+</script>

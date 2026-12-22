@@ -1,0 +1,207 @@
+# Published & accepted research showcase strictly aligned with the homepage's Two Thrusts.
+# Only top-tier conference works listed in _data/publications.yml are included.
+
+motto: "We design core algorithms for the next generation of data systems."
+intro: "We focus on two core research thrusts: designing fast, scalable distributed data systems and developing efficient AI algorithms for data intelligence."
+
+thrusts:
+  - id: data-systems
+    number: "01"
+    title: "Algorithms for Scalable and Efficient Data Systems"
+    tagline: "Removing I/O and scheduling bottlenecks in distributed query engines and graph databases."
+    description: "We design query optimization, batching, partitioning, and cardinality estimation algorithms so distributed data systems run faster at large scale with less I/O and scheduling overhead."
+    focus_areas:
+      - "Multi-Query Optimization"
+      - "Small-Query Execution"
+      - "Distributed Engines (Spark, Trino)"
+      - "Graph Cardinality Estimation"
+    venue_highlights:
+      - "SIGMOD '27"
+      - "ICDE '26"
+      - "SIGMOD '23"
+      - "SIGMOD '20"
+    spotlights:
+      - id: trellis
+        short_name: "Trellis"
+        venue_short: "SIGMOD 2027"
+        badge: "Top DB Conference"
+        title: "Trellis: Sharing Physical-Property Enforcement in Multi-Query Optimization for Distributed Query Processing"
+        authors: "Yoonseo Ahn<sup>*</sup>, Wooseok Jung<sup>*</sup>, Eunmin Oh<sup>*</sup>, Seonghyeon Lee, Kijae Hong<sup>†</sup>, Yeonsu Park<sup>†</sup>"
+        venue_full: "ACM International Conference on Management of Data (SIGMOD), 2027"
+        image: "/assets/images/research/trellis-pipeline.webp"
+        img_w: 1400
+        img_h: 314
+        figure_label: "Fig. 3 · SIGMOD 2027"
+        figure_caption: "The four-stage Trellis pipeline and enforcement tree. Shared sub-key layouts serve multiple queries on unmodified Spark and Trino engines."
+        challenge: "Multiple queries often share an intermediate result but need different partitioning or sorting keys. Existing engines either repeat full re-clustering passes or store a separate copy for each key."
+        key_idea: "Trellis builds a small set of shared sub-key layouts ('meets') that serve many queries at once. It runs as an SQL wrapper on top of unmodified Spark and Trino engines."
+        metrics:
+          - value: "Θ(1) vs. Θ(k)"
+            label: "Re-clustering passes"
+          - value: "1.88×–3.62×"
+            label: "End-to-end speedup"
+          - value: "2 vs. 24"
+            label: "Layouts on 527M-row TPC-DS"
+        tags:
+          - "Multi-Query Optimization"
+          - "Physical-Property Lattice"
+          - "Spark & Trino"
+
+      - id: batcher
+        short_name: "Batcher"
+        venue_short: "ICDE 2026"
+        badge: "Top DB Conference"
+        title: "Batcher: Learning to Construct Cost-Efficient Batches of Small Queries in Big Data Processing Platforms"
+        authors: "Yeonsu Park<sup>*</sup>, Taesung Lee<sup>*</sup>, Byungchul Tak<sup>†</sup>, Wook-Shin Han<sup>†</sup>"
+        venue_full: "IEEE International Conference on Data Engineering (ICDE), 2026"
+        image: "/assets/images/research/batcher-arch.webp"
+        img_w: 1328
+        img_h: 506
+        figure_label: "Fig. 1 · ICDE 2026"
+        figure_caption: "System architecture of Batcher with Query Cost Estimation (QCE), two-stage Query Cluster Management (QCM), and Batch Cost Estimation (BCE)."
+        challenge: "Merging all small queries into one big batch slows down turnaround time. Slow queries block fast ones, and queries with different execution plans interfere with each other."
+        key_idea: "Batcher groups similar queries by predicted runtime and query structure. It uses a learned batch cost model to refine the batches quickly with low overhead."
+        metrics:
+          - value: "Up to 5.4×"
+            label: "Turnaround improvement"
+          - value: "2-Stage"
+            label: "Runtime + DAG clustering"
+          - value: "Learned BCE"
+            label: "Low-overhead cost model"
+        tags:
+          - "Small-Query Batching"
+          - "Learned Cost Estimation"
+          - "Apache Spark"
+        links:
+          paper: "https://doi.org/10.1109/ICDE65706.2026.00158"
+          slides: "/assets/publications/2026-icde-park-batcher-slides.pdf"
+
+      - id: qaad
+        short_name: "QaaD"
+        venue_short: "SIGMOD 2023"
+        badge: "Top DB Conference"
+        title: "QaaD (Query-as-a-Data): Scalable Execution of Massive Number of Small Queries in Spark"
+        authors: "Yeonsu Park, Byungchul Tak<sup>†</sup>, Wook-Shin Han<sup>†</sup>"
+        venue_full: "ACM International Conference on Management of Data (SIGMOD), 2023"
+        image: "/assets/images/research/qaad-arch.webp"
+        img_w: 1269
+        img_h: 549
+        figure_label: "Fig. 1 · SIGMOD 2023"
+        figure_caption: "System architecture of QaaD on Apache Spark, including microDAG Builder, Scheduler, and Adaptive Partitioners."
+        challenge: "Apache Spark is built for large batch jobs. When running thousands of small, short queries, Spark spends most of its time on task scheduling and I/O setup."
+        key_idea: "QaaD treats queries as data using microRDD. It merges small queries into larger parallel jobs, shares common input reads, and adjusts partition sizes at runtime."
+        metrics:
+          - value: "Up to 10.6×"
+            label: "Real-world speedup"
+          - value: "microRDD"
+            label: "Query-as-a-Data abstraction"
+          - value: "Open Source"
+            label: "GitHub artifact"
+        tags:
+          - "Query-as-a-Data"
+          - "Adaptive Partitioning"
+          - "Apache Spark"
+        links:
+          paper: "https://doi.org/10.1145/3589279"
+          slides: "/assets/publications/2023-sigmod-park-qaad-slides.pdf"
+          code: "https://github.com/postechdblab/qaad"
+
+      - id: gcare
+        short_name: "G-CARE"
+        venue_short: "SIGMOD 2020"
+        badge: "Top DB Conference"
+        title: "G-CARE: A Framework for Performance Benchmarking of Cardinality Estimation Techniques for Subgraph Matching"
+        authors: "Yeonsu Park, Seongyun Ko, Sourav S. Bhowmick, Kyoungmin Kim, Kijae Hong, Wook-Shin Han<sup>†</sup>"
+        venue_full: "ACM International Conference on Management of Data (SIGMOD), 2020"
+        image: "/assets/images/research/gcare-benchmark.webp"
+        img_w: 1400
+        img_h: 713
+        figure_label: "Fig. 6 · SIGMOD 2020"
+        figure_caption: "Accuracy comparison (q-error) of seven graph and relational cardinality estimators across RDF datasets, query shapes, and query sizes."
+        challenge: "Query optimizers rely on accurate cardinality estimates, but prior graph and relational estimators had not been tested together on large graphs and diverse query shapes."
+        key_idea: "G-CARE implements seven major cardinality estimators in one C++ benchmark framework. It reveals accuracy gaps across query shapes and shows why random-walk sampling performs best overall."
+        metrics:
+          - value: "7 Estimators"
+            label: "Unified C++ framework"
+          - value: "RDF & Non-RDF"
+            label: "Diverse graph topologies"
+          - value: "Open Source"
+            label: "Widely adopted benchmark"
+        tags:
+          - "Graph Databases"
+          - "Subgraph Matching"
+          - "Cardinality Estimation"
+        links:
+          paper: "https://doi.org/10.1145/3318464.3389702"
+          slides: "/assets/publications/2020-sigmod-park-gcare-slides.pdf"
+          code: "https://github.com/yspark-dblab/gcare"
+
+  - id: data-intelligence
+    number: "02"
+    title: "Algorithms for Data Intelligence"
+    tagline: "Bringing semantic understanding into data systems and making AI models efficient in practice."
+    description: "We design algorithms that help data systems understand and reason over complex data. We also tackle the computational cost of training and running AI and machine learning models under tight memory, latency, and compute budgets."
+    focus_areas:
+      - "LLM-Assisted Data Processing"
+      - "Efficient ML & AI Algorithms"
+      - "LLM & Agent Systems"
+      - "Resource-Efficient Learning"
+    venue_highlights:
+      - "ICLR '27"
+      - "AAAI '26"
+    spotlights:
+      - id: ppm3f
+        short_name: "PPM-3F"
+        venue_short: "ICLR 2027"
+        badge: "Top ML Conference"
+        title: "The Averaging Problem in On-Chip Local Learning for Dense Prediction: Most of the Gap to Backpropagation Is Modulation Granularity"
+        authors: "Gyeongmuk Park<sup>*</sup>, Jaehyung Ahn<sup>*</sup>, Hyeongseok Seo<sup>†</sup>, Jongmin Lee<sup>†</sup>, Yeonsu Park<sup>†</sup>"
+        venue_full: "International Conference on Learning Representations (ICLR), 2027"
+        image: "/assets/images/research/ppm3f-modulation.webp"
+        img_w: 1400
+        img_h: 598
+        figure_label: "Fig. 1 · ICLR 2027"
+        figure_caption: "Existing uniform modulation averages pixel errors into one vector. Per-Pixel Modulation (PPM-3F) keeps spatial error at every pixel while meeting on-chip hardware limits."
+        challenge: "Neuromorphic chips cannot run backpropagation and rely on local learning rules. However, existing local rules average pixel errors over the whole image, losing object boundaries in dense prediction."
+        key_idea: "We show that modulation granularity causes most of the accuracy drop. Per-Pixel Modulation (PPM-3F) keeps pixel-level error signals inside each layer, closing 78% of the gap to off-chip BPTT in 2.52 MB of on-chip memory."
+        metrics:
+          - value: "78% Gap Closed"
+            label: "Uniform → BPTT (DDD17)"
+          - value: "2.52 MB SRAM"
+            label: "28nm ASIC at 6.13 W"
+          - value: "57.4× Energy Eff."
+            label: "Training vs. RTX PRO 6000"
+        tags:
+          - "On-Chip Local Learning"
+          - "Spiking Neural Networks"
+          - "Dense Prediction & ASIC"
+
+      - id: litofnet
+        short_name: "LiToFNet"
+        venue_short: "AAAI 2026"
+        badge: "Top AI Conference"
+        title: "A Paradigm Shift in High-Resolution Depth Estimation Using SPAD-Based LiDAR Histograms: From Signal Filtering to Lightweight Similarity Learning"
+        authors: "Minsung Lee<sup>*</sup>, Seo Hyun Kim<sup>*</sup>, Yeonsu Park<sup>†</sup>, Hyeongseok Seo<sup>†</sup>, Jongmin Lee<sup>†</sup>"
+        venue_full: "AAAI Conference on Artificial Intelligence (AAAI), 2026"
+        image: "/assets/images/research/litofnet-arch.webp"
+        img_w: 1400
+        img_h: 578
+        figure_label: "Fig. 5 · AAAI 2026"
+        figure_caption: "Dual-branch Siamese CNN architecture of LiToFNet. It predicts fine time-of-flight from the feature difference between a reference laser pulse and a measured SPAD histogram."
+        challenge: "SPAD LiDAR histograms suffer strong pile-up distortion in bright or close scenes. Existing deep learning methods are too large to run in real time on embedded FPGAs."
+        key_idea: "LiToFNet replaces signal filtering with lightweight Siamese similarity learning. The compact 57.61 KB bfloat16 model runs at 106.27 FPS on a Xilinx Kintex-7 FPGA with high depth accuracy."
+        metrics:
+          - value: "57.61 KB"
+            label: "215.2× smaller than SOTA DL"
+          - value: "106.27 FPS"
+            label: "Real-time Xilinx Kintex-7 FPGA"
+          - value: "0.023 m RMSE"
+            label: "Robust under strong pile-up"
+        tags:
+          - "On-Device AI"
+          - "SPAD LiDAR Depth"
+          - "FPGA Deployment"
+        links:
+          paper: "https://doi.org/10.1609/aaai.v40i8.37513"
+          slides: "/assets/publications/2026-aaai-litofnet-slides.pdf"
+          code: "https://github.com/knu-bigdata/litofnet"

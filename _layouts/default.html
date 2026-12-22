@@ -5,7 +5,7 @@ description: Default template for pages and posts, with contained width.
 
 <div class="row">
   {% if page.toc %}
-  <div class="col-md-10 col-lg-3 mx-auto">
+  <div class="col-lg-3">
     <div class="toc">
       <h6>On this page</h6>
       {% include toc.html
@@ -17,7 +17,7 @@ description: Default template for pages and posts, with contained width.
     </div>
   </div>
   {% endif %}
-  <div class="col-md-10 col-lg-8 order-lg-first mx-auto">
+  <div class="{% if page.toc %}col-lg-9 order-lg-first{% else %}col-12{% endif %}">
 
     {{ content }}
 
