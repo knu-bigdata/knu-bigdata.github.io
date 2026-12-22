@@ -2,49 +2,75 @@ Faculty:
 - name: Yeonsu Park
   role: Assistant Professor
   image: assets/people/yeonsu.jpg
+  photo_pos: "50% 18%"
+  email: yeonsu.park@kangwon.ac.kr
   site: /people/yeonsupark/
+  linkedin: https://www.linkedin.com/in/yeonsu-park
+  github: https://github.com/park-yeonsu
+  scholar: https://scholar.google.com/citations?user=DdYOuJkAAAAJ
 
-Ph.D. Students:
+Graduate Students:
 - name: Wooseok Jung
   role: Integrated M.S./Ph.D.
   since: Spring 2026
   image: assets/people/wooseok.jpeg
+  photo_pos: "50% 24%"
+  photo_scale: "1.04"
+  email: wooseok.jung@kangwon.ac.kr
   site: /people/wooseokjung/
+  linkedin: https://www.linkedin.com/in/wooseok-jung
+  github: https://github.com/jkjjj0603
 
-Master's Students:
 - name: Gyeongmuk Park
   role: Integrated B.S./M.S.
   since: Fall 2025
   image: assets/people/gyeongmuk.jpeg
+  photo_pos: "50% 22%"
+  photo_scale: "1.04"
+  email: gyeongmuk.park@kangwon.ac.kr
   site: /people/gyeongmukpark/
+  linkedin: https://www.linkedin.com/in/%EA%B2%BD%EB%AC%B5-%EB%B0%95-073121388/
+  scholar: https://scholar.google.com/citations?user=OEQBBv4AAAAJ&hl=en
 
 - name: Yoonseo Ahn
   role: Integrated B.S./M.S.
   since: Fall 2026
   image: assets/people/yoonseo.jpg
+  photo_pos: "50% 24%"
+  email: yoonseo.ahn@kangwon.ac.kr
   site: /people/yoonseoahn/
+  github: https://github.com/yoonseo-ahn
 
 Undergraduate Researchers:
 - name: Hyeonsu Ahn
-  role: Undergrad. Researcher
+  role: Undergraduate Researcher
   since: Spring 2026
   image: assets/people/hyeonsu.jpg
+  photo_pos: "50% 8%"
+  email: hyeonsu.ahn@kangwon.ac.kr
 
 - name: Eunmin Oh
-  role: Undergrad. Researcher
+  role: Undergraduate Researcher
   since: Spring 2026
   image: assets/people/eunmin.jpg
+  photo_pos: "50% 18%"
+  email: eunmin.oh@kangwon.ac.kr
   site: /people/eunminoh/
+  github: https://github.com/oheunmin08
 
 - name: Hyukhyun Bang
-  role: Undergrad. Researcher
+  role: Undergraduate Researcher
   since: Spring 2026
   image: assets/people/hyukhyun.jpg
+  photo_pos: "50% 8%"
+  email: hyukhyun.bang@kangwon.ac.kr
 
 - name: Jaewon Yoo
-  role: Undergrad. Researcher
+  role: Undergraduate Researcher
   since: Spring 2026
   image: assets/people/jaewon.jpg
+  photo_pos: "50% 18%"
+  email: jaewon.yoo@kangwon.ac.kr
 
 FormerMembers:
 - name: Jeongmin Kim

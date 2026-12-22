@@ -380,28 +380,56 @@ $knu-border: #e5e9f2;
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 0.4rem;
   width: 100%;
   height: 44px;
-  padding: 0 10px;
+  padding: 0 8px;
   border: 0;
   border-radius: 9px;
   background: transparent;
-  color: rgba(26, 31, 54, 0.55);
+  color: rgba(26, 31, 54, 0.58);
   font-family: 'Ubuntu', sans-serif;
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   font-weight: 700;
+  white-space: nowrap;
   cursor: pointer;
   transition: all 0.2s ease;
 
   &:hover {
     color: $knu-blue;
+
+    .news-tab-count {
+      background: rgba(0, 40, 172, 0.09);
+      color: $knu-blue;
+    }
   }
 
   &.active {
     background: #ffffff;
     color: $knu-blue;
     box-shadow: 0 6px 18px rgba(0, 40, 172, 0.1);
+
+    .news-tab-count {
+      background: rgba(0, 40, 172, 0.11);
+      color: $knu-blue;
+    }
   }
+}
+
+.news-tab-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: rgba(26, 31, 54, 0.08);
+  color: #5b6478;
+  font-size: 0.74rem;
+  font-weight: 700;
+  line-height: 1;
+  transition: all 0.2s ease;
 }
 
 .news-list-meta {
@@ -851,9 +879,17 @@ $knu-border: #e5e9f2;
 
   .news-cate-btn {
     height: 38px;
-    font-size: 0.84rem;
-    padding: 0 6px;
+    font-size: 0.8rem;
+    gap: 0.3rem;
+    padding: 0 4px;
     border-radius: 7px;
+  }
+
+  .news-tab-count {
+    min-width: 19px;
+    height: 18px;
+    font-size: 0.68rem;
+    padding: 0 5px;
   }
 
   .news-archive-item {

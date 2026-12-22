@@ -7,8 +7,21 @@
   .navbar-brand {
     font-weight: bold;
     font-family: 'Ubuntu', sans-serif;
+    padding-top: 0.35rem;
+    padding-bottom: 0.35rem;
+
     img {
       height: 30px;
+    }
+
+    img.navbar-logo-svg {
+      height: 36px;
+      width: auto;
+      display: block;
+
+      @media (max-width: 575.98px) {
+        height: 31px;
+      }
     }
   }
 

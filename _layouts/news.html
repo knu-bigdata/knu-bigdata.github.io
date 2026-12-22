@@ -5,21 +5,24 @@ description: Template for News gallery archive page.
 
 {{ content }}
 
+{% assign all_news_count = site.data.news | size %}
+{% assign pub_news_count = site.data.news | where: "category", "Publication" | size %}
+{% assign award_news_count = site.data.news | where: "category", "Award" | size %}
+{% assign service_news_count = site.data.news | where: "category", "Service" | size %}
+{% assign talk_news_count = site.data.news | where: "category", "Talk" | size %}
+{% assign people_news_count = site.data.news | where: "category", "People" | size %}
+
 <div class="news-archive" id="newsArchive">
   <nav class="news-cate-nav" aria-label="News categories">
     <ul class="news-cate-list" role="tablist">
-      <li><button type="button" class="news-cate-btn active" data-category="All" role="tab" aria-selected="true">All</button></li>
-      <li><button type="button" class="news-cate-btn" data-category="Publication" role="tab" aria-selected="false">Publication</button></li>
-      <li><button type="button" class="news-cate-btn" data-category="Award" role="tab" aria-selected="false">Award</button></li>
-      <li><button type="button" class="news-cate-btn" data-category="Service" role="tab" aria-selected="false">Service</button></li>
-      <li><button type="button" class="news-cate-btn" data-category="Talk" role="tab" aria-selected="false">Talk</button></li>
-      <li><button type="button" class="news-cate-btn" data-category="People" role="tab" aria-selected="false">People</button></li>
+      <li><button type="button" class="news-cate-btn active" data-category="All" role="tab" aria-selected="true"><span>All</span><span class="news-tab-count">{{ all_news_count }}</span></button></li>
+      <li><button type="button" class="news-cate-btn" data-category="Publication" role="tab" aria-selected="false"><span>Publication</span><span class="news-tab-count">{{ pub_news_count }}</span></button></li>
+      <li><button type="button" class="news-cate-btn" data-category="Award" role="tab" aria-selected="false"><span>Award</span><span class="news-tab-count">{{ award_news_count }}</span></button></li>
+      <li><button type="button" class="news-cate-btn" data-category="Service" role="tab" aria-selected="false"><span>Service</span><span class="news-tab-count">{{ service_news_count }}</span></button></li>
+      <li><button type="button" class="news-cate-btn" data-category="Talk" role="tab" aria-selected="false"><span>Talk</span><span class="news-tab-count">{{ talk_news_count }}</span></button></li>
+      <li><button type="button" class="news-cate-btn" data-category="People" role="tab" aria-selected="false"><span>People</span><span class="news-tab-count">{{ people_news_count }}</span></button></li>
     </ul>
   </nav>
-
-  <div class="news-list-meta">
-    <div class="news-list-total">TOTAL <span id="newsTotalCount">{{ site.data.news | size }}</span></div>
-  </div>
 
   <ul class="news-archive-list" id="newsArchiveList">
     {% for item in site.data.news %}
@@ -69,7 +72,6 @@ description: Template for News gallery archive page.
 
     var buttons = Array.prototype.slice.call(document.querySelectorAll('.news-cate-btn'));
     var items = Array.prototype.slice.call(document.querySelectorAll('.news-archive-item'));
-    var countEl = document.getElementById('newsTotalCount');
     var paginationEl = document.getElementById('newsPagination');
 
     // Check URL query param (?category=Publication)
@@ -94,8 +96,6 @@ description: Template for News gallery archive page.
       var filtered = items.filter(function (li) {
         return currentCategory === 'All' || li.getAttribute('data-category') === currentCategory;
       });
-
-      countEl.textContent = filtered.length;
 
       var totalPages = Math.max(1, Math.ceil(filtered.length / PER_PAGE));
       if (currentPage > totalPages) currentPage = 1;

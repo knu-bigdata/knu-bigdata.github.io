@@ -4,47 +4,87 @@ description: Template for team page.
 ---
 
 {% if page.team and site.data[page.people] %}
-{% assign people = site.data[page.people] %}
+  {% assign people = site.data[page.people] %}
 {% elsif site.data.people %}
-{% assign people = site.data.people %}
+  {% assign people = site.data.people %}
 {% endif %}
 
 {{ content }}
 
-<div class="row mb-5">
+<div class="people-page">
   {% for category in people %}
+    {% if category[0] == "FormerMembers" %}
+      {% continue %}
+    {% endif %}
 
-  {% if category[0] == "FormerMembers" %}
-    {% continue %}
-  {% endif %}
+    <section class="people-section" id="{{ category[0] | slugify }}">
+      <h2 class="fw-bold">{{ category[0] }}</h2>
 
-  {% if category[0] == "Alumni" %}
-  <hr>
-  {% endif %}
-  <h2 class="fw-bold mt-2">{{ category[0] }}</h2>
+      <div class="people-grid">
+        {% for member in category[1] %}
+        <article class="member-card" id="{{ member.name | strip | url_encode }}">
+          <div class="member-photo">
+            {% if member.image %}
+              <img
+                src="{{ member.image | relative_url }}"
+                alt="{{ member.name }}"
+                loading="lazy"
+                style="object-position: {{ member.photo_pos | default: '50% 25%' }};{% if member.photo_scale %} transform: scale({{ member.photo_scale }});{% endif %}"
+              >
+            {% endif %}
+          </div>
 
-  <div class="d-flex flex-wrap">
-    {% for member in category[1] %}
-    <a href="{{ member.site | relative_url }}" class="text-dark">
-      <div class="team-member">
-        <div class="flex-shrink-0">
-          {% if member.image %}
-          <img src="{{ member.image | relative_url }}" alt="{{ member.name }}">
-          {% endif %}
-        </div>
-        <p id="{{ member.name | strip | url_encode }}" class="text-center fw-bold mb-0 mt-0">
-        {{ member.name }}
-        </p>
-        <p class="text-muted text-center mb-0 mt-0">{{ member.role }}</p>
-        {% if member.since %}
-        <p class="fw-light small text-center mb-0 mt-0">{{ member.since }}</p>
-        {% endif %}
+          <div class="member-info">
+            <h3 class="member-name">
+              {{ member.name }}
+            </h3>
+            <p class="member-role">
+              {{ member.role }}{% if member.since %}<span class="member-since"> &middot; {{ member.since }}</span>{% endif %}
+            </p>
+
+            {% if member.email %}
+            <a class="member-email" href="mailto:{{ member.email }}" title="{{ member.email }}">
+              <span class="member-email-ico" aria-hidden="true"><i class="far fa-envelope"></i></span>
+              <span class="member-email-addr">{{ member.email }}</span>
+            </a>
+            {% endif %}
+
+            {% if member.site or member.linkedin or member.github or member.scholar %}
+            <ul class="member-links" aria-label="{{ member.name }} links">
+              {% if member.site %}
+              <li>
+                <a href="{{ member.site | relative_url }}" class="member-icon-btn" title="Personal Page" aria-label="{{ member.name }} personal page">
+                  <i class="fas fa-globe"></i>
+                </a>
+              </li>
+              {% endif %}
+              {% if member.linkedin %}
+              <li>
+                <a href="{{ member.linkedin }}" target="_blank" rel="noopener noreferrer" class="member-icon-btn" title="LinkedIn" aria-label="{{ member.name }} LinkedIn">
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+              </li>
+              {% endif %}
+              {% if member.github %}
+              <li>
+                <a href="{{ member.github }}" target="_blank" rel="noopener noreferrer" class="member-icon-btn" title="GitHub" aria-label="{{ member.name }} GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+              </li>
+              {% endif %}
+              {% if member.scholar %}
+              <li>
+                <a href="{{ member.scholar }}" target="_blank" rel="noopener noreferrer" class="member-icon-btn" title="Google Scholar" aria-label="{{ member.name }} Google Scholar">
+                  <i class="ai ai-google-scholar"></i>
+                </a>
+              </li>
+              {% endif %}
+            </ul>
+            {% endif %}
+          </div>
+        </article>
+        {% endfor %}
       </div>
-    </a>
-    {% endfor %}
-  </div>
-
-  
-
+    </section>
   {% endfor %}
 </div>
