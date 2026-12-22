@@ -1,0 +1,141 @@
+<!-- Shared News Detail Modal -->
+<div class="modal fade knu-news-modal" id="newsDetailModal" tabindex="-1" aria-labelledby="newsDetailModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header border-0 pb-0">
+        <div class="d-flex align-items-center gap-2 flex-wrap">
+          <span class="news-modal-category" id="newsModalCategory"></span>
+          <span class="news-modal-date" id="newsModalDate"></span>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body pt-3">
+        <div class="news-modal-visual" id="newsModalVisual">
+          <img id="newsModalImg" src="" alt="">
+        </div>
+        <h3 class="news-modal-title" id="newsDetailModalLabel"></h3>
+        <p class="news-modal-summary" id="newsModalSummary"></p>
+
+        <div class="news-modal-paper d-none" id="newsModalPaperBox">
+          <div class="news-modal-paper-label">Accepted Paper</div>
+          <div class="news-modal-paper-title" id="newsModalPaperTitle"></div>
+          <div class="news-modal-paper-authors" id="newsModalPaperAuthors"></div>
+          <div class="news-modal-paper-venue" id="newsModalPaperVenue"></div>
+          <div class="news-modal-paper-links" id="newsModalPaperLinks"></div>
+        </div>
+      </div>
+      <div class="modal-footer border-0 pt-0 justify-content-between flex-wrap gap-2">
+        <a href="{{ '/news/' | relative_url }}" class="btn btn-outline-secondary btn-sm news-modal-all-btn" id="newsModalAllBtn">
+          All News
+        </a>
+        <div class="d-flex gap-2 ms-auto">
+          <a href="#" class="btn btn-primary btn-sm d-none" id="newsModalActionLink"></a>
+          <button type="button" class="btn btn-light btn-sm" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  window.KNU_NEWS_DATA = {
+    {% for item in site.data.news %}
+    {{ item.id | jsonify }}: {
+      id: {{ item.id | jsonify }},
+      date: {{ item.display_date | jsonify }},
+      category: {{ item.category | jsonify }},
+      title: {{ item.title | jsonify }},
+      summary: {{ item.summary | jsonify }},
+      image: {{ item.image | relative_url | jsonify }},
+      image_fit: {{ item.image_fit | default: 'logo' | jsonify }},
+      paper_title: {{ item.paper_title | default: '' | jsonify }},
+      paper_authors: {{ item.paper_authors | default: '' | jsonify }},
+      paper_venue: {{ item.paper_venue | default: '' | jsonify }},
+      paper_url: {{ item.paper_url | default: '' | jsonify }},
+      slides_url: {% if item.slides_url %}{{ item.slides_url | relative_url | jsonify }}{% else %}""{% endif %},
+      code_url: {{ item.code_url | default: '' | jsonify }},
+      link: {% if item.link %}{{ item.link | relative_url | jsonify }}{% else %}""{% endif %},
+      link_label: {{ item.link_label | default: '' | jsonify }}
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  };
+
+  window.openNewsModal = function (newsId) {
+    var item = window.KNU_NEWS_DATA && window.KNU_NEWS_DATA[newsId];
+    if (!item) return;
+
+    var modalEl = document.getElementById('newsDetailModal');
+    if (!modalEl) return;
+
+    document.getElementById('newsModalCategory').textContent = item.category;
+    document.getElementById('newsModalDate').textContent = item.date;
+    document.getElementById('newsDetailModalLabel').textContent = item.title;
+    document.getElementById('newsModalSummary').textContent = item.summary;
+
+    var visualEl = document.getElementById('newsModalVisual');
+    var imgEl = document.getElementById('newsModalImg');
+    visualEl.className = 'news-modal-visual news-thumb--' + item.image_fit;
+    imgEl.src = item.image;
+    imgEl.alt = item.title;
+
+    var paperBox = document.getElementById('newsModalPaperBox');
+    var linksEl = document.getElementById('newsModalPaperLinks');
+    linksEl.innerHTML = '';
+
+    if (item.paper_title) {
+      paperBox.classList.remove('d-none');
+      document.getElementById('newsModalPaperTitle').textContent = item.paper_title;
+      document.getElementById('newsModalPaperAuthors').textContent = item.paper_authors;
+      document.getElementById('newsModalPaperVenue').textContent = item.paper_venue;
+
+      if (item.paper_url) {
+        var a = document.createElement('a');
+        a.href = item.paper_url;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        a.className = 'news-resource-pill';
+        a.innerHTML = '<i class="fa-regular fa-file-lines"></i> Paper';
+        linksEl.appendChild(a);
+      }
+      if (item.slides_url) {
+        var s = document.createElement('a');
+        s.href = item.slides_url;
+        s.target = '_blank';
+        s.rel = 'noopener noreferrer';
+        s.className = 'news-resource-pill';
+        s.innerHTML = '<i class="fa-regular fa-file-powerpoint"></i> Slides';
+        linksEl.appendChild(s);
+      }
+      if (item.code_url) {
+        var c = document.createElement('a');
+        c.href = item.code_url;
+        c.target = '_blank';
+        c.rel = 'noopener noreferrer';
+        c.className = 'news-resource-pill';
+        c.innerHTML = '<i class="fa-regular fa-file-code"></i> Code';
+        linksEl.appendChild(c);
+      }
+    } else {
+      paperBox.classList.add('d-none');
+    }
+
+    var actionLink = document.getElementById('newsModalActionLink');
+    if (item.link && item.link_label) {
+      actionLink.href = item.link;
+      actionLink.textContent = item.link_label;
+      actionLink.classList.remove('d-none');
+    } else {
+      actionLink.classList.add('d-none');
+    }
+
+    var allBtn = document.getElementById('newsModalAllBtn');
+    if (window.location.pathname.indexOf('/news') === 0) {
+      allBtn.classList.add('d-none');
+    } else {
+      allBtn.classList.remove('d-none');
+    }
+
+    var modal = bootstrap.Modal.getOrCreateInstance(modalEl);
+    modal.show();
+  };
+</script>

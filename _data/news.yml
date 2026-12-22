@@ -1,0 +1,475 @@
+# News items for Big Data Lab @ KNU (newest first)
+# Categories: Publication, Award, Service, Talk, People
+# image_fit options:
+#   - logo        : centered logo with padding on white card (default)
+#   - logo-dark   : centered light logo on deep IEEE navy (#002855) card
+#   - cover-frame : framed journal cover on white card
+#   - cover       : full-bleed photo
+#   - portrait    : circular member portrait on soft KNU tint card
+
+- id: iclr-2027-paper
+  date: "2026-12-17"
+  display_date: "Dec. 17, 2026"
+  category: Publication
+  title: "One paper is accepted to ICLR 2027"
+  summary: "One paper is accepted to ICLR 2027, a top-tier conference in machine learning. Congratulations to Gyeongmuk!"
+  image: /assets/images/news/iclr.svg
+  image_fit: logo
+  paper_title: "The Averaging Problem in On-Chip Local Learning for Dense Prediction: Most of the Gap to Backpropagation Is Modulation Granularity"
+  paper_authors: "Gyeongmuk Park*, Jaehyung Ahn*, Hyeongseok Seo†, Jongmin Lee†, Yeonsu Park†"
+  paper_venue: "International Conference on Learning Representations (ICLR), 2027"
+  link: /publications/
+  link_label: "View Publications"
+
+- id: sigmod-2027-paper
+  date: "2026-12-13"
+  display_date: "Dec. 13, 2026"
+  category: Publication
+  title: "One paper is accepted to SIGMOD 2027"
+  summary: "One paper is accepted to SIGMOD 2027, a top-tier conference in data management. Congratulations to Yoonseo, Wooseok, and Eunmin!"
+  image: /assets/images/news/sigmod2027.png
+  image_fit: logo
+  paper_title: "Trellis: Sharing Physical-Property Enforcement in Multi-Query Optimization for Distributed Query Processing"
+  paper_authors: "Yoonseo Ahn*, Wooseok Jung*, Eunmin Oh*, Seonghyeon Lee, Kijae Hong†, Yeonsu Park†"
+  paper_venue: "ACM International Conference on Management of Data (SIGMOD), 2027"
+  link: /publications/
+  link_label: "View Publications"
+
+- id: iclr-2027-pc
+  date: "2026-09-21"
+  display_date: "Sep. 21, 2026"
+  category: Service
+  title: "Yeonsu invited to serve as a PC member for ICLR 2027"
+  summary: "Yeonsu was invited to serve as a program committee member for ICLR 2027."
+  image: /assets/images/news/iclr.svg
+  image_fit: logo
+  link: /people/yeonsupark/
+  link_label: "Prof. Yeonsu Park"
+
+- id: wooseok-phd-start
+  date: "2026-09-01"
+  display_date: "Sep. 1, 2026"
+  category: People
+  title: "Wooseok started the Integrated M.S./Ph.D. Program"
+  summary: "Wooseok has started the Integrated M.S./Ph.D. Program in our lab. Welcome aboard!"
+  image: /assets/people/wooseok.jpeg
+  image_fit: portrait
+  link: /people/wooseokjung/
+  link_label: "View Profile"
+
+- id: yoonseo-bsms-start
+  date: "2026-09-01"
+  display_date: "Sep. 1, 2026"
+  category: People
+  title: "Yoonseo started the Integrated B.S./M.S. Program"
+  summary: "Yoonseo has started the Integrated B.S./M.S. Program in our lab. Welcome aboard!"
+  image: /assets/people/yoonseo.jpg
+  image_fit: portrait
+  link: /people/yoonseoahn/
+  link_label: "View Profile"
+
+- id: kwanhun-joined
+  date: "2026-08-31"
+  display_date: "Aug. 31, 2026"
+  category: People
+  title: "Kwanhun joined our lab as an undergraduate researcher"
+  summary: "Kwanhun joined our laboratory as an undergraduate researcher. Welcome!"
+  image: /assets/people/kwanhun.jpg
+  image_fit: portrait
+  link: /people/
+  link_label: "Meet Our Team"
+
+- id: dasfaa-2027-pc
+  date: "2026-07-11"
+  display_date: "Jul. 11, 2026"
+  category: Service
+  title: "Yeonsu invited to serve as a PC member for DASFAA 2027"
+  summary: "Yeonsu was invited to serve as a program committee member for DASFAA 2027."
+  image: /assets/images/news/dasfaa2027.png
+  image_fit: logo
+  link: /people/yeonsupark/
+  link_label: "Prof. Yeonsu Park"
+
+- id: google-cloud-credits-2026
+  date: "2026-06-29"
+  display_date: "Jun. 29, 2026"
+  category: Award
+  title: "Selected for Google Cloud Research Credits program"
+  summary: "Yeonsu has been selected for the Google Cloud Research Credits program."
+  image: /assets/images/news/google-cloud.svg
+  image_fit: logo
+  link: /people/yeonsupark/
+  link_label: "Prof. Yeonsu Park"
+
+- id: aaai-2027-pc
+  date: "2026-06-23"
+  display_date: "Jun. 23, 2026"
+  category: Service
+  title: "Yeonsu invited to serve as a PC member for AAAI 2027"
+  summary: "Yeonsu was invited to serve as a program committee member for AAAI 2027."
+  image: /assets/images/news/aaai.svg
+  image_fit: logo
+  link: /people/yeonsupark/
+  link_label: "Prof. Yeonsu Park"
+
+- id: jaewon-joined
+  date: "2026-06-02"
+  display_date: "Jun. 2, 2026"
+  category: People
+  title: "Jaewon joined our lab as an undergraduate researcher"
+  summary: "Jaewon joined our laboratory as an undergraduate researcher. Welcome!"
+  image: /assets/people/jaewon.jpg
+  image_fit: portrait
+  link: /people/
+  link_label: "Meet Our Team"
+
+- id: hyukhyun-joined
+  date: "2026-05-26"
+  display_date: "May 26, 2026"
+  category: People
+  title: "Hyukhyun joined our lab as an undergraduate researcher"
+  summary: "Hyukhyun joined our laboratory as an undergraduate researcher. Welcome!"
+  image: /assets/people/hyukhyun.jpg
+  image_fit: portrait
+  link: /people/
+  link_label: "Meet Our Team"
+
+- id: unist-talk-2026
+  date: "2026-05-20"
+  display_date: "May 20, 2026"
+  category: Talk
+  title: "Yeonsu gave an invited talk at UNIST"
+  summary: "Yeonsu gave an invited talk at UNIST."
+  image: /assets/images/news/unist.svg
+  image_fit: logo
+  link: /people/yeonsupark/
+  link_label: "Prof. Yeonsu Park"
+
+- id: eunmin-joined
+  date: "2026-05-18"
+  display_date: "May 18, 2026"
+  category: People
+  title: "Eunmin joined our lab as an undergraduate researcher"
+  summary: "Eunmin joined our laboratory as an undergraduate researcher. Welcome!"
+  image: /assets/people/eunmin.jpg
+  image_fit: portrait
+  link: /people/eunminoh/
+  link_label: "View Profile"
+
+- id: hyeonsu-joined
+  date: "2026-03-25"
+  display_date: "Mar. 25, 2026"
+  category: People
+  title: "Hyeonsu joined our lab as an undergraduate researcher"
+  summary: "Hyeonsu joined our laboratory as an undergraduate researcher. Welcome!"
+  image: /assets/people/hyeonsu.jpg
+  image_fit: portrait
+  link: /people/
+  link_label: "Meet Our Team"
+
+- id: nrf-grant-2026
+  date: "2026-03-13"
+  display_date: "Mar. 13, 2026"
+  category: Award
+  title: "Selected for NRF Outstanding Young Scientist Grant"
+  summary: "Yeonsu has been selected for the Outstanding Young Scientist Grant, an NRF grant funded by the Korea government (MSIT) (Total funding: 300 million KRW for 3 years)."
+  image: /assets/images/news/nrf.svg
+  image_fit: logo
+  link: /people/yeonsupark/
+  link_label: "Prof. Yeonsu Park"
+
+- id: wooseok-ms-start
+  date: "2026-03-01"
+  display_date: "Mar. 1, 2026"
+  category: People
+  title: "Wooseok started the M.S. Program in our lab"
+  summary: "Wooseok has started the M.S. Program in our lab. Welcome aboard!"
+  image: /assets/people/wooseok.jpeg
+  image_fit: portrait
+  link: /people/wooseokjung/
+  link_label: "View Profile"
+
+- id: icde-2026-paper
+  date: "2026-02-24"
+  display_date: "Feb. 24, 2026"
+  category: Publication
+  title: "One paper is accepted to ICDE 2026"
+  summary: "One paper is accepted to ICDE 2026, a top-tier conference in data management."
+  image: /assets/images/news/icde2026.png
+  image_fit: logo
+  paper_title: "Batcher: Learning to Construct Cost-Efficient Batches of Small Queries in Big Data Processing Platforms"
+  paper_authors: "Yeonsu Park*, Taesung Lee*, Byungchul Tak†, Wook-Shin Han†"
+  paper_venue: "IEEE International Conference on Data Engineering (ICDE), 2026"
+  paper_url: "https://doi.org/10.1109/ICDE65706.2026.00158"
+  slides_url: "/assets/publications/2026-icde-park-batcher-slides.pdf"
+  link: /publications/
+  link_label: "View Publications"
+
+- id: ieee-access-2026-llm-agent
+  date: "2026-02-10"
+  display_date: "Feb. 10, 2026"
+  category: Publication
+  title: "One paper is accepted to IEEE Access"
+  summary: "One paper is accepted to IEEE Access."
+  image: /assets/images/news/ieee-access.png
+  image_fit: logo-dark
+  paper_title: "Minimizing Response Latency in LLM-Based Agent Systems: A Comprehensive Survey"
+  paper_authors: "Gyeongmuk Park, Seonghyeon Lee†, Yeonsu Park†"
+  paper_venue: "IEEE Access, 2026"
+  paper_url: "https://doi.org/10.1109/ACCESS.2026.3664226"
+  link: /publications/
+  link_label: "View Publications"
+
+- id: ieice-tis-2026-code-lm
+  date: "2026-02-07"
+  display_date: "Feb. 7, 2026"
+  category: Publication
+  title: "One paper is accepted to IEICE TIS"
+  summary: "One paper is accepted to IEICE TIS."
+  image: /assets/images/news/ieice-tis.jpg
+  image_fit: logo
+  paper_title: "Augmented Code Language Models: A Survey on Advanced Code Intelligence"
+  paper_authors: "Seonghyeon Lee, Gyeongmuk Park, Jeongmin Kim, Yeonsu Park†"
+  paper_venue: "IEICE Transactions on Information and Systems (TIS), 2026"
+  paper_url: "https://doi.org/10.1587/transinf.2025EDR0002"
+  link: /publications/
+  link_label: "View Publications"
+
+- id: gijun-joined
+  date: "2026-02-05"
+  display_date: "Feb. 5, 2026"
+  category: People
+  title: "Gijun joined our lab as an undergraduate researcher"
+  summary: "Gijun joined our laboratory as an undergraduate researcher. Welcome!"
+  image: /assets/images/news/knu.svg
+  image_fit: logo
+  link: /people/
+  link_label: "Meet Our Team"
+
+- id: ieee-access-2026-dedup
+  date: "2026-01-20"
+  display_date: "Jan. 20, 2026"
+  category: Publication
+  title: "One paper is accepted to IEEE Access"
+  summary: "One paper is accepted to IEEE Access."
+  image: /assets/images/news/ieee-access.png
+  image_fit: logo-dark
+  paper_title: "A Survey of Text Deduplication: From Syntactic Matching to Semantic Understanding"
+  paper_authors: "Jeongmin Kim, Yeonsu Park†"
+  paper_venue: "IEEE Access, 2026"
+  paper_url: "https://doi.org/10.1109/ACCESS.2026.3658439"
+  link: /publications/
+  link_label: "View Publications"
+
+- id: wooseok-joined
+  date: "2025-12-11"
+  display_date: "Dec. 11, 2025"
+  category: People
+  title: "Wooseok joined our lab as an undergraduate researcher"
+  summary: "Wooseok joined our laboratory as an undergraduate researcher. Welcome!"
+  image: /assets/people/wooseok.jpeg
+  image_fit: portrait
+  link: /people/wooseokjung/
+  link_label: "View Profile"
+
+- id: yoonseo-joined
+  date: "2025-11-26"
+  display_date: "Nov. 26, 2025"
+  category: People
+  title: "Yoonseo joined our lab as an undergraduate researcher"
+  summary: "Yoonseo joined our laboratory as an undergraduate researcher. Welcome!"
+  image: /assets/people/yoonseo.jpg
+  image_fit: portrait
+  link: /people/yoonseoahn/
+  link_label: "View Profile"
+
+- id: ajou-talk-2025
+  date: "2025-11-20"
+  display_date: "Nov. 20, 2025"
+  category: Talk
+  title: "Yeonsu gave an invited talk at Ajou University"
+  summary: "Yeonsu gave an invited talk at Ajou University."
+  image: /assets/images/news/ajou.png
+  image_fit: logo
+  link: /people/yeonsupark/
+  link_label: "Prof. Yeonsu Park"
+
+- id: aaai-2026-paper
+  date: "2025-11-08"
+  display_date: "Nov. 8, 2025"
+  category: Publication
+  title: "One paper is accepted to AAAI 2026"
+  summary: "One paper is accepted to AAAI 2026, a top-tier conference in artificial intelligence."
+  image: /assets/images/news/aaai.svg
+  image_fit: logo
+  paper_title: "A Paradigm Shift in High-Resolution Depth Estimation Using SPAD-Based LiDAR Histograms: From Signal Filtering to Lightweight Similarity Learning"
+  paper_authors: "Minsung Lee*, Seo Hyun Kim*, Yeonsu Park†, Hyeongseok Seo†, Jongmin Lee†"
+  paper_venue: "AAAI Conference on Artificial Intelligence (AAAI), 2026"
+  paper_url: "https://doi.org/10.1609/aaai.v40i8.37513"
+  slides_url: "/assets/publications/2026-aaai-litofnet-slides.pdf"
+  code_url: "https://github.com/knu-bigdata/litofnet"
+  link: /publications/
+  link_label: "View Publications"
+
+- id: ieee-access-2025-semantic-join
+  date: "2025-10-23"
+  display_date: "Oct. 23, 2025"
+  category: Publication
+  title: "One paper is accepted to IEEE Access"
+  summary: "One paper is accepted to IEEE Access."
+  image: /assets/images/news/ieee-access.png
+  image_fit: logo-dark
+  paper_title: "Large Language Models for Semantic Join: A Comprehensive Survey"
+  paper_authors: "Kijae Hong, Yeonsu Park†"
+  paper_venue: "IEEE Access, 2025"
+  paper_url: "https://doi.org/10.1109/ACCESS.2025.3625753"
+  link: /publications/
+  link_label: "View Publications"
+
+- id: dasfaa-2026-pc
+  date: "2025-09-25"
+  display_date: "Sep. 25, 2025"
+  category: Service
+  title: "Yeonsu invited to serve as a PC member for DASFAA 2026"
+  summary: "Yeonsu was invited to serve as a program committee member for DASFAA 2026."
+  image: /assets/images/news/dasfaa2026.svg
+  image_fit: logo
+  link: /people/yeonsupark/
+  link_label: "Prof. Yeonsu Park"
+
+- id: gyeongmuk-bsms-start
+  date: "2025-09-01"
+  display_date: "Sep. 1, 2025"
+  category: People
+  title: "Gyeongmuk started the Integrated B.S./M.S. Program"
+  summary: "Gyeongmuk has started the Integrated B.S./M.S. Program in our lab. Welcome aboard!"
+  image: /assets/people/gyeongmuk.jpeg
+  image_fit: portrait
+  link: /people/gyeongmukpark/
+  link_label: "View Profile"
+
+- id: aaai-2026-pc
+  date: "2025-08-06"
+  display_date: "Aug. 6, 2025"
+  category: Service
+  title: "Yeonsu invited to serve as a PC member for AAAI 2026"
+  summary: "Yeonsu was invited to serve as a program committee member for AAAI 2026."
+  image: /assets/images/news/aaai.svg
+  image_fit: logo
+  link: /people/yeonsupark/
+  link_label: "Prof. Yeonsu Park"
+
+- id: ieice-tis-2025-spade
+  date: "2025-07-30"
+  display_date: "Jul. 30, 2025"
+  category: Publication
+  title: "One paper is accepted to IEICE TIS"
+  summary: "One paper is accepted to IEICE TIS."
+  image: /assets/images/news/ieice-tis.jpg
+  image_fit: logo
+  paper_title: "Accelerating Sequential Pattern Mining on Spark: A SPADE-Based Approach"
+  paper_authors: "Yeonsu Park†, Seonghyeon Lee†"
+  paper_venue: "IEICE Transactions on Information and Systems (TIS), 2026"
+  paper_url: "https://doi.org/10.1587/transinf.2025EDL8010"
+  link: /publications/
+  link_label: "View Publications"
+
+- id: gyeongmuk-joined
+  date: "2025-03-20"
+  display_date: "Mar. 20, 2025"
+  category: People
+  title: "Gyeongmuk joined our lab as an undergraduate researcher"
+  summary: "Gyeongmuk joined our laboratory as an undergraduate researcher. Welcome!"
+  image: /assets/people/gyeongmuk.jpeg
+  image_fit: portrait
+  link: /people/gyeongmukpark/
+  link_label: "View Profile"
+
+- id: jeongmin-joined
+  date: "2025-03-04"
+  display_date: "Mar. 4, 2025"
+  category: People
+  title: "Jeongmin joined our lab as an undergraduate researcher"
+  summary: "Jeongmin joined our laboratory as an undergraduate researcher. Welcome!"
+  image: /assets/images/news/knu.svg
+  image_fit: logo
+  link: /people/
+  link_label: "Meet Our Team"
+
+- id: lab-established-2024
+  date: "2024-09-01"
+  display_date: "Sep. 1, 2024"
+  category: People
+  title: "Big Data Laboratory at KNU is established"
+  summary: "Big Data Laboratory at Kangwon National University is established."
+  image: /assets/images/knu.jpg
+  image_fit: cover
+  link: /
+  link_label: "About Our Lab"
+
+- id: yeonsu-joined-knu
+  date: "2024-09-01"
+  display_date: "Sep. 1, 2024"
+  category: People
+  title: "Yeonsu joined Kangwon National University as Assistant Professor"
+  summary: "Yeonsu joined the Kangwon National University as an assistant professor."
+  image: /assets/people/yeonsu.jpg
+  image_fit: portrait
+  link: /people/yeonsupark/
+  link_label: "View Profile"
+
+- id: sigmod-record-2024-reviewer
+  date: "2024-08-08"
+  display_date: "Aug. 8, 2024"
+  category: Service
+  title: "Yeonsu invited to serve as a reviewer for SIGMOD Record"
+  summary: "Yeonsu was invited to serve as a reviewer for SIGMOD Record."
+  image: /assets/images/news/sigmod.png
+  image_fit: logo
+  link: /people/yeonsupark/
+  link_label: "Prof. Yeonsu Park"
+
+- id: google-scholarship-2023
+  date: "2023-06-23"
+  display_date: "Jun. 23, 2023"
+  category: Award
+  title: "Yeonsu won the Google Conference Scholarship"
+  summary: "Yeonsu won the Google Conference Scholarship."
+  image: /assets/images/news/google.svg
+  image_fit: logo
+  link: /people/yeonsupark/
+  link_label: "Prof. Yeonsu Park"
+
+- id: sigmod-2023-paper
+  date: "2023-02-23"
+  display_date: "Feb. 23, 2023"
+  category: Publication
+  title: "One paper is accepted to SIGMOD 2023"
+  summary: "One paper is accepted to SIGMOD 2023, a top-tier conference in data management."
+  image: /assets/images/news/sigmod2023.jpg
+  image_fit: logo
+  paper_title: "QaaD (Query-as-a-Data): Scalable Execution of Massive Number of Small Queries in Spark"
+  paper_authors: "Yeonsu Park, Byungchul Tak†, Wook-Shin Han†"
+  paper_venue: "ACM International Conference on Management of Data (SIGMOD), 2023"
+  paper_url: "https://doi.org/10.1145/3589279"
+  slides_url: "/assets/publications/2023-sigmod-park-qaad-slides.pdf"
+  code_url: "https://github.com/postechdblab/qaad"
+  link: /publications/
+  link_label: "View Publications"
+
+- id: sigmod-2020-paper
+  date: "2020-04-06"
+  display_date: "Apr. 6, 2020"
+  category: Publication
+  title: "One paper is accepted to SIGMOD 2020"
+  summary: "One paper is accepted to SIGMOD 2020, a top-tier conference in data management."
+  image: /assets/images/news/sigmod2020.png
+  image_fit: logo
+  paper_title: "G-CARE: A Framework for Performance Benchmarking of Cardinality Estimation Techniques for Subgraph Matching"
+  paper_authors: "Yeonsu Park, Seongyun Ko, Sourav S. Bhowmick, Kyoungmin Kim, Kijae Hong, Wook-Shin Han†"
+  paper_venue: "ACM International Conference on Management of Data (SIGMOD), 2020"
+  paper_url: "https://doi.org/10.1145/3318464.3389702"
+  slides_url: "/assets/publications/2020-sigmod-park-gcare-slides.pdf"
+  code_url: "https://github.com/yspark-dblab/gcare"
+  link: /publications/
+  link_label: "View Publications"

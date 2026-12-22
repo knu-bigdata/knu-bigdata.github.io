@@ -18,6 +18,10 @@
         }}
 
       </div>
+
+      {% if page.show_latest_news %}
+        {% include latest_news.html %}
+      {% endif %}
     </main>
 
     {% include footer.html %}

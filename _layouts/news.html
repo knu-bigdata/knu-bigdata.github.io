@@ -1,0 +1,171 @@
+---
+layout: default
+description: Template for News gallery archive page.
+---
+
+{{ content }}
+
+<div class="news-archive" id="newsArchive">
+  <nav class="news-cate-nav" aria-label="News categories">
+    <ul class="news-cate-list" role="tablist">
+      <li><button type="button" class="news-cate-btn active" data-category="All" role="tab" aria-selected="true">All</button></li>
+      <li><button type="button" class="news-cate-btn" data-category="Publication" role="tab" aria-selected="false">Publication</button></li>
+      <li><button type="button" class="news-cate-btn" data-category="Award" role="tab" aria-selected="false">Award</button></li>
+      <li><button type="button" class="news-cate-btn" data-category="Service" role="tab" aria-selected="false">Service</button></li>
+      <li><button type="button" class="news-cate-btn" data-category="Talk" role="tab" aria-selected="false">Talk</button></li>
+      <li><button type="button" class="news-cate-btn" data-category="People" role="tab" aria-selected="false">People</button></li>
+    </ul>
+  </nav>
+
+  <div class="news-list-meta">
+    <div class="news-list-total">TOTAL <span id="newsTotalCount">{{ site.data.news | size }}</span></div>
+  </div>
+
+  <ul class="news-archive-list" id="newsArchiveList">
+    {% for item in site.data.news %}
+      {% assign fit = item.image_fit | default: 'logo' %}
+      <li class="news-archive-item" data-category="{{ item.category }}" data-id="{{ item.id }}">
+        <div class="news-archive-card" role="button" tabindex="0" onclick="openNewsModal('{{ item.id }}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openNewsModal('{{ item.id }}');}">
+          <div class="news-archive-thumb news-thumb--{{ fit }}">
+            <img src="{{ item.image | relative_url }}" alt="{{ item.title | escape }}" loading="lazy">
+          </div>
+          <div class="news-archive-body">
+            <div class="news-archive-top">
+              <span class="news-archive-cate">{{ item.category }}</span>
+              <span class="news-archive-date-mobile">{{ item.display_date }}</span>
+            </div>
+            <h3 class="news-archive-subject">{{ item.title }}</h3>
+            <p class="news-archive-excerpt">
+              {% if item.paper_title %}
+                <strong>{{ item.paper_title }}</strong> — {{ item.paper_authors }} ({{ item.paper_venue }})
+              {% else %}
+                {{ item.summary }}
+              {% endif %}
+            </p>
+            <div class="news-archive-bottom">
+              <span class="news-archive-date">{{ item.display_date }}</span>
+              <span class="news-row-arrow" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none">
+                  <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+
+  <nav class="news-pagination" id="newsPagination" aria-label="News pagination"></nav>
+</div>
+
+{% include news_modal.html %}
+
+<script>
+  (function () {
+    var PER_PAGE = 10;
+    var currentCategory = 'All';
+    var currentPage = 1;
+
+    var buttons = Array.prototype.slice.call(document.querySelectorAll('.news-cate-btn'));
+    var items = Array.prototype.slice.call(document.querySelectorAll('.news-archive-item'));
+    var countEl = document.getElementById('newsTotalCount');
+    var paginationEl = document.getElementById('newsPagination');
+
+    // Check URL query param (?category=Publication)
+    var params = new URLSearchParams(window.location.search);
+    var initCat = params.get('category');
+    if (initCat) {
+      var matched = buttons.find(function (b) {
+        return b.getAttribute('data-category').toLowerCase() === initCat.toLowerCase();
+      });
+      if (matched) {
+        currentCategory = matched.getAttribute('data-category');
+      }
+    }
+
+    function render(scrollTop) {
+      buttons.forEach(function (btn) {
+        var active = btn.getAttribute('data-category') === currentCategory;
+        btn.classList.toggle('active', active);
+        btn.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+
+      var filtered = items.filter(function (li) {
+        return currentCategory === 'All' || li.getAttribute('data-category') === currentCategory;
+      });
+
+      countEl.textContent = filtered.length;
+
+      var totalPages = Math.max(1, Math.ceil(filtered.length / PER_PAGE));
+      if (currentPage > totalPages) currentPage = 1;
+
+      var start = (currentPage - 1) * PER_PAGE;
+      var end = start + PER_PAGE;
+
+      items.forEach(function (li) { li.style.display = 'none'; });
+      filtered.slice(start, end).forEach(function (li) { li.style.display = ''; });
+
+      renderPagination(totalPages);
+
+      if (scrollTop) {
+        var topTarget = document.getElementById('newsArchive');
+        if (topTarget) {
+          topTarget.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+    }
+
+    function renderPagination(totalPages) {
+      paginationEl.innerHTML = '';
+      if (totalPages <= 1) return;
+
+      var ul = document.createElement('ul');
+      ul.className = 'news-pg-list';
+
+      function makeBtn(label, page, disabled, isActive, ariaLabel) {
+        var li = document.createElement('li');
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'news-pg-btn' + (isActive ? ' active' : '');
+        btn.textContent = label;
+        if (ariaLabel) btn.setAttribute('aria-label', ariaLabel);
+        btn.disabled = disabled;
+        if (!disabled && !isActive) {
+          btn.addEventListener('click', function () {
+            currentPage = page;
+            render(true);
+          });
+        }
+        li.appendChild(btn);
+        return li;
+      }
+
+      ul.appendChild(makeBtn('‹', currentPage - 1, currentPage === 1, false, 'Previous page'));
+      for (var p = 1; p <= totalPages; p++) {
+        ul.appendChild(makeBtn(String(p), p, false, p === currentPage, 'Page ' + p));
+      }
+      ul.appendChild(makeBtn('›', currentPage + 1, currentPage === totalPages, false, 'Next page'));
+
+      paginationEl.appendChild(ul);
+    }
+
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        currentCategory = btn.getAttribute('data-category');
+        currentPage = 1;
+        render(false);
+      });
+    });
+
+    render(false);
+
+    // Optional deep-link via hash (#iclr-2027-paper)
+    if (window.location.hash && window.location.hash.length > 1) {
+      var hashId = window.location.hash.slice(1);
+      if (window.KNU_NEWS_DATA && window.KNU_NEWS_DATA[hashId]) {
+        setTimeout(function () { window.openNewsModal(hashId); }, 150);
+      }
+    }
+  })();
+</script>
