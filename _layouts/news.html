@@ -37,7 +37,7 @@ description: Template for News gallery archive page.
             <h3 class="news-archive-subject">{{ item.title }}</h3>
             <p class="news-archive-excerpt">
               {% if item.paper_title %}
-                <strong>{{ item.paper_title }}</strong> — {{ item.paper_authors }} ({{ item.paper_venue }})
+                <strong>{{ item.paper_title }}</strong> — {{ item.paper_authors | escape | replace: '*', '<sup>*</sup>' | replace: '†', '<sup>†</sup>' }} ({{ item.paper_venue }})
               {% else %}
                 {{ item.summary }}
               {% endif %}

@@ -21,6 +21,7 @@
           <div class="news-modal-paper-title" id="newsModalPaperTitle"></div>
           <div class="news-modal-paper-authors" id="newsModalPaperAuthors"></div>
           <div class="news-modal-paper-venue" id="newsModalPaperVenue"></div>
+          <div class="news-modal-paper-legend d-none" id="newsModalPaperLegend"></div>
           <div class="news-modal-paper-links" id="newsModalPaperLinks"></div>
         </div>
       </div>
@@ -85,8 +86,27 @@
     if (item.paper_title) {
       paperBox.classList.remove('d-none');
       document.getElementById('newsModalPaperTitle').textContent = item.paper_title;
-      document.getElementById('newsModalPaperAuthors').textContent = item.paper_authors;
+      var escapedAuthors = item.paper_authors
+        .replace(/<sup>\*<\/sup>/gi, '*')
+        .replace(/<sup>†<\/sup>/gi, '†')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/\*/g, '<sup>*</sup>')
+        .replace(/†/g, '<sup>†</sup>');
+      document.getElementById('newsModalPaperAuthors').innerHTML = escapedAuthors;
       document.getElementById('newsModalPaperVenue').textContent = item.paper_venue;
+
+      var legendEl = document.getElementById('newsModalPaperLegend');
+      var legendParts = [];
+      if (item.paper_authors.indexOf('*') !== -1) legendParts.push('<sup>*</sup> Equal contribution');
+      if (item.paper_authors.indexOf('†') !== -1) legendParts.push('<sup>†</sup> Corresponding author');
+      if (legendParts.length > 0) {
+        legendEl.innerHTML = legendParts.join(' &nbsp;&middot;&nbsp; ');
+        legendEl.classList.remove('d-none');
+      } else {
+        legendEl.classList.add('d-none');
+      }
 
       if (item.paper_url) {
         var a = document.createElement('a');
