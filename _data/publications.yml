@@ -2,39 +2,50 @@
   author: "Gyeongmuk Park<sup>*</sup> and Jaehyung Ahn<sup>*</sup> and Hyeongseok Seo<sup>†</sup> and Jongmin Lee<sup>†</sup> and Yeonsu Park<sup>†</sup>"
   venue: International Conference on Learning Representations
   abbrev: ICLR
+  type: international_conference
+  badge: "Top ML Conference"
   year: 2027
 - title: "Trellis: Sharing Physical-Property Enforcement in Multi-Query Optimization for Distributed Query Processing"
   author: "Yoonseo Ahn<sup>*</sup> and Wooseok Jung<sup>*</sup> and Eunmin Oh<sup>*</sup> and Seonghyeon Lee and Kijae Hong<sup>†</sup> and Yeonsu Park<sup>†</sup>"
   venue: ACM International Conference on Management of Data
   abbrev: SIGMOD
+  type: international_conference
+  badge: "Top DB Conference"
   year: 2027
 - title: "Batcher: Learning to Construct Cost-Efficient Batches of Small Queries in Big Data Processing Platforms"
   author: "Yeonsu Park<sup>*</sup> and Taesung Lee<sup>*</sup> and Byungchul Tak<sup>†</sup> and Wook-Shin Han<sup>†</sup>"
   venue: IEEE International Conference on Data Engineering
   abbrev: ICDE
+  type: international_conference
+  badge: "Top DB Conference"
   year: 2026
   file: https://doi.org/10.1109/ICDE65706.2026.00158
   slides: "2026-icde-park-batcher-slides"
 - title: "Minimizing Response Latency in LLM-Based Agent Systems: A Comprehensive Survey"
   author: "Gyeongmuk Park and Seonghyeon Lee<sup>†</sup> and Yeonsu Park<sup>†</sup>"
   venue: IEEE Access
+  type: international_journal
   year: 2026
   file: https://doi.org/10.1109/ACCESS.2026.3664226
 - title: "Augmented Code Language Models: A Survey on Advanced Code Intelligence"
   author: "Seonghyeon Lee and Gyeongmuk Park and Jeongmin Kim and Yeonsu Park<sup>†</sup>"
   venue: IEICE Transactions on Information and Systems
   abbrev: TIS
+  type: international_journal
   year: 2026
   file: https://doi.org/10.1587/transinf.2025EDR0002
 - title: "A Survey of Text Deduplication: From Syntactic Matching to Semantic Understanding"
   author: "Jeongmin Kim and Yeonsu Park<sup>†</sup>"
   venue: IEEE Access
+  type: international_journal
   year: 2026
   file: https://doi.org/10.1109/ACCESS.2026.3658439
 - title: "A Paradigm Shift in High-Resolution Depth Estimation Using SPAD-Based LiDAR Histograms: From Signal Filtering to Lightweight Similarity Learning"
   author: "Minsung Lee<sup>*</sup> and Seo Hyun Kim<sup>*</sup>, Yeonsu Park<sup>†</sup> and Hyeongseok Seo<sup>†</sup> and Jongmin Lee<sup>†</sup>"
   venue: AAAI Conference on Artificial Intelligence
   abbrev: AAAI
+  type: international_conference
+  badge: "Top AI Conference"
   year: 2026
   file: https://doi.org/10.1609/aaai.v40i8.37513
   slides: "2026-aaai-litofnet-slides"
@@ -43,17 +54,21 @@
   author: "Yeonsu Park<sup>†</sup> and Seonghyeon Lee<sup>†</sup>"
   venue: IEICE Transactions on Information and Systems
   abbrev: TIS
+  type: international_journal
   year: 2026
   file: https://doi.org/10.1587/transinf.2025EDL8010
 - title: "Large Language Models for Semantic Join: A Comprehensive Survey"
   author: "Kijae Hong and Yeonsu Park<sup>†</sup>"
   venue: IEEE Access
+  type: international_journal
   year: 2025
   file: https://doi.org/10.1109/ACCESS.2025.3625753
 - title: "QaaD (Query-as-a-Data): Scalable Execution of Massive Number of Small Queries in Spark"
   author: "Yeonsu Park and Byungchul Tak<sup>†</sup> and Wook-Shin Han<sup>†</sup>"
   venue: ACM International Conference on Management of Data
   abbrev: SIGMOD
+  type: international_conference
+  badge: "Top DB Conference"
   year: 2023
   file: https://doi.org/10.1145/3589279
   slides: "2023-sigmod-park-qaad-slides"
@@ -62,31 +77,37 @@
   author: "Jaehyun Ha and Sangoh Lee and Taesung Lee and Yeonsu Park and Wook-Shin Han<sup>†</sup>"
   venue: KIISE Korean DataBase Conference
   abbrev: KDBC
+  type: domestic
   year: 2023
   file: 2023-kdbc-ha-db-for-safety-accidents-paper
 - title: "G-CARE: A Framework for Performance Benchmarking of Cardinality Estimation Techniques for Subgraph Matching"
   author: "Yeonsu Park and Seongyun Ko and Sourav S. Bhowmick and Kyoungmin Kim and Kijae Hong and Wook-Shin Han<sup>†</sup>"
   venue: ACM International Conference on Management of Data
   abbrev: SIGMOD
+  type: international_conference
+  badge: "Top DB Conference"
   year: 2020
   file: https://doi.org/10.1145/3318464.3389702
-  slides: 2020-sigmod-park-gcare-slides
+  slides: "2020-sigmod-park-gcare-slides"
   code: https://github.com/yspark-dblab/gcare
 - title: "A Survey on Worst-Case Optimal Join Algorithms"
   author: "Yeonsu Park and Taesung Lee and Seung-Min Lee and Junseung Hwang and Wook-Shin Han<sup>†</sup>"
   venue: KIISE Korea Computer Congress
   abbrev: KCC
+  type: domestic
   year: 2018
   file: https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE07502950
 - title: "A Survey of Methods for Dynamic Graph Updates on the State-of-the-Art Graph Processing Systems"
   author: "Seung-Min Lee and Jeong-Hwan Kim and Byeonghoon So and Yeonsu Park and Wook-Shin Han<sup>†</sup>"
   venue: KIISE Korea Computer Congress
   abbrev: KCC
+  type: domestic
   year: 2018
   file: https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE07502942
 - title: "Performance Evaluation of RocksDB Depending on Sync Option"
   author: "Yeonsu Park and Gihwan Oh and Jong-baek Lee and Woon-Hak Kang and Sang-Won Lee<sup>†</sup>"
   venue: KIISE Korea Computer Congress
   abbrev: KCC
+  type: domestic
   year: 2014
   file: https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE02444517

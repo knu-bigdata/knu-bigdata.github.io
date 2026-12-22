@@ -1,0 +1,368 @@
+// Publications Page Timeline & Category Filter
+// Harmonized with KNU Big Data Lab (#0028AC & Ubuntu)
+// Desktop: Year | Vertical Timeline | Entries (cvlab-inspired)
+// Mobile:  Stacked Year header + compact left vertical line to maximize reading width
+
+$pub-blue: #0028AC;
+$pub-band-bg: #eff2f8;
+$pub-ink: #1a1f36;
+$pub-muted: #6b7280;
+$pub-line: #dce3f0;
+$pub-border: #e8edf5;
+
+.pub-section {
+  margin-top: 1.25rem;
+  margin-bottom: 2.5rem;
+  font-family: 'Ubuntu', sans-serif;
+}
+
+// Segmented Category Tabs with sleek count pills
+.pub-cate-nav {
+  margin-bottom: 1.1rem;
+}
+
+.pub-cate-list {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 6px;
+  background: $pub-band-bg;
+  border-radius: 12px;
+
+  li {
+    flex: 1;
+  }
+}
+
+.pub-cate-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  width: 100%;
+  height: 42px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: rgba(26, 31, 54, 0.58);
+  font-family: 'Ubuntu', sans-serif;
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+
+  &:hover {
+    color: $pub-blue;
+
+    .pub-tab-count {
+      background: rgba(0, 40, 172, 0.09);
+      color: $pub-blue;
+    }
+  }
+
+  &.active {
+    background: #ffffff;
+    color: $pub-blue;
+    box-shadow: 0 6px 18px rgba(0, 40, 172, 0.1);
+
+    .pub-tab-count {
+      background: rgba(0, 40, 172, 0.11);
+      color: $pub-blue;
+    }
+  }
+}
+
+.pub-tab-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: rgba(26, 31, 54, 0.08);
+  color: #5b6478;
+  font-size: 0.74rem;
+  font-weight: 700;
+  line-height: 1;
+  transition: all 0.2s ease;
+}
+
+// Left-aligned author legend
+.pub-legend {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.1rem;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: $pub-muted;
+  margin-bottom: 1.65rem;
+}
+
+// Timeline Layout (Desktop)
+.pub-timeline {
+  margin-top: 0.5rem;
+}
+
+.pub-timeline--patents {
+  margin-top: 1.35rem;
+  margin-bottom: 2rem;
+}
+
+.pub-year-group {
+  display: flex;
+  align-items: flex-start;
+}
+
+.pub-year-label {
+  width: 72px;
+  flex-shrink: 0;
+  font-family: 'Ubuntu', sans-serif;
+  font-size: 1.42rem;
+  font-weight: 700;
+  color: $pub-blue;
+  line-height: 28px;
+  padding-top: 0;
+  letter-spacing: -0.01em;
+
+  .pub-year-dot {
+    display: none;
+  }
+}
+
+.pub-year-items {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  border-left: 2.5px solid $pub-line;
+  padding-top: 3px;
+  padding-left: 1.85rem;
+  margin-left: 0.75rem;
+  padding-bottom: 1.75rem;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: -6.5px;
+    top: 8.5px;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: $pub-blue;
+    box-shadow: 0 0 0 4px $pub-band-bg;
+  }
+}
+
+.pub-year-group.is-last-group .pub-year-items,
+.pub-year-group:last-child .pub-year-items {
+  padding-bottom: 0.25rem;
+}
+
+.pub-entry {
+  padding-bottom: 1.15rem;
+  margin-bottom: 1.15rem;
+  border-bottom: 1px solid $pub-border;
+
+  &.is-last-visible,
+  &:last-child {
+    border-bottom: 0;
+    padding-bottom: 0.2rem;
+    margin-bottom: 0;
+  }
+}
+
+.pub-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.4rem;
+}
+
+.pub-highlight-badge {
+  display: inline-block;
+  padding: 0.12rem 0.55rem;
+  border-radius: 6px;
+  background: rgba(0, 40, 172, 0.09);
+  color: $pub-blue;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.4;
+}
+
+.pub-title {
+  font-family: 'Ubuntu', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: $pub-ink;
+  line-height: 1.42;
+  margin: 0 0 0.38rem;
+}
+
+.pub-authors {
+  font-size: 0.91rem;
+  color: #4b5563;
+  line-height: 1.5;
+  margin: 0 0 0.32rem;
+
+  b {
+    color: $pub-ink;
+    font-weight: 700;
+  }
+}
+
+.pub-venue {
+  font-size: 0.88rem;
+  font-style: normal;
+  color: $pub-muted;
+  line-height: 1.48;
+  margin: 0;
+}
+
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.65rem;
+}
+
+.pub-link-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.22rem 0.68rem;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 40, 172, 0.22);
+  color: $pub-blue;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background: $pub-blue;
+    border-color: $pub-blue;
+    color: #ffffff;
+    text-decoration: none;
+  }
+}
+
+// Mobile Responsive: Stack year above a slim vertical timeline bar
+@media (max-width: 767.98px) {
+  .pub-cate-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+    padding: 6px;
+    border-radius: 10px;
+  }
+
+  .pub-cate-btn {
+    height: 38px;
+    font-size: 0.84rem;
+    gap: 0.35rem;
+    border-radius: 7px;
+  }
+
+  .pub-tab-count {
+    min-width: 20px;
+    height: 18px;
+    font-size: 0.7rem;
+    padding: 0 5px;
+  }
+
+  .pub-legend {
+    font-size: 0.78rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .pub-year-group {
+    flex-direction: column;
+    margin-bottom: 1.35rem;
+
+    &.is-last-group,
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .pub-year-label {
+    width: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.15rem;
+    padding-top: 0;
+    margin-bottom: 0.55rem;
+
+    .pub-year-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: $pub-blue;
+      box-shadow: 0 0 0 3px $pub-band-bg;
+      flex-shrink: 0;
+    }
+  }
+
+  .pub-year-items {
+    width: 100%;
+    margin-left: 4px;
+    padding-top: 0;
+    padding-left: 14px;
+    padding-bottom: 0.35rem;
+    border-left-width: 2px;
+
+    &::before {
+      display: none;
+    }
+  }
+
+  .pub-entry {
+    padding-bottom: 0.95rem;
+    margin-bottom: 0.95rem;
+  }
+
+  .pub-badges {
+    margin-bottom: 0.32rem;
+  }
+
+  .pub-highlight-badge {
+    font-size: 0.72rem;
+    padding: 0.08rem 0.48rem;
+  }
+
+  .pub-title {
+    font-size: 0.96rem;
+    line-height: 1.38;
+    margin-bottom: 0.3rem;
+  }
+
+  .pub-authors {
+    font-size: 0.85rem;
+    line-height: 1.45;
+    margin-bottom: 0.28rem;
+  }
+
+  .pub-venue {
+    font-size: 0.82rem;
+    line-height: 1.45;
+  }
+
+  .pub-links {
+    margin-top: 0.5rem;
+    gap: 0.4rem;
+  }
+
+  .pub-link-pill {
+    font-size: 0.76rem;
+    padding: 0.2rem 0.6rem;
+  }
+}

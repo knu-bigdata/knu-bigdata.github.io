@@ -99,10 +99,10 @@
 
       var legendEl = document.getElementById('newsModalPaperLegend');
       var legendParts = [];
-      if (item.paper_authors.indexOf('*') !== -1) legendParts.push('<sup>*</sup> Equal contribution');
-      if (item.paper_authors.indexOf('†') !== -1) legendParts.push('<sup>†</sup> Corresponding author');
+      if (item.paper_authors.indexOf('*') !== -1) legendParts.push('<sup>*</sup>: These authors contributed equally.');
+      if (item.paper_authors.indexOf('†') !== -1) legendParts.push('<sup>†</sup>: Corresponding author.');
       if (legendParts.length > 0) {
-        legendEl.innerHTML = legendParts.join(' &nbsp;&middot;&nbsp; ');
+        legendEl.innerHTML = legendParts.join('<br>');
         legendEl.classList.remove('d-none');
       } else {
         legendEl.classList.add('d-none');

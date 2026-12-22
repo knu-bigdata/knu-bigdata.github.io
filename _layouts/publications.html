@@ -1,6 +1,6 @@
 ---
 layout: default
-description: Template for team page.
+description: Template for publications page.
 ---
 
 {% if page.team and site.data[page.people] %}
@@ -9,88 +9,194 @@ description: Template for team page.
   {% assign people = site.data.people %}
 {% endif %}
 
+{% assign all_count = site.data.publications | size %}
+{% assign conf_count = site.data.publications | where: "type", "international_conference" | size %}
+{% assign journal_count = site.data.publications | where: "type", "international_journal" | size %}
+{% assign domestic_count = site.data.publications | where: "type", "domestic" | size %}
+
 {{ content }}
 
 <h2><strong>Peer-Reviewed Articles</strong></h2>
 
-<div class="publication-legend my-3">
-  <p class="small mb-0"><sup>*</sup>: These authors contributed equally.<br><sup>†</sup>: Corresponding author.</p>
-</div>
+<div class="pub-section" id="pubSection">
+  <nav class="pub-cate-nav" aria-label="Publication categories">
+    <ul class="pub-cate-list" role="tablist">
+      <li>
+        <button type="button" class="pub-cate-btn active" data-pub-filter="all" role="tab" aria-selected="true">
+          <span>All</span><span class="pub-tab-count">{{ all_count }}</span>
+        </button>
+      </li>
+      <li>
+        <button type="button" class="pub-cate-btn" data-pub-filter="international_conference" role="tab" aria-selected="false">
+          <span>Int'l Conference</span><span class="pub-tab-count">{{ conf_count }}</span>
+        </button>
+      </li>
+      <li>
+        <button type="button" class="pub-cate-btn" data-pub-filter="international_journal" role="tab" aria-selected="false">
+          <span>Int'l Journal</span><span class="pub-tab-count">{{ journal_count }}</span>
+        </button>
+      </li>
+      <li>
+        <button type="button" class="pub-cate-btn" data-pub-filter="domestic" role="tab" aria-selected="false">
+          <span>Domestic</span><span class="pub-tab-count">{{ domestic_count }}</span>
+        </button>
+      </li>
+    </ul>
+  </nav>
 
-{% assign pubs = site.data.publications | group_by: "year" | uniq %}
-{% for year_group in pubs %}
-<!-- <h3 class="fw-bold">{{ year_group.name }}</h3> -->
-  {% for paper in year_group.items %}
-  <div class="publication lh-sm">
-    <p class="h5 my-1">
-      {{ paper.title }}
-    </p>
-    {% assign formatted_author = paper.author | replace: " and ", ", " %}
-    {% for category in people %}
-      {% for member in category[1] %}
-        {% if member.name %}
-          {% capture bold_name %}<b>{{ member.name }}</b>{% endcapture %}
-          {% unless formatted_author contains bold_name %}
-            {% assign formatted_author = formatted_author | replace: member.name, bold_name %}
-          {% endunless %}
-        {% endif %}
-      {% endfor %}
-    {% endfor %}
-    <p class="my-1">{{ formatted_author }}</p>
-    {% if paper.abbrev %}
-      <p class="my-1 text-conf">{% if paper.venue %}{{ paper.venue }}{% endif %} {% if paper.abbrev %}({{ paper.abbrev | safe }}){% endif %}, {% if paper.year %}{{ paper.year }}{% endif %}</p>
-    {% else %}
-      <p class="my-1 text-conf">{% if paper.venue %}{{ paper.venue }}{% endif %}{% if paper.year %}, {{ paper.year }}{% endif %}</p>
-    {% endif %}
-    <p class="my-1">
-      {% if paper.file %}
-        {% assign paper_url = "" %}
-        {% if paper.file contains "http://" or paper.file contains "https://" %}
-          {% assign paper_url = paper.file %}
-        {% else %}
-          {% assign paper_url = "assets/publications/" | append: paper.file | append: ".pdf" | relative_url %}
-        {% endif %}
-        <a href="{{ paper_url }}"><i class="fa-regular fa-file-lines"></i> paper</a>
-        &nbsp;&nbsp;
-      {% endif %}
-      {% if paper.slides %}
-        {% assign slides_url = "assets/publications/" | append: paper.slides | append: ".pdf" | relative_url %}
-        <a href="{{ slides_url }}"><i class="fa-regular fa-file-powerpoint"></i> slides</a>
-        &nbsp;&nbsp;
-      {% endif %}
-      {% if paper.code %}
-      <a href="{{ paper.code }}"><i class="fa-regular fa-file-code"></i> code</a>
-      {% endif %}
-    </p>
+  <div class="pub-legend">
+    <span><sup>*</sup>: These authors contributed equally.</span>
+    <span><sup>†</sup>: Corresponding author.</span>
   </div>
-  {% endfor %}
 
-{% endfor %}
+  {% assign pubs = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+  <div class="pub-timeline" id="pubTimeline">
+    {% for year_group in pubs %}
+    <div class="pub-year-group" data-year="{{ year_group.name }}">
+      <div class="pub-year-label">
+        <span class="pub-year-dot" aria-hidden="true"></span>
+        <span>{{ year_group.name }}</span>
+      </div>
+      <div class="pub-year-items">
+        {% for paper in year_group.items %}
+        <article class="pub-entry" data-pub-type="{{ paper.type | default: 'international_conference' }}">
+          {% if paper.badge %}
+          <div class="pub-badges">
+            <span class="pub-highlight-badge">{{ paper.badge }}</span>
+          </div>
+          {% endif %}
+          <h3 class="pub-title">{{ paper.title }}</h3>
+          {% assign formatted_author = paper.author | replace: " and ", ", " %}
+          {% for category in people %}
+            {% for member in category[1] %}
+              {% if member.name %}
+                {% capture bold_name %}<b>{{ member.name }}</b>{% endcapture %}
+                {% unless formatted_author contains bold_name %}
+                  {% assign formatted_author = formatted_author | replace: member.name, bold_name %}
+                {% endunless %}
+              {% endif %}
+            {% endfor %}
+          {% endfor %}
+          <p class="pub-authors">{{ formatted_author }}</p>
+          <p class="pub-venue">
+            {% if paper.abbrev %}
+              {{ paper.venue }} ({{ paper.abbrev }}), {{ paper.year }}
+            {% else %}
+              {{ paper.venue }}, {{ paper.year }}
+            {% endif %}
+          </p>
+          {% if paper.file or paper.slides or paper.code %}
+          <div class="pub-links">
+            {% if paper.file %}
+              {% assign paper_url = "" %}
+              {% if paper.file contains "http://" or paper.file contains "https://" %}
+                {% assign paper_url = paper.file %}
+              {% else %}
+                {% assign paper_url = "assets/publications/" | append: paper.file | append: ".pdf" | relative_url %}
+              {% endif %}
+              <a class="pub-link-pill" href="{{ paper_url }}" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-lines"></i> Paper</a>
+            {% endif %}
+            {% if paper.slides %}
+              {% assign slides_url = "assets/publications/" | append: paper.slides | append: ".pdf" | relative_url %}
+              <a class="pub-link-pill" href="{{ slides_url }}" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-powerpoint"></i> Slides</a>
+            {% endif %}
+            {% if paper.code %}
+              <a class="pub-link-pill" href="{{ paper.code }}" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-code"></i> Code</a>
+            {% endif %}
+          </div>
+          {% endif %}
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
 
 <h2><strong>Patents</strong></h2>
 
-{% assign patents = site.data.patents | group_by: "year" | uniq %}
-{% for year_group in patents %}
-<!-- <h3 class="fw-bold">{{ year_group.name }}</h3> -->
-  {% for patent in year_group.items %}
-  <div class="publication lh-sm">
-    <p class="h5 my-1">
-      {{ patent.title }}
-    </p>
-    {% assign formatted_author = patent.author | replace: " and ", ", " %}
-    {% for category in people %}
-      {% for member in category[1] %}
-        {% if member.name %}
-          {% capture bold_name %}<b>{{ member.name }}</b>{% endcapture %}
-          {% unless formatted_author contains bold_name %}
-            {% assign formatted_author = formatted_author | replace: member.name, bold_name %}
-          {% endunless %}
-        {% endif %}
+{% assign patents = site.data.patents | group_by: "year" | sort: "name" | reverse %}
+<div class="pub-timeline pub-timeline--patents">
+  {% for year_group in patents %}
+  <div class="pub-year-group">
+    <div class="pub-year-label">
+      <span class="pub-year-dot" aria-hidden="true"></span>
+      <span>{{ year_group.name }}</span>
+    </div>
+    <div class="pub-year-items">
+      {% for patent in year_group.items %}
+      <article class="pub-entry">
+        <h3 class="pub-title">{{ patent.title }}</h3>
+        {% assign formatted_author = patent.author | replace: " and ", ", " %}
+        {% for category in people %}
+          {% for member in category[1] %}
+            {% if member.name %}
+              {% capture bold_name %}<b>{{ member.name }}</b>{% endcapture %}
+              {% unless formatted_author contains bold_name %}
+                {% assign formatted_author = formatted_author | replace: member.name, bold_name %}
+              {% endunless %}
+            {% endif %}
+          {% endfor %}
+        {% endfor %}
+        <p class="pub-authors">{{ formatted_author }}</p>
+        <p class="pub-venue">
+          {% if patent.type %}{{ patent.type }}, {% endif %}Application No. {{ patent.application_no }}, ({{ patent.status }}: {{ patent.filed_date }}){% if patent.grant_date %}, (Granted: {{ patent.grant_date }}){% endif %}
+        </p>
+      </article>
       {% endfor %}
-    {% endfor %}
-    <p class="my-1">{{ formatted_author }}</p>
-    <p class="my-1 text-conf">{% if patent.type %}{{ patent.type }}{% endif %}, Application No. {{ patent.application_no }}, ({{ patent.status }}: {{ patent.filed_date }}){% if patent.grant_date %}, (Granted: {{ patent.grant_date }}){% endif %}</p>
+    </div>
   </div>
   {% endfor %}
+</div>
 
-{% endfor %}
+<script>
+  (function () {
+    var btns = Array.prototype.slice.call(document.querySelectorAll('.pub-cate-btn'));
+    var yearGroups = Array.prototype.slice.call(document.querySelectorAll('#pubTimeline .pub-year-group'));
+
+    function applyFilter(filter) {
+      btns.forEach(function (btn) {
+        var active = btn.getAttribute('data-pub-filter') === filter;
+        btn.classList.toggle('active', active);
+        btn.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+
+      var visibleGroups = [];
+
+      yearGroups.forEach(function (group) {
+        var entries = Array.prototype.slice.call(group.querySelectorAll('.pub-entry'));
+        var visibleEntries = [];
+
+        entries.forEach(function (entry) {
+          var match = filter === 'all' || entry.getAttribute('data-pub-type') === filter;
+          entry.style.display = match ? '' : 'none';
+          entry.classList.remove('is-last-visible');
+          if (match) {
+            visibleEntries.push(entry);
+          }
+        });
+
+        group.classList.remove('is-last-group');
+        if (visibleEntries.length > 0) {
+          group.style.display = '';
+          visibleEntries[visibleEntries.length - 1].classList.add('is-last-visible');
+          visibleGroups.push(group);
+        } else {
+          group.style.display = 'none';
+        }
+      });
+
+      if (visibleGroups.length > 0) {
+        visibleGroups[visibleGroups.length - 1].classList.add('is-last-group');
+      }
+    }
+
+    btns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        applyFilter(btn.getAttribute('data-pub-filter'));
+      });
+    });
+
+    applyFilter('all');
+  })();
+</script>
