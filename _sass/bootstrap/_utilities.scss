@@ -102,14 +102,14 @@ $utilities: map-merge(
       property: border,
       values: (
         null: $border-width solid $border-color,
-        0: 0,
+        "0": 0,
       )
     ),
     "border-top": (
       property: border-top,
       values: (
         null: $border-width solid $border-color,
-        0: 0,
+        "0": 0,
       )
     ),
     "border-end": (
@@ -117,14 +117,14 @@ $utilities: map-merge(
       class: border-end,
       values: (
         null: $border-width solid $border-color,
-        0: 0,
+        "0": 0,
       )
     ),
     "border-bottom": (
       property: border-bottom,
       values: (
         null: $border-width solid $border-color,
-        0: 0,
+        "0": 0,
       )
     ),
     "border-start": (
@@ -132,7 +132,7 @@ $utilities: map-merge(
       class: border-start,
       values: (
         null: $border-width solid $border-color,
-        0: 0,
+        "0": 0,
       )
     ),
     "border-color": (
@@ -152,10 +152,10 @@ $utilities: map-merge(
       property: width,
       class: w,
       values: (
-        25: 25%,
-        50: 50%,
-        75: 75%,
-        100: 100%,
+        "25": 25%,
+        "50": 50%,
+        "75": 75%,
+        "100": 100%,
         auto: auto
       )
     ),
@@ -178,10 +178,10 @@ $utilities: map-merge(
       property: height,
       class: h,
       values: (
-        25: 25%,
-        50: 50%,
-        75: 75%,
-        100: 100%,
+        "25": 25%,
+        "50": 50%,
+        "75": 75%,
+        "100": 100%,
         auto: auto
       )
     ),
@@ -296,12 +296,12 @@ $utilities: map-merge(
       property: order,
       values: (
         first: -1,
-        0: 0,
-        1: 1,
-        2: 2,
-        3: 3,
-        4: 4,
-        5: 5,
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
         last: 6,
       ),
     ),
@@ -470,7 +470,7 @@ $utilities: map-merge(
       property: line-height,
       class: lh,
       values: (
-        1: 1,
+        "1": 1,
         sm: $line-height-sm,
         base: $line-height-base,
         lg: $line-height-lg,
@@ -586,10 +586,10 @@ $utilities: map-merge(
       class: rounded,
       values: (
         null: $border-radius,
-        0: 0,
-        1: $border-radius-sm,
-        2: $border-radius,
-        3: $border-radius-lg,
+        "0": 0,
+        "1": $border-radius-sm,
+        "2": $border-radius,
+        "3": $border-radius-lg,
         circle: 50%,
         pill: $border-radius-pill
       )
